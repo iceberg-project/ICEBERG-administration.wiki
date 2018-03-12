@@ -1,28 +1,28 @@
 # Project Use Cases
 Links to the use case documents in the project Google Drive and relevant resources including application and supporting software.
 
-##Arizona
+## Arizona
 * Use case name 1:
   * Use case document (link)
   * Application software (link)
   * Support software (link)
   * Resources (link)
 
-##Boulder
+## Boulder
 * Use case name 1:
   * Use case document (link)
   * Application software (link)
   * Support software (link)
   * Resources (link)
 
-##Stony Brooks
+## Stony Brooks
 * Use case name 1:
   * Use case document (link)
   * Application software (link)
   * Support software (link)
   * Resources (link)
 
-##UCSB
+## UCSB
 * Use case name 1:
   * Use case document (link)
   * Application software (link)
