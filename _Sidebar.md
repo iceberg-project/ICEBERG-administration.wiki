@@ -1,6 +1,7 @@
 * [[Home|home]]
 * [[Meetings|meetings]]
 * [[Actions|https://github.com/iceberg-project/ICEBERG-administration/issues]]
+* [[Use Cases|Use Cases]]
 * [[Arizona|Arizona Activity]]
 * [[Boulder|Boulder Activity]]
 * [[Rutgers|Rutgers Activity]]
