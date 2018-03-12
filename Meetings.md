@@ -1,8 +1,11 @@
 Project's partners meet every other week on teleconference call. 
 
 Participants:
-* SB - Stony Brook
-* RU - Rutgers
+* AR - University of Arizona
+* CB - University of Colorado Boulder
+* RU - Rutgers University
+* SB - Stony Brook University
+* UC - University of California, Santa Barbara
 
 Time and location:
 ## Minutes and agendas
