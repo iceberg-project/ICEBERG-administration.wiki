@@ -16,7 +16,12 @@
 * [[UCSB|UCSB Activity]]
 
 **Discussion Items**:
-* TBD.
+Questions from SB Rutgers (in no particular order, and perhaps inelegantly posed):
+1. What available resources (computers) have the most/best GPUs; What should be our target for the seal workflow?
+2. How to distribute image patches across machines, across nodes, or between GPUs on a single node. On what level(s) should we be looking to parallelize this process? 
+3. What is a sensible unit test for success on the seal project? How should we be benchmarking the code, and changes to the code?
+4. What is our best chance to meet in person? Should Brad and Bento go to Rutgers? (When?) Should we arrange a meeting at Stony Brook? (When?)
+
 
 **AOB**: 
 
