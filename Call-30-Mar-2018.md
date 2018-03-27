@@ -12,7 +12,7 @@
 * [[Arizona|Arizona Activity]]
 * [[Boulder|Boulder Activity]]
 * [[Rutgers|Rutgers Activity]]
-* [[Stony Brooks|Stony Brook Activity]]
+* [[Stony Brook|Stony Brook Activity]]
 * [[UCSB|UCSB Activity]]
 
 **Discussion Items**: 
