@@ -17,12 +17,13 @@ Activity Reports:
     Stony Brooks
     UCSB
 
-Discussion Items: Questions from SB Rutgers (in no particular order, and perhaps inelegantly posed):
+Discussion Items: 
 
-    What available resources (computers) have the most/best GPUs; What should be our target for the seal workflow?
-    How to distribute image patches across machines, across nodes, or between GPUs on a single node. On what level(s) should we be looking to parallelize this process?
-    What is a sensible unit test for success on the seal project? How should we be benchmarking the code, and changes to the code?
-    What is our best chance to meet in person? Should Brad and Bento go to Rutgers? (When?) Should we arrange a meeting at Stony Brook? (When?)
+- Stony Brook team to introduce its tiling needs for the seal use case
+- Other needs for tiling imagery?
+- Strategies for maintaining geospatial data?
+- What is the minimum set of tiling modules we need across use cases?
+- What does Pangeo do that we might be able to re-use?
 
 AOB:
 
