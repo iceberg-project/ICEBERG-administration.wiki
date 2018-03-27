@@ -1,23 +1,21 @@
-Attendees:
+**Attendees**: 
 
-Actions Review
+**Actions Review**
+* [Open](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen)
+* [Arizona](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3AArizona)
+* [Boulder](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3ABoulder)
+* [Rutgers](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3ARutgers)
+* [Stony Brook](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3A"Stony+Brook")
+* [UCSB](https://github.com/radical-collaboration/hpc-workflows/issues?q=is%3Aopen+label%3AUCSB)
 
-    Open
-    Arizona
-    Boulder
-    Rutgers
-    Stony Brook
-    UCSB
+**Activity Reports**:
+* [[Arizona|Arizona Activity]]
+* [[Boulder|Boulder Activity]]
+* [[Rutgers|Rutgers Activity]]
+* [[Stony Brooks|Stony Brook Activity]]
+* [[UCSB|UCSB Activity]]
 
-Activity Reports:
-
-    Arizona
-    Boulder
-    Rutgers
-    Stony Brooks
-    UCSB
-
-Discussion Items: 
+**Discussion Items**: 
 
 - Stony Brook team to introduce its tiling needs for the seal use case
 - Other needs for tiling imagery?
