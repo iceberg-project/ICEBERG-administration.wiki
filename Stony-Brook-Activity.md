@@ -2,3 +2,4 @@
 - implemented simple tiling for classification images.
 - successfully ran seal training and classification code on SeaWulf GPU node.
 - restructured iceberg-project github with separate repos for each use case.
+- working on test dataset (images not used in training)
