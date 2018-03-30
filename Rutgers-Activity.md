@@ -1,3 +1,3 @@
-* Jake and Alex working with Bento have prepared a [status report](https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fpresentation%2Fd%2F18hSIr2bA468MEWNE7zoanU1c6MfMmcss0cCkWrcybjY%2Fedit%3Fusp%3Dsharing_eil%26ts%3D5abad9b7&data=02%7C01%7Csj353%40soe.rutgers.edu%7C466dd689025b4bb9877b08d5966fcbcb%7Cb92d2b234d35447093ff69aca6632ffe%7C1%7C0%7C636580329276480539&sdata=TDqJPAJChIYi3U%2B81RUOsK28gJjzf7qiPFCZgZ0i91M%3D&reserved=0) and will present
+* Jake and Alex working with Bento have prepared a [status report](https://docs.google.com/presentation/d/18hSIr2bA468MEWNE7zoanU1c6MfMmcss0cCkWrcybjY/edit?ts=5abad9b7#slide=id.p) and will present
 * Ash and Raj are developing UCSB use case.  They reported progress to Matteo and Shantenu
 * Will is exploring the github, uses cases and examining whether to focus on (i) software engineering and (ii) cyberinfastructure components.
