@@ -1,3 +1,6 @@
+The past two weeks have been full of much ado about other things. Before leaving for Greenland (4/18), The Boulder team plans to:
+
+* Have the ASIFT Use Case document draft completed, to adjoin the diagram I shared last time.
 * Re-upload ASIFT source code (my own Git mistake removed those, I'll re-upload).
 * Upload a training dataset (images in Alaska).
 * Write Python wrapper around ASIFT C++ module to allow import of other images/data besides PNG.
