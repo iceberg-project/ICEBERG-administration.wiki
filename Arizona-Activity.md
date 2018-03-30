@@ -1,0 +1,1 @@
+* Working through atmospheric correction techniques, including both image-derived and model-based techniques.  This might be a good topic to discuss in the not-so-distant future, considering its ubiquity in characterizing (and quantifying) the spectral properties of surfaces.
