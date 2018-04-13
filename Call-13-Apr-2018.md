@@ -14,9 +14,6 @@ Activity Reports:
       <strong><a class="wiki-page-link" href="/iceberg-project/ICEBERG-administration/wiki/Boulder-Activity">Boulder Activity</a></strong>
     </li>
     <li>
-      <strong><a class="wiki-page-link" href="/iceberg-project/ICEBERG-administration/wiki/Call-13-Apr-2018">Call 13 Apr 2018</a></strong>
-    </li>
-    <li>
       <strong><a class="wiki-page-link" href="/iceberg-project/ICEBERG-administration/wiki/Rutgers-Activity">Rutgers Activity</a></strong>
     </li>
     <li>
