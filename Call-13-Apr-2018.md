@@ -27,6 +27,10 @@ Activity Reports:
 
 
 Discussion items:
-Shantenu reviews
+- Shantenu reviews
 Comparative Evaluation of Big-Data Systems on Scientific Image Analytics Workloads
 https://arxiv.org/abs/1612.02485
+
+- Jake/Alex/Bento present update on running seals code on Bridges.
+
+- Boulder discusses ASIFT test cases.
