@@ -1,3 +1,9 @@
+Apr 13, 2018
+- presented Seal use case to Computer Science and IACS Research Day (Bento)
+- visited Boulder for ASIFT/DEM use case (Brad)
+- Ran seal training and detection on Bridges (Alex/Jake)
+
+Mar 30, 2018
 - developed "layered" tiling for training images.
 - implemented simple tiling for classification images.
 - successfully ran seal training and classification code on SeaWulf GPU node.
