@@ -1,3 +1,8 @@
+Apr 27, 2018
+- running Seals with resnet and nasnet models
+- developed penalty weighting scheme for misclassification of validation images  
+- tracked confusion matrices of validation images, 100% accuracy of seal detection
+
 Apr 13, 2018
 - presented Seal use case to Computer Science and IACS Research Day (Bento)
 - visited Boulder for ASIFT/DEM use case (Brad)
