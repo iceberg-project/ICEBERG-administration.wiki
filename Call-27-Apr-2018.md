@@ -31,5 +31,5 @@ Activity Reports:
 
 Discussion items:
 - status of running Seals code on Bridges
-- Building blocks (Giannis/Will)
+- Building blocks - Dask, Spark, Mini-Apps (Giannis/Will)
 - hydrological/DEM applications (Ben Crosby/Vena)
