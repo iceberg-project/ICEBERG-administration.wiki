@@ -31,6 +31,5 @@ Activity Reports:
 
 Discussion items:
 - status of running Seals code on Bridges
-- pytorch patch for multiple GPUs
-- blob detector with shadow compensation
+- Building blocks (Giannis/Will)
 - hydrological/DEM applications (Ben Crosby/Vena)
