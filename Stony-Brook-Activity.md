@@ -1,3 +1,8 @@
+May 11, 2018
+- finished Seals classification
+- developing/testing counting models
+- Penguins ....
+
 Apr 27, 2018
 - running Seals with resnet and nasnet models
 - developed penalty weighting scheme for misclassification of validation images  
