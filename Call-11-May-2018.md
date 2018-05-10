@@ -34,3 +34,4 @@ Discussion items:
 - Ensemble/Radical-Pilot status (Giannis/Will)
 - Seals status
 - EarthCube poster content
+- Git Organization
