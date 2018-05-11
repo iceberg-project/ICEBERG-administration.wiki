@@ -30,8 +30,9 @@ Activity Reports:
 
 
 Discussion items:
-- Rivers Use Case (Vena)
+- Rivers Use Case (Vena/Ash)
 - Ensemble/Radical-Pilot status (Giannis/Will)
 - Seals status
 - EarthCube poster content
+- SmallSats Workshop
 - Git Organization
