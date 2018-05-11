@@ -1,7 +1,7 @@
 ## 5/10/2018
 * Will executes strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP).
 * Dask implementation is ready for testing and experimentation. 
-* Ioannis created a [document](https://docs.google.com/document/d/10tvDKQUd2YFI7JHhO-SstIvVnpVbyEeJbyhqXw1bEnE/edit) discussing how the Seals use case can be implemented using the PST model.
+* Ioannis created a [document](https://docs.google.com/document/d/1E79LfwXG1ZJ1fTQiGsDvSggE6BJSDEqAyHKcCxjqgoY/edit?ts=5af5d13e) discussing how the Seals use case can be implemented using the PST model. Edited by Brad
 * Ioannis and Will are moving forward implementing a Blob detection algorithm using RP, Dask and Spark. We will try to use the algorithm that exists in the [Seals repo](https://github.com/iceberg-project/Seals/blob/master/blob_detector.py)
 
 
