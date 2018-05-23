@@ -1,3 +1,8 @@
+May 25, 2018
+- Seals implemented via EnTK/Radical on bridges
+- attended NSF/PGC SmallSat Workshop
+- Penguins ....
+
 May 11, 2018
 - finished Seals classification
 - developing/testing counting models
