@@ -1,3 +1,11 @@
+## 5/24/2018
+* Will executed strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP). The data from Strong and Weak scaling can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Vanilla/rpV0.47.10/watershed_rp_plots.ipynb). [Python Scripts](https://github.com/radical-cybertools/midas/tree/master/watershed/Vanilla)
+* Ioannis finished the watershed [Spark implementation](https://github.com/radical-cybertools/midas/blob/feature/watershed_spark/watershed/Spark/watershed.py). Data from Weak and Strong scaling experiments can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Spark/watershed_spark_plotting.ipynb)
+* Dask implementation is being debugged. It cannot scale for more than 512 images. Target 4096 images. 
+* Ioannis created an [EnTK prototype script](https://github.com/iceberg-project/Seals/blob/devel/EnTKdevel/SealsEnTKPrototype.ipynb) implementing the Seals pipeline as discussed and captured by [Brad's document](https://docs.google.com/document/d/1E79LfwXG1ZJ1fTQiGsDvSggE6BJSDEqAyHKcCxjqgoY/edit?ts=5af5d13e).
+* Ioannis and Brad had a hand's on call on how to use EnTK and RADICAL-Pilot.
+* Blob detector implementation is left behind mainly due to Watershed Dask implementation.
+
 ## 5/10/2018
 * Will executes strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP).
 * Dask implementation is ready for testing and experimentation. 
