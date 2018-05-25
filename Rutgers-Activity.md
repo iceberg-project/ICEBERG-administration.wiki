@@ -5,6 +5,7 @@
 * Ioannis created an [EnTK prototype script](https://github.com/iceberg-project/Seals/blob/devel/EnTKdevel/SealsEnTKPrototype.ipynb) implementing the Seals pipeline as discussed and captured by [Brad's document](https://docs.google.com/document/d/1E79LfwXG1ZJ1fTQiGsDvSggE6BJSDEqAyHKcCxjqgoY/edit?ts=5af5d13e).
 * Ioannis and Brad had a hand's on call on how to use EnTK and RADICAL-Pilot.
 * Blob detector implementation is left behind mainly due to Watershed Dask implementation.
+* Aymen walked through RADICAL-Pilot's and Ensemble Toolkit's documentation. In addition, he is reading for the ASIFT use case
 
 ## 5/10/2018
 * Will executes strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP).
