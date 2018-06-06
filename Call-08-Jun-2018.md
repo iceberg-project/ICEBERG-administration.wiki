@@ -30,6 +30,7 @@ Activity Reports:
 
 
 Discussion items:
-- Ensemble/Radical-Pilot Seals implementation (Giannis)
+- Ensemble/Radical-Pilot Seals implementation 
 - new WV imagery - selection, sorting, distribution
+- ASIFT use case
 - EarthCube highlights
