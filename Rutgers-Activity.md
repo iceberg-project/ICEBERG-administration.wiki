@@ -1,3 +1,5 @@
+## 6/07/2018 
+* Aymen is working on building PST model for the  ASIFT Use_Case, also working on Stage-1(Phase-1(Generate GCPs)) using Entk.
 ## 5/24/2018
 * Will executed strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP). The data from Strong and Weak scaling can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Vanilla/rpV0.47.10/watershed_rp_plots.ipynb). [Python Scripts](https://github.com/radical-cybertools/midas/tree/master/watershed/Vanilla)
 * Ioannis finished the watershed [Spark implementation](https://github.com/radical-cybertools/midas/blob/feature/watershed_spark/watershed/Spark/watershed.py). Data from Weak and Strong scaling experiments can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Spark/watershed_spark_plotting.ipynb)
