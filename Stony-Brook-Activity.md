@@ -1,3 +1,8 @@
+Jun 08, 2018
+- Complete end-to-end Jupyter notebook for seals training with counts
+- Bento at Bayesian Modeling for Socio-Environmental Data
+- Heather at EarthCube AHM
+
 May 25, 2018
 - Seals implemented via EnTK/Radical on bridges
 - attended NSF/PGC SmallSat Workshop
