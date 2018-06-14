@@ -1,5 +1,5 @@
 
-ICEBERG uses **[git-flow](http://nvie.com/posts/a-successful-git-branching-model/)** as branching model, with some simplifications. 
+ICEBERG uses **[git-flow](http://nvie.com/posts/a-successful-git-branching-model/)** as development and branching model, with some simplifications. 
 
 ## Development
 All development (i.e. commits to git) should be related to an issue or Pull Request
