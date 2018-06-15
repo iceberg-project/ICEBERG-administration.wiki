@@ -3,7 +3,7 @@ ICEBERG uses **[git-flow](http://nvie.com/posts/a-successful-git-branching-model
 
 ## Development
 All development (i.e. commits to git) should be related to an issue or Pull Request
-Any active development is done to branches based on the [Branch Naming](#branch-naming) procedure described below. When they are stable and tested, a Pull request is created towards the devel branch. At least one reviewer should check the Pull Request, before it is merged. 
+Any active development is done to branches based on the [Branch Naming](#branch-naming) procedure described below. When they are stable and tested, a Pull request is created towards the devel branch. At least one reviewer should check the Pull Request, before it is merged. Github allows protecting branches from direct commits. The master branch should be protected and commits should happen only through approved Pull Requests with at least one reviewer accepting.
 
 When a significant development phase is finished, and tested, a Pull Request will be submitted from Devel to Master. When that is merged we will consider everything released and ready for executing production runs
 
