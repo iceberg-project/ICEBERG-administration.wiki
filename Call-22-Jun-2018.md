@@ -32,4 +32,5 @@ Activity Reports:
 Discussion items:
 - Development, Branching, and Issue Tracking procedure
 - Penguins use case
+- SPACEWHALE
 - SCARS Highlights
