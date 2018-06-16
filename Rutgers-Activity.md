@@ -1,5 +1,5 @@
 ## 6/07/2018 
-* Aymen is working on building PST model for the  ASIFT Use_Case, also working on Stage1 (Phase-1 in the Use_Case (Generate GCPs)) using Entk.
+* Aymen is working on building PST model for the  ASIFT Use Case, also working on Stage1 (Phase-1 in the Use_Case (Generate GCPs)) using Entk.
 * Giannis finished and tested a RADICAL-Pilot script supporting the Seals use case. Waiting for data to run in scale
 * Will executed strong and weak scaling experiments with the Blob detector algorithm. Data with [RADICAL-Pilot](https://github.com/radical-experiments/midas_exps/blob/master/blobDetector/Vanilla/blobdetector_rp_plots.ipynb), data with [Spark](https://github.com/radical-experiments/midas_exps/blob/master/blobDetector/Spark/blobDetector_spark_plotting.ipynb)
 ## 5/24/2018
