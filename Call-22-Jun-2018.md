@@ -30,7 +30,7 @@ Activity Reports:
 
 
 Discussion items:
-- Development, Branching, and Issue Tracking procedure
 - Penguins use case
+- Development, Branching, and Issue Tracking procedure
 - SPACEWHALE
 - SCARS Highlights
