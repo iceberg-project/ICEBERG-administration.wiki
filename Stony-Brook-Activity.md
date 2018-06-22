@@ -1,3 +1,7 @@
+Jun 22, 2018
+- Supported EnTK tests of Seals use case
+- Investigating pan-sharpening alogrothms and implementation
+
 Jun 08, 2018
 - Complete end-to-end Jupyter notebook for seals training with counts
 - Bento at Bayesian Modeling for Socio-Environmental Data
