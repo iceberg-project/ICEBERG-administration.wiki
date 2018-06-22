@@ -1,3 +1,10 @@
+## 6/22/2018 
+* Giannis finished the development of Seals EnTK script based on ticket [#1](https://github.com/iceberg-project/Seals/issues/1) and [#5](https://github.com/iceberg-project/Seals/issues/5) of the Seal Use Case.
+* Giannis tested and executed some initial experiments with data provided by Brad. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/Seals/EnTKdevel/SealUseCaseScalingPlots.ipynb). Password will be sent on Slack.
+* Giannis created [development guidelines document](https://github.com/iceberg-project/ICEBERG-administration/wiki/Development,-Branching,-and-Issue-Tracking-procedure) to be discussed.
+* Aymen created the first stage from the PST model of the ASIFT use case using the RADICAL-EnTK. Waiting for rest of the [code](https://github.com/iceberg-project/ASIFT/issues/2). Initial script can be found [here](https://github.com/iceberg-project/ASIFT/blob/devel/EnTKscript/Asift_entk.py). Remote execution is delayed due to [RADICAL-Pilot Issue #1638](https://github.com/radical-cybertools/radical.pilot/issues/1638) and [SAGA Issue #676](https://github.com/radical-cybertools/saga-python/issues/676)
+* Aymen initiated test on local computer to complete the full pipeline and test it.
+
 ## 6/07/2018 
 * Aymen is working on building PST model for the  ASIFT Use Case, also working on Stage1 (Phase-1 in the Use_Case (Generate GCPs)) using Entk.
 * Giannis finished and tested a RADICAL-Pilot script supporting the Seals use case. Waiting for data to run in scale
