@@ -72,7 +72,7 @@ branch `master`.
 Cloning an existing project on GitHub
 -------------------------------------
 
-If you the project exists on GitHub but not locally, do the following:
+If your project exists on GitHub but not locally, do the following:
 
     cd ~/git
     git clone git@github.com:iceberg-project/example.git
@@ -92,7 +92,7 @@ synced with what is on GitHub:
 
 Development for a simple project with no review
 ---------------------------------------------------
-
+******* (below does not apply to ICEBERG.  Never push directly to 'master' or 'devel' branches) ********
 If it's really just one person doing a project and changes do not require review,
 it might be OK to work on the `master` branch.
 This single thread development is not good once a project gets
@@ -128,7 +128,7 @@ merge it into an existing branch or checkout as a new branch.  For instance:
     git checkout origin/new-feature  # if it doesn't already exist
 
 
-Development for a project with review required
+Development for a project with review required (ICEBERG workflow)
 ------------------------------------------------
 
 Any configured project should
@@ -181,7 +181,7 @@ Now send this up to github as a new branch:
 
 **The all important Pull Request process**
 
-- *Go to github and issue a pull request.*
+- *Go to github and issue a pull request to devel.*
 - Send email to relevant parties requesting review
 - If you get some comments that need to be addressed, do the following
   on your local `new-feature` branch:
@@ -220,6 +220,8 @@ Now pull a new feature branch from github to your local repo:
 
 If you just do `git pull origin new-feature` it will merge into your current
 branch (`master`).
+
+When a significant development phase is finished, and tested, a Pull Request will be submitted from Devel to Master. When that is merged we will consider everything released and ready for executing production runs
 
 
 ### Fetch vs. Pull
