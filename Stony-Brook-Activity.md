@@ -1,5 +1,5 @@
 Jul 20, 2018
-- Met with Mark S. Prototype of LandCover use case in work
+- Met with Mark S., prototype of LandCover use case in work
 - Whales project started
 
 Jun 22, 2018
