@@ -33,5 +33,6 @@ Activity Reports:
 
 Discussion items:
 - Update of all use cases
+  - SRS documents
 - 2018-19 Antarctic tasking
 - Annual report
