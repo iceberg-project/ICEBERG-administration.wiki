@@ -1,3 +1,7 @@
+## 7/20/2018 
+
+
+
 ## 6/22/2018 
 * Giannis finished the development of Seals EnTK script based on ticket [#1](https://github.com/iceberg-project/Seals/issues/1) and [#5](https://github.com/iceberg-project/Seals/issues/5) of the Seal Use Case. Code is [here](https://github.com/iceberg-project/Seals/blob/devel/EnTKdevel/entk_script.py)
 * Giannis tested and executed some initial experiments with data provided by Brad. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/Seals/EnTKdevel/SealUseCaseScalingPlots.ipynb). Password will be sent on Slack.
