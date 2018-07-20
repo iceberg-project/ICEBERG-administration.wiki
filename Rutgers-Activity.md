@@ -2,8 +2,8 @@
 * Giannis develops Seals EnTK script based EnTK 0.7. Code is [here](https://github.com/iceberg-project/Seals/blob/feature/EnTK_v0.7.2/EnTKdevel/entk_script.py)
 * Giannis runs strong and weak scaling experiments with 16 pipelines using a single image. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb). Password will be sent on Slack.
 * Giannis created [software requirements specification document](https://github.com/iparask/iceberg_meetings/tree/master/srs_documents) to be discussed, after syncing with Matteo.
-* Aymen updated ASIFT EnTK script with the latest version of ASIFT code and runs strong and weak scaling experiments on Comet.
-
+* Aymen developed the ASIFT EnTk script based on the new EntK 0.7.
+* Aymen updated ASIFT EnTK script with the latest version of ASIFTv2 code and runs strong and weak scaling experiments on Comet.
 
 ## 6/22/2018 
 * Giannis finished the development of Seals EnTK script based on ticket [#1](https://github.com/iceberg-project/Seals/issues/1) and [#5](https://github.com/iceberg-project/Seals/issues/5) of the Seal Use Case. Code is [here](https://github.com/iceberg-project/Seals/blob/devel/EnTKdevel/entk_script.py)
