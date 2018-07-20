@@ -1,5 +1,5 @@
 Zoom Link:
-(can we regularly put the zoom link in these call summaries? I'm always having go dig to find the regular meeting link. - Mike M)
+(can we regularly put the zoom link in these call summaries? I'm always having to dig to find the regular meeting link every 2 weeks. - Mike M)
 
 Attendees:
 
