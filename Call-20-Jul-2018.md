@@ -1,5 +1,4 @@
-Zoom Link:
-(can we regularly put the zoom link in these call summaries? I'm always having to dig to find the regular meeting link every 2 weeks, especially if I'm on a different machine. Feel free to replace this comment with it. - Mike M)
+Zoom Link: https://zoom.us/j/499136917 
 
 Attendees:
 
