@@ -1,6 +1,5 @@
 Jul 20, 2018
 - Met with Mark S., prototype of LandCover use case in work
-- Whales project started
 
 Jun 22, 2018
 - Supported EnTK tests of Seals use case
