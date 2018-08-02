@@ -35,3 +35,5 @@ Activity Reports:
 
 Discussion items:
 - Rivers update (Vena)
+- Seals - testing suite
+- ASIFT
