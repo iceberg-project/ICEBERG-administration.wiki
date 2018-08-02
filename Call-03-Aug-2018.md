@@ -37,3 +37,5 @@ Discussion items:
 - Rivers update (Vena)
 - Seals - testing suite
 - ASIFT
+- LandCover
+- Annual report
