@@ -38,4 +38,4 @@ Discussion items:
 - Seals - testing suite
 - ASIFT
 - LandCover
-- Annual report
+- Annual report - by Aug 10
