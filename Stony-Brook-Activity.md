@@ -1,3 +1,6 @@
+Aug 03, 2018
+- Implementing atmospheric correction algorithm for LandCover
+- Reviewed 
 Jul 20, 2018
 - Met with Mark S., prototype of LandCover use case in work
 
