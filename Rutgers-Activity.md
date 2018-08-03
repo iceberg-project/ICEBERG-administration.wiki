@@ -1,3 +1,9 @@
+## 8/3/2018 
+* Giannis opened PR for Seals EnTK v 0.7 script. PR is [here](https://github.com/iceberg-project/Seals/pull/8)
+* Giannis runs strong and weak scaling experiments with 8 pipelines using a single image. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb). Password will be sent on Slack.
+* Aymen developed the ASIFT EnTk script based on the new EntK 0.7. the code is [here](https://github.com/iceberg-project/ASIFT/blob/devel/EnTKscript/ASIFTv2_EnTk.py)
+* Aymen started strong and weak scaling experiments on Comet with ASIFT.
+
 ## 7/20/2018 
 * Giannis develops Seals EnTK script based EnTK 0.7. Code is [here](https://github.com/iceberg-project/Seals/blob/feature/EnTK_v0.7.2/EnTKdevel/entk_script.py)
 * Giannis runs strong and weak scaling experiments with 8 pipelines using a single image. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb). Password will be sent on Slack.
