@@ -1,6 +1,8 @@
 Aug 03, 2018
 - Implementing atmospheric correction algorithm for LandCover
-- Reviewed 
+- Reviewed Seals EnTK v 0.7.3
+- Developing test/versioning scheme for Seals
+
 Jul 20, 2018
 - Met with Mark S., prototype of LandCover use case in work
 
