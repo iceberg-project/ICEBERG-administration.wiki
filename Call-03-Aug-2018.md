@@ -35,7 +35,7 @@ Activity Reports:
 
 Discussion items:
 - Rivers update (Vena)
-- Seals - testing suite
 - ASIFT
 - LandCover
+- Seals - testing suite
 - Annual report - by Aug 10
