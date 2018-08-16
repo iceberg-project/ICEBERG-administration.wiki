@@ -34,8 +34,7 @@ Activity Reports:
 
 
 Discussion items:
-- Seals - testing, ablation study
-- ASIFT
-- LandCover
+- Questions arising from the activity reports?
 - Annual report
 - PGC/Fridge/TACC
+- What does "success" look like for each use case? (related to above agenda item discussion)
