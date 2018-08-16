@@ -34,7 +34,7 @@ Activity Reports:
 
 
 Discussion items:
+- Seals - testing, ablation study
 - ASIFT
 - LandCover
-- Seals - testing suite
 - Annual report
