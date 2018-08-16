@@ -1,5 +1,5 @@
 ## 8/16/2018
-* Aymen ran the Strong/weak scaling for the ASIFT(PHASE1).
+* Aymen ran the Strong/weak scaling for the ASIFT(PHASE1) on COMET.
 * Aymen created Jupyter Notebook contains all of the plots, the hypothesis of the problem and what is the next step. [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/AymenNoteBook.ipynb). password will be shared on slack.
 
 ## 8/3/2018 
