@@ -35,6 +35,6 @@ Activity Reports:
 
 Discussion items:
 - Questions arising from the activity reports?
-- Annual report
+- Annual report (Questions about how our activities fit into NSF's categories)
 - PGC/Fridge/TACC
 - What does "success" look like for each use case? (related to above agenda item discussion)
