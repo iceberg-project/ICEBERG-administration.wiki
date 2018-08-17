@@ -1,5 +1,8 @@
 Aug 17, 2018
-- 
+- Identified benchmark images for Seals testing
+- Reviewed ASIFT Phase 1 Notebook
+- Contacted PGC for LandCover imagery
+
 Aug 03, 2018
 - Implementing atmospheric correction algorithm for LandCover
 - Reviewed Seals EnTK v 0.7.3
