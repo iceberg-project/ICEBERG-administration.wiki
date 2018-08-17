@@ -1,3 +1,5 @@
+Aug 17, 2018
+- 
 Aug 03, 2018
 - Implementing atmospheric correction algorithm for LandCover
 - Reviewed Seals EnTK v 0.7.3
