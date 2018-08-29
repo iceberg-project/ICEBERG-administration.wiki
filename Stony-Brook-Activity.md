@@ -1,7 +1,8 @@
 Aug 31, 2018
-- Prototype LandCover code
-- Use Case SRSs
-
+- Brad has some prototype LandCover code that identifies suitable areas of similar spectral signature and varied brightness for use in atmospheric correction.
+- We worked on further expansion of the Use Case SRSs.
+- We are creating the Seals validation suite which will consist of scenes with various lighting/conditions.  The 
+predicted_shapefiles out is required for baseline comparison.
 Aug 17, 2018
 - Identified benchmark images for Seals testing
 - Reviewed ASIFT Phase 1 Notebook
