@@ -3,6 +3,7 @@ Aug 31, 2018
 - We worked on further expansion of the Use Case SRSs.
 - We are creating the Seals validation suite which will consist of scenes with various lighting/conditions.  The 
 predicted_shapefiles out is required for baseline comparison.
+
 Aug 17, 2018
 - Identified benchmark images for Seals testing
 - Reviewed ASIFT Phase 1 Notebook
