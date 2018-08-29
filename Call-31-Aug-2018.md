@@ -35,4 +35,4 @@ Activity Reports:
 
 Discussion items:
 - Questions arising from the activity reports?
-- Annual report (Questions about how our activities fit into NSF's categories)
+- Annual report 
