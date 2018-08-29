@@ -35,4 +35,4 @@ Activity Reports:
 
 Discussion items:
 - Questions arising from the activity reports?
-- Annual report 
+- Brad to present his work on automating atmospheric correction
