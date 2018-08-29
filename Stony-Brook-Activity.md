@@ -1,4 +1,4 @@
-Aug 30, 2018
+Aug 31, 2018
 - Prototype LandCover code
 - Use Case SRSs
 
