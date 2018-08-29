@@ -1,3 +1,7 @@
+Aug 30, 2018
+- Prototype LandCover code
+- Use Case SRSs
+
 Aug 17, 2018
 - Identified benchmark images for Seals testing
 - Reviewed ASIFT Phase 1 Notebook
