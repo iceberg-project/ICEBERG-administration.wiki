@@ -1,7 +1,7 @@
 Friday 2018.8.31:
 ASIFT Performance analysis... useful for guiding tiling exercises for machine-specific implementation.
 
-
+------------------------------------------------------------------------------------------------------
 
 
 
