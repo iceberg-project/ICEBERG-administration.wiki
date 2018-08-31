@@ -2,14 +2,15 @@
 * Identified that the filesystem used and the used method of execution are the main reasons behind the behavior of the strong and weak scaling results. [This notebook](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseReport.ipynb) shows the methodology used.
 * We had a meeting with Brad that started laying down the next steps for the two use case under development
 * Giannis and Shantenu attended the Earthcude workshop last week.
+* Aymen is Investigating different Image matching and Image comparing algorithms.
+* Aymen Implemented the adaptive EnTK script and finished the Full Pipeline stages and committed the code to GitHub the code can be found [here] (https://github.com/iceberg-project/ASIFT/blob/feature/adaptive/EnTKscript/ASIFTv2_EnTk.py)
 
 ## 8/16/2018
 * Aymen ran the Strong/weak scaling for the ASIFT(PHASE1) on COMET.
 * Aymen created Jupyter Notebook contains all of the plots, the hypothesis of the problem and what is the next step. [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/AymenNoteBook.ipynb). password will be shared on slack.
 * Giannis further investigates the reasons behind the strong and weak scaling performance numbers (found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb)).
 * Giannis started experimentation with EnTK 0.7.
-
-
+ 
 ## 8/3/2018 
 * Giannis opened PR for Seals EnTK v 0.7 script. PR is [here](https://github.com/iceberg-project/Seals/pull/8)
 * Giannis runs strong and weak scaling experiments with 8 pipelines using a single image. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb). Password will be sent on Slack.
