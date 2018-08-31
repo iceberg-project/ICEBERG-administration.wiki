@@ -4,7 +4,7 @@
 * Giannis and Shantenu attended the Earthcude workshop last week.
 * Aymen is Investigating different Image matching and Image comparing algorithms.
 * Aymen Implemented the adaptive EnTK script and finished the Full Pipeline stages and committed the code to GitHub the 
-  code can be found [here] https://github.com/iceberg-project/ASIFT/blob/feature/adaptive/EnTKscript/ASIFTv2_EnTk.py .
+  code can be found [here](https://github.com/iceberg-project/ASIFT/blob/feature/adaptive/EnTKscript/ASIFTv2_EnTk.py).
 
 ## 8/16/2018
 * Aymen ran the Strong/weak scaling for the ASIFT(PHASE1) on COMET.
