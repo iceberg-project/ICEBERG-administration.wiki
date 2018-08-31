@@ -1,3 +1,13 @@
+Friday 2018.8.31:
+ASIFT Performance analysis... useful for guiding tiling exercises for machine-specific implementation.
+
+
+
+
+
+
+
+
 The past two weeks have been full of much ado about other things. Before leaving for Greenland (4/18), The Boulder team plans to:
 
 * Complete ASIFT Use Case document draft, to more formally flesh-out the diagram I shared last time.
