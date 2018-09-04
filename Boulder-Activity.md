@@ -3,7 +3,7 @@ Sept 14, 2018:
 
 For this test, the code was run on a 12-core Intel Xeon machine with 48 GB RAM, running Kubuntu 16.04. The absolute numbers obviously depend on the machine being used, but the performance scaling should be consistent across platforms and machines.
 
-![](       ASIFT/PHASE_1_KEYPOINT_GENERATION/Performance Plotting/ASIFT_performance_plots_v2.png)
+![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/ASIFT_performance_plots_v2.png)
 
 For this test, two equal-sized square images are used, each part of a WorldView-1 satellite image. Images sizes go from 500 to 6000 pixels on a side, giving 0.5 to 72 Mpx data volumes for image1+image2 (x-axis). The performance of ASIFT memory usage scales approximately linearly with time. (The curve is an A*n + B*sqrt(n) function, but as n grows the performance asymptotes to O(n).)  The execution time scales approximately quadratically with image size, given here in CPU-seconds (divide by ~12 to get the total execution time on the machine with 12 cores, scale accordingly for more highly-parallel machines).
 
