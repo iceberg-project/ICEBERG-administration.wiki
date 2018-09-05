@@ -12,11 +12,11 @@ It is obvious we can scale up the time performance by moving to GPU or highly-pa
 
 An example image is posted here, using 2 satellite images over Antarctica's Dry Valleys in 2010 and 2016, using a 2000x2000 pixel tile from each image. The tiles cover roughly the same area, although snow cover and lighting vary somewhat between each image.  The matches (shown by all the lines between the tiles) are split between "good" matches (matching the same location on each image) and "poor" matches. A topologically-consistent version of the RANSAC algorithm will be used to help filter out the bad results. There are 790 matches here, only 1-2 dozen are needed to properly pin down an image, so filtering can be aggressive in these cases. Also, in regions of low contrast (such as the rock formations in the valley), few matches are found, in precisely the non-changinge areas of the image we'd most like to match, so it will be necessary to contrast-scale the images to hopefully pick out these more subtle features.  This will require an order-of-magnitude more processing power (running ASIFT on multiple versions of each source image against multiple versions of each output) but we can discuss how to best scale this up.
 
-**Tiles horizontally aligned:**
+Tiles horizontally aligned:
 ![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/perftest_2000_2000/output_hori.png)
 
-**Tiles vertically aligned:**
-![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/perftest_2000_2000/output_vert_rich.png)
+Tiles vertically aligned:
+![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/perftest_2000_2000/output_vert.png)
 ------------------------------------------------------------------------------------------------------
 
 ------------------------------------------------------------------------------------------------------
