@@ -7,7 +7,7 @@ For this test, the code was run on a 12-core Intel Xeon machine with 48 GB RAM, 
 I ran three sets of tests, with 10 iterations on each data-point:
 * Scale both images up, from 500x square (0.25 megapixels) to 7500x square (56.25 megapixels each).
 * Scale the "Source" image from 500-7500 pixels, leave the "Target" image constant at 3000x pixels (9 megapixels).
-* Leave the "Source" image #1 constant at 3000x3000 pixels, scale the "Target" image from 500-7500 pixels.
+* Leave the "Source" image #1 constant at 3000x pixels, scale the "Target" image from 500-7500 pixels.
 
 ![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/ASIFT_performance_plots_v2.2.png?raw=true)
 
