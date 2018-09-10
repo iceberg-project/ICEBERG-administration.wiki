@@ -5,9 +5,9 @@ To inform the use of the ASIFT executable as we port it to the server environmen
 For this test, the code was run on a 12-core Intel Xeon machine with 48 GB RAM, running Kubuntu 16.04. The absolute numbers depend on the machine being used, but the performance scaling should be consistent across platforms and machines.
 
 I ran three sets of tests, with 10 iterations on each data-point:
-* Scale both images up, from 500x500 square (0.25 megapixels) to 7500x7500 square (56.25 megapixels each).
-* Leave the "Source" image #1 constant at 3000x3000 pixels, scale the "Target" image from 500-7500 pixels.
+* Scale both images up, from 500x square (0.25 megapixels) to 7500x square (56.25 megapixels each).
 * Scale the "Source" image from 500-7500 pixels, leave the "Target" image constant at 3000x pixels (9 megapixels).
+* Leave the "Source" image #1 constant at 3000x3000 pixels, scale the "Target" image from 500-7500 pixels.
 
 ![](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/PHASE_1_KEYPOINT_GENERATION/Performance%20Plotting/ASIFT_performance_plots_v2.2.png?raw=true)
 
