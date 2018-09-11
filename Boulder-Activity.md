@@ -1,6 +1,6 @@
 Sept 14, 2018:
 
-To inform the use of the ASIFT executable as we port it to the server environment, I ran a performance analysis to see how the executable scales with respect to image size. This will help inform what size tiles we need to use and what stategies of tiling are necessary. I was particularly interested to see which input image (the "Source" image or "Target" image) was the primary bottleneck for performance, i.e. if one mattered more than the other.
+To inform the use of the ASIFT executable on large satellite images, I ran a performance analysis to see how the executable scales with respect to image size. This will help inform what size tiles we need to use and what stategies of tiling are necessary. I was particularly interested to see which input image (the "Source" image or "Target" image) was the primary bottleneck for performance, i.e. if one mattered more than the other.
 
 For this test, the code was run on a 12-core Intel Xeon machine with 48 GB RAM, running Kubuntu 16.04. The absolute numbers depend on the machine being used, but the performance scaling *should* be consistent across platforms and machines.  I used output from the "/usr/bin/time -l" to record the execution time ("system" + "user" time) and maximum memory used for each ASIFT run.
 
