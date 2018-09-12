@@ -1,3 +1,12 @@
+Sep 14, 2018
+- CI team (Brad, Shantenu, Matteo, Giannis, Aymen, Vivek) met for a full day at Rutgers
+  - discussed LandCover use case in detail
+  - filled in SRSs
+  - set Seals processing milestone for mid-December
+  - discussed longer term storage and performance considerations
+- We are finishing Seals retraining 
+- Development continues on LandCover code
+
 Aug 31, 2018
 - Brad has some prototype LandCover code that identifies suitable areas of similar spectral signature and varied brightness for use in atmospheric correction.
 - We worked on further expansion of the Use Case SRSs.
