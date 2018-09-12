@@ -4,7 +4,8 @@ Sep 14, 2018
   - filled in SRSs
   - set Seals processing milestone for mid-December
   - discussed longer term storage and performance considerations
-- We are finishing Seals retraining 
+  - reviewed Radical Pilot installation and operation
+- We are finishing a Seals retraining run 
 - Development continues on LandCover code
 
 Aug 31, 2018
