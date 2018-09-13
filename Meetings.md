@@ -18,7 +18,7 @@ Participants:
 
 ## Agendas
 ### Year 1
-* [[Call 14-Sep-2018|Call-14-Sep-2018]]
+* No meeting Sep 14
 * [[Call 31-Aug-2018|Call-31-Aug-2018]]
 * [[Call 17-Aug-2018|Call-17-Aug-2018]]
 * [[Call 03-Aug-2018|Call-03-Aug-2018]]
