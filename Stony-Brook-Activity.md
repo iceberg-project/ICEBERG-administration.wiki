@@ -1,3 +1,6 @@
+Sep 28, 2018
+
+
 Sep 14, 2018
 - CI team (Brad, Shantenu, Matteo, Giannis, Aymen, Vivek) met for a full day at Rutgers
   - discussed LandCover use case in detail
