@@ -38,5 +38,5 @@ Discussion items:
 - Rivers Use Case (Vena, Samira, Enbo)
 - Use case fault tolerance (Giannis)
 - ASIFT image scaling (Mike M)??
-- Github - we need to scrub all DG imagery from public repositories.  What are alternatives (private repos, Google docs?)
+- Github - we cannot have DG imagery in any public repositories.  What are alternatives (private repos, Google docs?)
 - ECSS - https://www.xsede.org/web/site/for-users/ecss/ecss-justification
