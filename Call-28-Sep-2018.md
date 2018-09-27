@@ -36,7 +36,7 @@ Activity Reports:
 Discussion items:
 - Questions arising from the activity reports/SRS updates?
 - Rivers Use Case (Vena, Samira, Enbo)
-- Seals load balancing (Giannis)
+- Use case fault tolerance (Giannis)
 - ASIFT image scaling (Mike M)??
 - Github - we need to scrub all DG imagery from public repositories.  What are alternatives (private repos, Google docs?)
 - ECSS - https://www.xsede.org/web/site/for-users/ecss/ecss-justification
