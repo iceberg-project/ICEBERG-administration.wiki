@@ -2,6 +2,7 @@ Sep 28, 2018
 - held telecon with Polar-TEP  (http://www.polarview.org/) to discuss possible crossovers
 - analyzing github restructuring, Seals use case will be an example to better organize code according 
 to function for easier transfer and maintenance
+
    ** old ICEBERG-code repo will be removed after this meeting ** 
 
 
