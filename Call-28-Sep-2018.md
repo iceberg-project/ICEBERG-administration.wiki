@@ -34,7 +34,7 @@ Activity Reports:
 
 
 Discussion items:
-- Questions arising from the activity reports?
+- Questions arising from the activity reports/SRS updates?
 - Rivers Use Case (Vena, Samira, Enbo)
 - Seals load balancing (Giannis)
 - ASIFT image scaling (Mike M)??
