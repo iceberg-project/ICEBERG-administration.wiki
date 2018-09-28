@@ -4,7 +4,7 @@ Sep 28, 2018
 to function for easier transfer and maintenance
 
    ** old ICEBERG-code repo will be removed after this meeting ** 
-- merged one Seals pull request, closing 4 issues:
+- merged one Seals pull request, closing 4 issues (2 pull requests pending):
   - ablation study (binary vs. 11 classes)
   - deployment Jupyter notebook
   - adjusted lower threshold on patch intensity filter
