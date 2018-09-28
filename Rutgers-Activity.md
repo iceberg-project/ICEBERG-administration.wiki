@@ -1,3 +1,10 @@
+## 9/28/2018
+* Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library
+* Aymen partially updated the ASIFT srs document and will keep updating the document with the new requirement.
+* Aymen Profiled the execution of the ASIFT on XSEDE Bridges for (execution time and memory consumption) in different tif 
+  images.
+* Aymen Started new experiments for the new Entk ASIFTv2.1 code.
+ 
 ## 8/31/2018
 * Identified that the filesystem used and the used method of execution are the main reasons behind the behavior of the strong and weak scaling results. [This notebook](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseReport.ipynb) shows the methodology used.
 * We had a meeting with Brad that started laying down the next steps for the two use case under development
