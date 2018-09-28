@@ -4,8 +4,11 @@ Sep 28, 2018
 to function for easier transfer and maintenance
 
    ** old ICEBERG-code repo will be removed after this meeting ** 
-
-
+- merged one Seals pull request, closing 4 issues:
+  - ablation study (binary vs. 11 classes)
+  - deployment Jupyter notebook
+  - adjusted lower threshold on patch intensity filter
+  - new pipeline that counts and detects the location of each seal
 
 Sep 14, 2018
 - CI team (Brad, Shantenu, Matteo, Giannis, Aymen, Vivek) met for a full day at Rutgers
