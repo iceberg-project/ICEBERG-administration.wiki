@@ -1,6 +1,6 @@
 ## 9/28/2018
 * Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library
-* Aymen partially updated the ASIFT srs document and will keep updating the document with the new requirement.
+* Aymen partially updated the ASIFT srs document and will keep updating the document with the new requirements.
 * Aymen Profiled the execution of the ASIFT on XSEDE Bridges for (execution time and memory consumption) in different tif 
   images.
 * Aymen Started new experiments for the new Entk ASIFTv2.1 code.
