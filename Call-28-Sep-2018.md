@@ -39,4 +39,5 @@ Discussion items:
 - Use case fault tolerance (Giannis)
 - ASIFT image scaling (Mike M)
 - Github - we cannot have DG imagery in any public repositories.  What are alternatives (private repos, Google docs?)
-- ECSS - https://www.xsede.org/web/site/for-users/ecss/ecss-justification
+- ECSS - https://www.xsede.org/web/site/for-users/ecss/ecss-justification (Shantenu)
+- New ICEBERG public website (example: https://pangeo-data.github.io/about/) (Heather)
