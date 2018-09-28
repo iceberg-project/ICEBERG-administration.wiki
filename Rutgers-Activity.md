@@ -2,7 +2,9 @@
 * Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library [ASIFTv2.1 EnTK Code](https://gist.github.com/AymenFJA/f275e315b2aa3790f4517b8acfceda6f)
 * Aymen partially updated the ASIFT srs document and will keep updating the document with the new requirements.
 * Aymen Started new experiments for the new Entk ASIFTv2.1 code.
- 
+* Giannis implemented feature 4.1 of the SRS document, as well as, Command Line Interface.
+* A Pull Request is submitted. Link can be found [here](https://github.com/iceberg-project/Seals/pull/32)
+
 ## 8/31/2018
 * Identified that the filesystem used and the used method of execution are the main reasons behind the behavior of the strong and weak scaling results. [This notebook](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseReport.ipynb) shows the methodology used.
 * We had a meeting with Brad that started laying down the next steps for the two use case under development
