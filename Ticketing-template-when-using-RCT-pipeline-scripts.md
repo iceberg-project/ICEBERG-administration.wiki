@@ -35,4 +35,6 @@ In order to determine the session id, you can look for a folder that is created 
 
 Sometimes the above two steps may not be enough, the developers might require to take a look at the entire sandbox. You may either downlod the entire sandbox from the remote machine (using  scp/gsiscp), zip the folder, and attach it to the ticket or provide access to the sandbox on the remote machine.
 
-If you are not sure where to open a ticket please prefer the use case repo
+If you are not sure where to open a ticket please prefer the use case repo.
+
+Also report the Python you are using as well as the `radical-stack`
