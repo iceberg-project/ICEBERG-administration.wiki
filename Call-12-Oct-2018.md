@@ -36,5 +36,4 @@ Activity Reports:
 Discussion items:
 - Questions arising from the activity reports/SRS updates?
 - Seals load balancing (Giannis)
-- ASIFT image scaling (Mike M)
-- New ICEBERG public website (example: https://pangeo-data.github.io/about/) (Heather)
+- GSI position paper (http://gsi.cigi.illinois.edu/workshop3/)
