@@ -1,3 +1,8 @@
+Oct 12, 2018
+- created ICEBERG Google Docs and invited all users.  Looks like we have 15 GB there for free.
+- setup LandCover github structure
+- exercised EnTK from desktop VM
+ 
 Sep 28, 2018
 - held telecon with Polar-TEP  (http://www.polarview.org/) to discuss possible crossovers
 - analyzing github restructuring, Seals use case will be an example to better organize code according 
