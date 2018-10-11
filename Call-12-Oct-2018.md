@@ -39,3 +39,4 @@ Discussion items:
 - LandCover Use Case [Image Pre-Processing](https://drive.google.com/drive/folders/1RvY-c157CQEyoM1LO08l3lx6GEOcJ_xs)
 - GSI position paper (http://gsi.cigi.illinois.edu/workshop3/)
 - next XSEDE proposal due in January (Shantenu)
+- sending design documents to PolarTEP (what do we need to send them); nagging them for documents
