@@ -1,6 +1,7 @@
 Oct 12, 2018
 - created ICEBERG Google Docs and invited all users.  Looks like we have 15 GB there for free.
 - setup LandCover github structure
+- cleaned ICEBERG-admin repo
 - exercised EnTK from desktop VM
  
 Sep 28, 2018
