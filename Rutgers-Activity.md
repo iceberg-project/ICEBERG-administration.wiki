@@ -1,7 +1,7 @@
 ## 10/12/2018
 * Giannis resolved the EnTK issues that Brad faced in issue [#33 of the Seals Repo](https://github.com/iceberg-project/Seals/issues/33) and updated EnTK instructions.
 * Giannis restructured the Seals repo.
-* [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+* [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones).
 
 ## 9/28/2018
 * Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library [ASIFTv2.1 EnTK Code](https://gist.github.com/AymenFJA/f275e315b2aa3790f4517b8acfceda6f)
