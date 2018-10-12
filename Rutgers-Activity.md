@@ -3,12 +3,11 @@
 * Giannis restructured the Seals repo.
 * [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones).
 * Aymen Last Monday (october/8/2018) Meeting with Mike : 
-  1. Aymen Opened a ticket for the ASIFT_SRS document link for the ticket is [HERE](https://github.com/iceberg- 
-     project/ASIFT/issues/10).
-  2. Aymen Opened a ticket for the ASIFT PHASE2(RANSAC QUALITY FILTER) with Mike to follow the progress of the Phase2 
+  1. Aymen opened a ticket for the ASIFT_SRS document link for the ticket is [HERE](https://github.com/iceberg-project/ASIFT/issues/10).
+  2. Aymen opened a ticket for the ASIFT PHASE2(RANSAC QUALITY FILTER) with Mike to follow the progress of the Phase2 
      ticket is [HERE](https://github.com/iceberg-project/ASIFT/issues/11).
-  3. Aymen And Mike decided to redesign the workflow diagram for Phase3 and Phase4.
-  4. Aymen is Profiling the ASIFTv2.1 without the EnTK on Bridges.
+  3. Aymen and Mike decided to redesign the workflow diagram for Phase3 and Phase4.
+  4. Aymen is profiling the ASIFTv2.1 without the EnTK on Bridges.
    
 ## 9/28/2018
 * Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library [ASIFTv2.1 EnTK Code](https://gist.github.com/AymenFJA/f275e315b2aa3790f4517b8acfceda6f)
