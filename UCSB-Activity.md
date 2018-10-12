@@ -1,3 +1,27 @@
+**10/12/2018**
+
+In the second attempt, windows of 227 × 227 pixels were defined in the WorldView2 satellite imagery. The defined 332 regions of interest (ROI’s) were consisted of four classes:
+1.	Large river (134 ROI’s)
+2.	Small river (119 ROI’s)
+3.	Crevasse (40 ROI’s)
+4.	Ice/slush (39 ROI’s)
+
+We fine-tuned a pretrained AlexNet convolutional neural network to perform classification in the WorldView2 satellite imagery. The network requires input images of size 227-by-227-by-3 (3 is the number of color channels), and outputs a label for the feature in the image together with the probabilities for each of the classes.
+
+We performed the following steps:
+* Loaded the 333 images as an image datastore.
+* Divided the data into training (80%) and validation (20%) data sets.
+* Replaced the last three layers of the pretrained AlexNet with a fully connected layer, a softmax layer, and a classification output layer. 
+* Set the fully connected layer to have the same size as the number of classes (four classes). 
+* Increased the WeightLearnRateFactor and BiasLearnRateFactor values of the fully connected layer to 20.
+* Set the initial learning rate to a small value of 0.0001.
+
+We reached the classification accuracy of 91% on the validation set.
+
+
+
+**09/28/2018**
+
 The goal of the first attempt was to design a supervised method to estimate probabilities of actively flowing supraglacial streams and glacio-hydrological features such as crevasses, slush, and ice in high-resolution multispectral WorldView2 satellite imagery collected over the Greenland ice sheet ablation zone on July 2012.
  
 Firstly, 565 windows of 25 × 25 pixels were defined in the WorldView2 satellite imagery. The defined 565 regions of interest (ROI’s) were consisted of six classes:
