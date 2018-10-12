@@ -1,6 +1,6 @@
 The goal of the first attempt was to design a supervised method to estimate probabilities of actively flowing supraglacial streams and glacio-hydrological features such as crevasses, slush, and ice in high-resolution multispectral WorldView2 satellite imagery collected over the Greenland ice sheet ablation zone on July 2012.
  
-Firstly, 565 windows of 25 × 25 pixels were defined in the in the WorldView2 satellite imagery. The defined 565 regions of interest (ROI’s) were consisted of six classes:
+Firstly, 565 windows of 25 × 25 pixels were defined in the WorldView2 satellite imagery. The defined 565 regions of interest (ROI’s) were consisted of six classes:
 1.	Large river (170 ROI’s)
 2.	Lake (28 ROI’s)
 3.	Small river (139 ROI’s)
