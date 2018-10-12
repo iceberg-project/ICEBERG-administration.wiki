@@ -34,7 +34,7 @@ Activity Reports:
 
 
 Discussion items:
-- Questions arising from the activity reports/SRS updates
+- Use case Activity Reports/tickets
 - timeline for ICEBERG release
 - LandCover Use Case [Image Pre-Processing](https://drive.google.com/drive/folders/1RvY-c157CQEyoM1LO08l3lx6GEOcJ_xs)
 - GSI position paper (http://gsi.cigi.illinois.edu/workshop3/)
