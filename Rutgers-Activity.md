@@ -1,4 +1,4 @@
-## 9/28/2018
+## 10/12/2018
 * Giannis resolved the EnTK issues that Brad faced in issue [#33 of the Seals Repo](https://github.com/iceberg-project/Seals/issues/33) and updated EnTK instructions.
 * Giannis restructured the Seals repo.
 * [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
