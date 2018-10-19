@@ -7,3 +7,4 @@
 * [[Rutgers|Rutgers Activity]]
 * [[Stony Brooks|Stony Brook Activity]]
 * [[UCSB|UCSB Activity]]
+* [[CI meeting notes]]
