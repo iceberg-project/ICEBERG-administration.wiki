@@ -1,0 +1,18 @@
+# 10/19/2018
+
+## Agenda
+1) Validation Suites for all use cases: Discuss what the input/output might be.
+2) SRS documents. As per Heather’s request let’s try to have a version 1 of the Seals use case and then find the common parts between use cases.
+3) Tickets from use cases
+4) Any other business
+
+## Discussion
+Item 1: There is an access point to Google Drive with the input and output
+
+Item 2: Finalized the Seals use case SRS document.
+
+Item 3: Discussed the tickets on Seals, and ASIFT based on the milestones:
+   - [Seals Milestone Issues](https://github.com/iceberg-project/Seals/milestone/1)
+   - [ASIFT Milestone Issues](https://github.com/iceberg-project/ASIFT/milestone/1)
+
+Item 4: Discussed LandCover use case: 1) Brad send a Pipeline figure in the CI mailing list. 2) The whole dataset is about 100TB with 30k images 3) Open a ticket with XSEDE about data policy for 100TB
