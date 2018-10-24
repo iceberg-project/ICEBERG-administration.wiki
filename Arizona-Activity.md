@@ -4,5 +4,5 @@ Posted half the benchmark images for testing to the drive. Brian (undergrad) cle
 # **12 OCT 2018**
  We welcomed a new undergraduate physics & astronomy major/computer science minor, Brian to our team! Created a python script for the atmospheric regressions relative to band 8 to average atmospheric scattering effects: reads in groups of .txt files from separate photo image folders and returns output file in each image folder with values needed for image correction. Looking into atmospheric correction models and how the accuracy compares to our manual method. Looking into IDL and automation for raw image>T.O.A. image and atmcorr image>surface reflectance image. 
 
-# ****
+# **30 MAR 2018**
 Working through atmospheric correction techniques, including both image-derived and model-based techniques.  This might be a good topic to discuss in the not-so-distant future, considering its ubiquity in characterizing (and quantifying) the spectral properties of surfaces.
