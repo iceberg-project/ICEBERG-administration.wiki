@@ -36,5 +36,5 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - SRSs - Seals release v1.0 - Non-functional Requirements
-- Load balancing?
+- ICEBERG website/logo
 - Machine learning synergies - Rivers/Seals/Penguins/LandCover?
