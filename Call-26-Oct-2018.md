@@ -37,4 +37,4 @@ Discussion items:
 - Use case Activity Reports/tickets
 - SRSs - Seals release v1.0 - Non-functional Requirements
 - Load balancing?
-- Machine learning synergies - Rivers/Seals/Penguins/LandCover
+- Machine learning synergies - Rivers/Seals/Penguins/LandCover?
