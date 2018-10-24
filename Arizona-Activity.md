@@ -1,1 +1,5 @@
+# **26 OCT 2018**
 Posted half the benchmark images for testing to the drive. Brian (undergrad) cleaned up atmospheric correction script to share soon. Began comparing atmospheric correction results within DOS-R method (same image with different users-Mark & Helen). Helen feels caught up with github, project activity, and how to navigate platforms! Discussed the possibility of December visits to Polar Geospatial Center and Stony Brook meetup for Helen. Will continue to post benchmark imagery with new priority focus on imagery from field locations and test/compare shadow masks. Will also continue to assist in preprocessing automation steps and begin fieldwork prep. 
+
+# ****
+Working through atmospheric correction techniques, including both image-derived and model-based techniques.  This might be a good topic to discuss in the not-so-distant future, considering its ubiquity in characterizing (and quantifying) the spectral properties of surfaces.
