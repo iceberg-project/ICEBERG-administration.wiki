@@ -1,3 +1,8 @@
+## 10/25/2018
+* Executed a scaling test on Bridges up to 4608 tasks were submitted [issue](https://github.com/iceberg-project/Seals/issues/37). We are executing more tests on 4608 and slowly moving to the full blown use case.
+* [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+* Giannis worked on Seals SRS with Brad
+
 ## 10/12/2018
 * Giannis resolved the EnTK issues that Brad faced in issue [#33 of the Seals Repo](https://github.com/iceberg-project/Seals/issues/33) and updated EnTK instructions.
 * Giannis restructured the Seals repo.
