@@ -37,4 +37,5 @@ Discussion items:
 - Use case Activity Reports/tickets
 - SRSs - Seals release v1.0 - Non-functional Requirements
 - ICEBERG website/logo
+- Times to meet with PSC/XSEDE for LandCover use case
 - Machine learning synergies - Rivers/Seals/Penguins/LandCover?
