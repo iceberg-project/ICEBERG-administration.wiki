@@ -1,3 +1,9 @@
+Oct 26, 2018
+- Held initial meeting with web developer (Yogesh). Heather created a new logo.
+- Met with CI team. Completed V1.0 Seals SRSs, added sect.5 Non-Functional Requirements to all SRSs
+- Completed spectral angle code for LanCover use case
+- Gathered validation/test data products for Seals and LandCover on Google Drive
+
 Oct 12, 2018
 - created ICEBERG Google Docs and invited all users.  Looks like we have 15 GB there for free.
 - setup LandCover github structure
