@@ -2,7 +2,7 @@
 
 Initial image classification results using a pretrained DenseNet201 convolutional neural network. 
 
-![](https://github.com/iceberg-project/Rivers/blob/samiradaneshgar-patch-1/test_map.png)
+![](https://github.com/iceberg-project/Rivers/tree/samiradaneshgar-patch-1)
 
 **10/12/2018**
 
