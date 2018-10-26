@@ -2,7 +2,7 @@
 * Executed a scaling test on Bridges up to 4608 tasks were submitted [issue](https://github.com/iceberg-project/Seals/issues/37). We are executing more tests on 4608 and slowly moving to the full blown use case.
 * [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 * Giannis worked on Seals SRS with Brad
-* Aymen Profiled the ASIFTv2.1 and crerated this notebook[here] (http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+* Aymen Profiled the ASIFTv2.1 and crerated this notebook [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 
 ## 10/12/2018
 * Giannis resolved the EnTK issues that Brad faced in issue [#33 of the Seals Repo](https://github.com/iceberg-project/Seals/issues/33) and updated EnTK instructions.
