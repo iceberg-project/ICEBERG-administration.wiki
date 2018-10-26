@@ -1,3 +1,7 @@
+**10/26/2018**
+
+![](https://github.com/iceberg-project/Rivers/blob/samiradaneshgar-patch-1/test%20map.png)
+
 **10/12/2018**
 
 In the second attempt, windows of 227 × 227 pixels were defined in the WorldView2 satellite imagery. The defined 332 regions of interest (ROI’s) were consisted of four classes:
