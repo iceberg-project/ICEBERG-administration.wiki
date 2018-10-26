@@ -36,6 +36,7 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - SRSs - Seals release v1.0 - Non-functional Requirements
+- Landcover CLI options - how much user flexibility to we want to support (user supplied spectral libraries?)
 - ICEBERG website/logo
-- Times to meet with PSC/XSEDE for LandCover use case
+- Times to meet with PGC/XSEDE for LandCover use case
 - Machine learning synergies - Rivers/Seals/Penguins/LandCover?
