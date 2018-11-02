@@ -1,3 +1,18 @@
+# 11/2/2018
+
+## Agenda
+1) Tickets
+2) Milestone Progress
+3) Codacy
+4) Any other business
+
+## Discussion
+Item 1: Giannis is responsible for Seals #34. ASIFT Repo is going to be restructured as soon as Mike commits code for Phase 2.
+Item 2: Seals and ASIFT milestone projection is still valid.
+Item 3: Send email to PSC for zoom meeting. 
+Item 4: Remove Codacy from Use case repos. Giannis will try to find a Github hook or similar service for code cover.
+Item 5: Prepare Landcover and River's use case for next Friday.
+
 # 10/19/2018
 
 ## Agenda
