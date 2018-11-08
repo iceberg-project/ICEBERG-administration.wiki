@@ -37,3 +37,4 @@ Discussion items:
 - Use case Activity Reports/tickets
 - ICEBERG website https://iceberg-project.github.io/Test/index.html
 - XSEDE meeting for LandCover use case
+- LandCover spectral angle and atmospheric correction code?
