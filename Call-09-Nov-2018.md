@@ -35,6 +35,6 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- ICEBERG website https://iceberg-project.github.io/Test/index.html
+- ICEBERG website https://iceberg-project.github.io/Test/index.html.  Add bios and content here: https://drive.google.com/drive/folders/1oQ8cjECj9WK4dJm10pInOeCKbdXAUf5E?ogsrc=32
 - XSEDE meeting for LandCover use case
 - LandCover spectral angle and atmospheric correction code?
