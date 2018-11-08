@@ -1,3 +1,8 @@
+Nov 09, 2018
+- setup Rivers github structure
+- CI team held call with XSEDE for LandCover use case
+- began adding content for new website https://iceberg-project.github.io/Test/index.html
+
 Oct 26, 2018
 - Held initial meeting with web developer (Yogesh). Heather created a new logo.
 - Met with CI team. Completed V1.0 Seals SRSs, added sect.5 Non-Functional Requirements to all SRSs
