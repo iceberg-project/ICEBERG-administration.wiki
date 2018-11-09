@@ -1,3 +1,7 @@
+## 11/9/2018
+* Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
+* [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+
 ## 10/25/2018
 * Executed a scaling test on Bridges up to 4608 tasks were submitted [issue](https://github.com/iceberg-project/Seals/issues/37). We are executing more tests on 4608 and slowly moving to the full blown use case.
 * [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
