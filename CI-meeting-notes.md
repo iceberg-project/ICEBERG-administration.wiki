@@ -7,9 +7,10 @@
 4) other business
 
 ## Discussion
-Item 1: Giannis and Shantenu will create the supplement. Brad has to create the Globus and move the data to Bridges
+Item 1: Giannis and Shantanu will create the supplement. Brad has to create the Globus and move the data to Bridges
 Item 2: Matteo suggested to add a scaling plot of the kernel that Bento is using.
-Item 3: Bento has a new kernel that will be incorporated in the pipeline. Start preliminary discussion for Landcover use case pipeline and iterate in the use case document.
+Item 3: Bento has a new kernel that will be incorporated in the pipeline. Start a preliminary discussion for Landcover use case pipeline and iterate in the use case document.
+Item 4: Brad had a meeting with the website developers and they started adding content to the website.
 
 
 # 11/2/2018
