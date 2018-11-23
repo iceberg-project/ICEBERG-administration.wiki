@@ -1,3 +1,9 @@
+Nov 23, 2018
+- Heather, Brad, and Yogesh continued development of website.  Everyone please continue to send content and suggestions, especially bios and headshots.  The Test version will go live in the next week.
+- Bento has many updates for Seals kernel code.
+- Iterated LandCover code with NAU and updated SRS flowchart. LandCover is prioritized for January, after Seals and ASIFT are in hand.
+- Submitted position paper on 'Leveraging AI for geospatial applications' to Geospatial Software Institute workshop.
+
 Nov 09, 2018
 - setup Rivers github structure
 - CI team held call with XSEDE for LandCover use case
