@@ -1,3 +1,18 @@
+# 11/30/2018
+
+## Agenda
+1) Seal Use case Milestone progress
+2) ASIFT Use case Milestone progress
+3) XRAC proposal for ICEBERG
+4) December 7th FtF
+
+## Discussion
+Item 1: We expect a pull request latest on Tuesday for the kernels to be in sync with devel. New models are created, expect them in 4-5 days. Data are moving to Bridges.
+Item 2: Brad will contact Mike. Try to find a way to speed up this use case. The same with Rivers use case
+Item 3: Use case paragraphs will be filled. Domain science teams will provide us with some computation estimates. CI team should change those to resource requests.
+Item 4: Start thinking for 3 three day workshop during 2019. 
+
+
 # 11/16/2018
 
 ## Agenda
