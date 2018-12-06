@@ -36,5 +36,7 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - AGU
-- CI presentation (Giannis)?
+- ICEBERG CI status presentation (Giannis)
+- 2019 XRAC proposal
+- ICEBERG release for April 1, 2019 - what is included?
 - Holiday/Field schedules
