@@ -1,3 +1,9 @@
+## 12/7/2018
+* Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
+* [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+* Testing infrastructure with actual images.
+* Aymen updated the ASIFT Jyputer Notebook and added a brief explanation about the generated plots.The Preliminary Plots can be found [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+
 ## 11/9/2018
 * Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
 * [Seal Milestone progress](https://github.com/iceberg-project/Seals/milestones)
