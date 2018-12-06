@@ -1,3 +1,8 @@
+Dec 07, 2018
+- Website is presentable for AGU.
+- Updated Seals prediction kernel and training one new model.  There are three other models to be trained, each takes about 4 days but we can run at least two in parallel. 
+- Rutgers team is at Stony Brook today.
+
 Nov 23, 2018
 - Heather, Brad, and Yogesh continued development of website.  Everyone please continue to send content and suggestions, especially bios and headshots.  The Test version will go live in the next week.
 - Bento has many updates for Seals kernel code.
