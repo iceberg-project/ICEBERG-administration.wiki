@@ -1,6 +1,6 @@
 Dec 07, 2018
 - Website is presentable for AGU.
-- Updated Seals prediction kernel and training one new model.  There are three other models to be trained, each takes about 4 days but we can run at least two in parallel. 
+- Updated Seals prediction kernel and trained one new model.  There are two other models to be trained, each takes about 4 days but can run in parallel. 
 - Rutgers team is at Stony Brook today.
 
 Nov 23, 2018
