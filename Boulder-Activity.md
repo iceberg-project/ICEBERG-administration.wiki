@@ -3,14 +3,14 @@
 Geo-locating historic photos has proven difficult, at best. We are working on the algorithm to get a working version and making progress. Mike will discuss today the ideas for a re-work of the way the algorithm works. My AGU Poster: [Automatically geolocating historic airborne imagery toward constructing an 80-year time series of Antarctic outlet glacier extents and volumes](https://www.dropbox.com/s/8ay17j37m2i26up/AGU%202018%20MacFerrin%20GeoLocation%20Antarctica%20v1.pdf?dl=0) can be used to illustrate the point.
 
 The ASIFT project has moved into a 3-phase design:
-## Phase 1: Preprocessing
+### Phase 1: Preprocessing
 Images ("source" and "target") are tiled and all image tiles are contrast-enhanced. Tiles are temporarily stored in an "ASIFT_Scratch" working directory, and (optionally) deleted after use.
 
-## Phase 2: Keypoint Generation
+### Phase 2: Keypoint Generation
 (formerly Phase 1)
 Keypoints are generated using the SURF algorithm (the free version of ASIFT). Keypoint and output-image files are stored in the same temporary scratch directory as the "source" image.
 
-## Phase 3: RANSAC filtering
+### Phase 3: RANSAC filtering
 The SURF algorithm produces a large number of false positive keypoints, especially in highly-variable terrain.  RANSAC filtering is performed on the keypoints generated in Phase 2.
 
 Both SURF and RANSAC are highly non-deterministic processes... running each algorithm twice often produces very different results. I've had luck running both ASIFT and RANSAC iteratively up to 100 times, compiling results from each run/filter step. I then run a RANSAC filter over the previously-individually-filtered results which appears to give a better set of correlated coordinates. However, false positives still make their way into the dataset, and an elevation-based approach may provide superior performance.
