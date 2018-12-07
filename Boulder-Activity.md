@@ -7,7 +7,6 @@ The ASIFT project has moved into a 3-phase design:
 Images ("source" and "target") are tiled and all image tiles are contrast-enhanced. Tiles are temporarily stored in an "ASIFT_Scratch" working directory, and (optionally) deleted after use.
 
 ### Phase 2: Keypoint Generation
-(formerly Phase 1)
 Keypoints are generated using the SURF algorithm (the free version of ASIFT). Keypoint and output-image files are stored in the same temporary scratch directory as the "source" image.
 
 ### Phase 3: RANSAC filtering
