@@ -1,6 +1,6 @@
 **12/07/2018**
-Enbo Zhou:
 
+Enbo Zhou:
 Prepare the training data to test pixel-based classfication.
 Build a CNN network to train the classfication model.
 
