@@ -5,6 +5,12 @@ Prepare the training data to test pixel-based classfication.
 
 Build a CNN network to train the classfication model.
 
+Potential Pipeline:
+One image is fed into one pipeline.
+Building different scale's image --> Feature extraction for every pixel 
+--> classify each pixel -> smooth the classfication result -->large river and  small streams extraction.
+
+
 **10/26/2018**
 
 Initial image classification results using a pretrained DenseNet201 convolutional neural network. 
