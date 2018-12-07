@@ -13,7 +13,11 @@ Keypoints are generated using the SURF algorithm (the free version of ASIFT). Ke
 ### Phase 3: RANSAC filtering
 The SURF algorithm produces a large number of false positive keypoints, especially in highly-variable terrain.  RANSAC filtering is performed on the keypoints generated in Phase 2.
 
-Both SURF and RANSAC are highly non-deterministic processes... running each algorithm twice often produces very different results. I've had luck running both ASIFT and RANSAC iteratively up to 100 times, compiling results from each run/filter step. I then run a RANSAC filter over the previously-individually-filtered results which appears to give a better set of correlated coordinates. However, false positives still make their way into the dataset, and an elevation-based approach may provide superior performance.
+Both SURF and RANSAC are non-deterministic processes... running each algorithm twice often produces very different results. I've had luck running both ASIFT and RANSAC iteratively up to 100 times, compiling results from each run/filter step. I then run a RANSAC filter over the previously-individually-filtered results which appears to give a better set of correlated coordinates. However, false positives still make their way into the dataset, and an elevation-based approach may provide superior performance.
+
+### (Not-yet-a-phase-but-considering-it): Structure-from-motion
+We run Structure-From-Motion on Antarctic TMA flight-lines to produce a digital terrain model (DTM) (see poster).  Running ASFIT on this DTM rather than the imagery itself may improve the performance of this model. HOWEVER, it would mean that this algorithm can only be run on images in which Structure-From-Motion can be performed. Individual images can't do this, only a moving series of images can produce this, which we have for Antarctica but obviously other users may not. We can discuss the decisions being made and the best way to move forward.
+
 
 # Sept 14, 2018:
 
