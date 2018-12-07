@@ -1,3 +1,6 @@
+# **7 DEC 2018**
+Radian conversion and atmospheric regression scripts updated in git with batch processing ability. Working on the reflectance conversion and better directory management (looking into PGC's code). Lots of imagery troubleshooting...working with Polar Geospatial Center on some errors appearing in imagery reflectance values and acquiring other atmospheric correction models to compare with DOS-R method on Flagstaff and Antarctic imagery. Also exploring options for shadow masks and scene flattening using DEMs. Preparations for field season.
+
 # **9 NOV 2018**
 Working on local Flagstaff control study for atmospheric corrections in order to compare different methods with accessible ground truthed data. Began Antarctic field preparations. Looking to test the radian conversion script and make it able to batch process a group of imagery.
 
