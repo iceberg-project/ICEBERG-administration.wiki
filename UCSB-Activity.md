@@ -1,3 +1,8 @@
+**12/07/2018**
+Enbo Zhou:
+Prepare the training data to test pixel-based classfication.
+Build a CNN network to train the classfication model.
+
 **10/26/2018**
 
 Initial image classification results using a pretrained DenseNet201 convolutional neural network. 
