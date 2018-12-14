@@ -1,3 +1,19 @@
+# 12/14/2018
+
+## Agenda
+1) Seal Use case Milestone
+2) XRAC proposal
+3) Testing and continuous integration
+4) April Release
+5) Landcover
+
+## Discussion
+Item 1: Data transfer is starting on Monday. Seawolf will be shutdown from December 24. The milestone is moved 3 weeks ahead. ToDos: Get the whole dataset on Bridges (Brad). Make sure memory consumption and process launching is not an issue on Bridges (Giannis).
+Item 2: Try to have all the input from next week, so that Giannis can finalize the text
+Item 3: Introduced testing concepts and Travis. Programmers from each site should try to participate during the CI meetings. Giannis should send documentation and examples for testing.
+Item 4: Try to come up with an ICEBERG middleware and try to include Seals, Penguins, Atmospheric correction, and other preprocessing modules. We want to see whether ASIFT can be included.
+Item 5: Got an update for development phase.
+
 # 11/30/2018
 
 ## Agenda
