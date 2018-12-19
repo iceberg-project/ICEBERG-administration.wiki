@@ -38,4 +38,5 @@ Discussion items:
 - AGU wrap up
 - 2019 XRAC proposal https://docs.google.com/document/d/1zkJN835AZa8KjHU36nB_heepwBbFHfR2MZ_2-yb2CDo/edit
 - LandCover progress report
+- ICEBERG frontend
 - all-hands Workshop at Stony Brook in Fall 2019
