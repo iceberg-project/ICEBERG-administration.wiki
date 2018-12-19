@@ -1,3 +1,8 @@
+Dec 21, 2018
+- Helen visited Stony Brook and we had a productive two-day hands-on for the LandCover Use Case.
+- Worked on 2019 XSEDE proposal.
+- Transferred 8 TB of imagery from SeaWulf to Bridges.
+
 Dec 07, 2018
 - Website is presentable for AGU.
 - Updated Seals prediction kernel and trained one new model.  There are two other models to be trained, each takes about 4 days but can run in parallel. 
