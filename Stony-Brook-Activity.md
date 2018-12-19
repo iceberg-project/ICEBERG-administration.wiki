@@ -1,7 +1,7 @@
 Dec 21, 2018
 - Helen visited Stony Brook and we had a productive two-day hands-on for the LandCover Use Case.
 - Worked on 2019 XSEDE proposal.
-- Transferred 8 TB of imagery from SeaWulf to Bridges.
+- Set up Globus and Transferred 8 TB of imagery from SeaWulf to Bridges.
 
 Dec 07, 2018
 - Website is presentable for AGU.
