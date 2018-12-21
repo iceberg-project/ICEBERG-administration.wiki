@@ -1,6 +1,9 @@
 ## 12/21/2018
 * Pull Request [#42](https://github.com/iceberg-project/Seals/pull/42) of the Seals repo provides a fully tested infrastructure for the Seals use case.
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+* Aymen is running another stress test(CPU-ASIFT) [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb) with the current dataset and replicating Mike's results.
+* Aymen is investigating and profiling the (GPU-ASIFT) [here](https://www.researchgate.net/profile/Valeriu_Codreanu/publication/259640799_GPU-ASIFT_A_fast_fully_affine-invariant_feature_extraction_algorithm/links/0deec52d02f35658a5000000/GPU-ASIFT-A-fast-fully-affine-invariant-feature-extraction-algorithm.pdf?_sg%5B0%5D=Q3hDSZc9XLgtJ7CKoUZkW0MOrqUljk-H2qd59Ay3TG6uLjjUemuIHVO-R9CBj99bcm_zpI2J-1A5BGdseJoIWA.ml339bQUp1xGDdBVGd8q6U8DIlOLPygDG_iA_jtA0C2V3XpkPZ-8I7z5ZJefFqlGj7hfQKkIt1Q8DUP4umroVA&_sg%5B1%5D=CEZmoYuBkEGDuYnYFswtK-bXI6HHLiwXuZGCRUVxm2FSHJECDAF3P5D8jvsttPpaiwwCe_HObND3oQcPO4dDrbXM78GZ21hp4M0ianw0RcQS.ml339bQUp1xGDdBVGd8q6U8DIlOLPygDG_iA_jtA0C2V3XpkPZ-8I7z5ZJefFqlGj7hfQKkIt1Q8DUP4umroVA&_iepl=)
+
 
 ## 12/7/2018
 * Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
