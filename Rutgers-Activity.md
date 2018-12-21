@@ -1,4 +1,8 @@
 ## 12/7/2018
+* Pull Request [#42](https://github.com/iceberg-project/Seals/pull/42) of the Seals repo provides a fully tested infrastructure for the Seals use case.
+* [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+
+## 12/7/2018
 * Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 * Testing infrastructure with actual images.
