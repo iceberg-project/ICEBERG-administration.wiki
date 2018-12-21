@@ -1,4 +1,4 @@
-## 12/7/2018
+## 12/21/2018
 * Pull Request [#42](https://github.com/iceberg-project/Seals/pull/42) of the Seals repo provides a fully tested infrastructure for the Seals use case.
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 
