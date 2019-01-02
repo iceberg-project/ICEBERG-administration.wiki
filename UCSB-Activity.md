@@ -1,7 +1,7 @@
 **01/02/2019**
 
 Enbo Zhou:
-Implement the Segnet to conduct image semantic labelling, i.e. remote sensing classification. Experiments using datasets provided by ISPRS and Greenland WorldView Images are now carried in Servers, which need a long time. Overall Accuracy is attained at 85%.
+Implement the Segnet to conduct image semantic labelling, i.e. remote sensing classification. Experiments using datasets provided by ISPRS and Greenland WorldView Images are now carried in Servers, which need a long time. Overall classification accuracy is attained at 85% now.
 
 **12/07/2018**
 
