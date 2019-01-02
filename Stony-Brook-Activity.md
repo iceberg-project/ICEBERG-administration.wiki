@@ -1,3 +1,7 @@
+Jan 04, 2019
+- Seawulf is back on-line and checked out. Upgrades include CentOS 7.5, an additional login node, and an additional GPU node with 2 Nvidia P100 GPUs. We are reorganizing all PGC imagery in our possession on Seawulf by year.
+- Contributed ICEBERG requirements for an NSF major research infrastructure (MRI) proposal for a large GPU/FPGA/big data cluster to support AI related research at Stony Brook.
+
 Dec 21, 2018
 - Helen visited Stony Brook and we had a productive two-day hands-on for the LandCover Use Case.
 - Worked on 2019 XSEDE proposal.
