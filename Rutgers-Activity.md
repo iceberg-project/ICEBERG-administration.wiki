@@ -1,3 +1,7 @@
+## 1/4/2019
+* Executed Seals Use Case with 3096 actual images. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
+* [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
+
 ## 12/21/2018
 * Pull Request [#42](https://github.com/iceberg-project/Seals/pull/42) of the Seals repo provides a fully tested infrastructure for the Seals use case.
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
