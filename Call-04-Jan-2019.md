@@ -38,4 +38,4 @@ Discussion items:
 - Seals and ASIFT Milestones
 - LandCover/Rivers development status
 - 2019 XRAC proposal https://docs.google.com/document/d/1zkJN835AZa8KjHU36nB_heepwBbFHfR2MZ_2-yb2CDo/edit
-- Azure Active Directory organization
+- Doodle poll for workshop
