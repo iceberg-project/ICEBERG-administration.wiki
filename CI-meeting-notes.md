@@ -9,7 +9,7 @@
 5) Next use cases
 
 ## Discussion
-Item 1: Discussed how to connect to XSEDE and Bridges. How to setup the environment and how to execute something small.
+Item 1: Discussed how to connect to XSEDE and Bridges with Enbo and Samira (Rivers). How to setup the environment and how to execute something small.
 Item 2: As soon as Bento says okay with the output, merge PR #44
 
 # 12/14/2018
