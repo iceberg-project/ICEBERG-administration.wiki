@@ -1,3 +1,17 @@
+# 01/11/2019
+
+## Agenda
+1) Rivers Use Case
+2) Seals Validation Suit
+2) ASIFT CPU-GPU comparison
+3) ICEBERG middleware discussion
+4) Testing
+5) Next use cases
+
+## Discussion
+Item 1: Discussed how to connect to XSEDE and Bridges. How to setup the environment and how to execute something small.
+Item 2: As soon as Bento says okay with the output, merge PR #44
+
 # 12/14/2018
 
 ## Agenda
@@ -9,9 +23,13 @@
 
 ## Discussion
 Item 1: Data transfer is starting on Monday. Seawolf will be shutdown from December 24. The milestone is moved 3 weeks ahead. ToDos: Get the whole dataset on Bridges (Brad). Make sure memory consumption and process launching is not an issue on Bridges (Giannis).
+
 Item 2: Try to have all the input from next week, so that Giannis can finalize the text
+
 Item 3: Introduced testing concepts and Travis. Programmers from each site should try to participate during the CI meetings. Giannis should send documentation and examples for testing.
+
 Item 4: Try to come up with an ICEBERG middleware and try to include Seals, Penguins, Atmospheric correction, and other preprocessing modules. We want to see whether ASIFT can be included.
+
 Item 5: Got an update for development phase.
 
 # 11/30/2018
