@@ -36,7 +36,7 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - Seals Validation Suite
-- Seals User Interface
+- Seals User Interface (beta testers - Peter Fretwell meeting)
 - ASIFT CPU-GPU comparison
 - Rivers development status
 - LandCover development status
