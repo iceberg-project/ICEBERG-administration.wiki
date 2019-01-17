@@ -1,3 +1,7 @@
+Jan 18, 2019
+- Seals validation
+- Met with Peter Fretwell and Prem Gill about beta testing the Seals code.
+
 Jan 04, 2019
 - Seawulf is back on-line and checked out. Upgrades include CentOS 7.5, an additional login node, and an additional GPU node with 2 Nvidia P100 GPUs. We are reorganizing all PGC imagery in our possession on Seawulf by year.
 - Contributed ICEBERG requirements for an NSF major research infrastructure (MRI) proposal for a large GPU/FPGA/big data cluster to support AI related research at Stony Brook.
