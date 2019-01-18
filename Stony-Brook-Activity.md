@@ -1,5 +1,5 @@
 Jan 18, 2019
-- Seals validation
+- Seals validation. We have the output and are evaluating the results.  We are also creating a standard testing suite.
 - Met with Peter Fretwell and Prem Gill about beta testing the Seals code.
 
 Jan 04, 2019
