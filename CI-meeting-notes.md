@@ -1,3 +1,27 @@
+# 01/25/2019
+
+## Agenda
+1. Seals use case 
+2. ASIFT
+3. ICEBERG Middleware and User Interface
+4. Testing
+5. Next Use Cases
+6. Next FtF
+
+## Discussion
+Item 1: Issue 46 is blocking the release. PR 48 is holding it. There might be a need for new repos for reproducing paper results.
+
+Item 2: The provided dataset contains corrupted images and Aymen obtained a new dataset from Utah university. A stress test with 10k by 10k pixel tiles is being executing. Progress on ASIFT is becoming a serious bottleneck, project PIs should resolve the bottleneck.
+
+Item 3: 1) ICEBERG 1.0 can be command line. It should support NSF HPC and any extra strategic resources. It should support scalable pipelines, and a level automation where these pipelines should land (i.e. the type of resources). Ideally 1.0 should be functional and include an autonomic middleware for resource selection.
+2) Do we need an interface like the on ArcGIS or ArcGIS as an interface? Shantenu's suggestion: Start probing the Web interfaces capabilities and see where are we going.
+
+Item 4: Create acceptance test infrastructure to make sure that any development is as up to the standards of the ICEBERG middleware. Developers from the science sides are responsible to produce unit tests for their code.
+
+Items 5: Rivers are working on development and getting up to speed with Linux and XSEDE. Landcover has no new development since the team is in the field.
+
+Item 6: Next FtF should be in the second week of Feb. Probably Feb 22nd.
+
 # 01/11/2019
 
 ## Agenda
