@@ -7,7 +7,7 @@
 * Executed Seals Use Case with all images. Working on understanding performance and creating an execution model. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
 * Working on Validation Suite and README files for users.
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
-* Aymen created plots for the GPU ASIFT compared to the CPU ASIFT.[Notebook](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+* Aymen created plots for the GPU SIFT compared to the CPU SIFT.[Notebook](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 
 ## 1/4/2019
 * Executed Seals Use Case with 3096 actual images. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
