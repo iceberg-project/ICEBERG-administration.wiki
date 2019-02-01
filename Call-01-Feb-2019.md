@@ -35,8 +35,8 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- Fall Workshop https://doodle.com/poll/cz57fvpiet8nwyy5 choose dates and beta-testers
-- ASIFT/SIFT CPU/GPU implementation
-- LandCover Atm. Corr.
 - What is a release? How do we do intermediate "releases" (like for Seals paper, https://github.com/iceberg-project/Seals/tree/SealNet_code)
+- ASIFT/SIFT CPU/GPU implementation
+- Fall Workshop https://doodle.com/poll/cz57fvpiet8nwyy5 choose dates and beta-testers
+- LandCover Atm. Corr.
 - Testing requirements
