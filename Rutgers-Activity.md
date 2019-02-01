@@ -1,5 +1,8 @@
 ## 2/1/2019
-* Aymen created new performance characterization between the current CPU(SIFT/ROOT-SIFT) implementation the plot is [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)  
+* Aymen created new performance characterization between the current CPU(SIFT/ROOT-SIFT) implementation the plot is [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+* We executed the whole dataset and found a bug in the code. This resulted to PR [#48](https://github.com/iceberg-project/Seals/pull/48) 
+* The underlying infrastructure under utilize the resources. We are investigating to understand.
+ 
 ## 1/18/2019
 * Executed Seals Use Case with all images. Working on understanding performance and creating an execution model. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
 * Working on Validation Suite and README files for users.
