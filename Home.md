@@ -1,6 +1,6 @@
 Welcome to the ICEBERG project wiki.
+Please closely follow these conventions:
 [[Development, Branching, and Issue Tracking procedure|Development, Branching, and Issue Tracking procedure]]
-[[Iceberg_workflow|Iceberg_workflow]]
 
 Activities:
 * [[Arizona|Arizona Activity]]
