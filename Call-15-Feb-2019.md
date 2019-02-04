@@ -35,6 +35,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
+- PI field reports
 - ASIFT/SIFT CPU/GPU and RANSAC implementation
 - Penguins Use Case
 - Seals testing template
