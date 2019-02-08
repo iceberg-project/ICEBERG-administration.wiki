@@ -1,17 +1,23 @@
 # 2/8/2019
 ## Agenda
-1.	Seals use case PRs #48 and #44. Discussion on Validation suite.
-2.	Penguins use case
-3.	ASIFT 
-4.	Rivers
-5.      Testing
-6.	Other business
+1. Seals use case PRs #48 and #44. Discussion on Validation suite.
+2. Penguins use case
+3. ASIFT 
+4. Rivers
+5. Testing
+6. Other business
 
 Discussion
 
 Item 3: Mike talked to Dr. Christoffer Heckman. He suggested that the ASIFT implementation results are fed to a neural network to classify when a result is good or not. There is meeting with David Crandall on Monday and Aymen will join the call. There is code for RANSAC filter and tilling preprocessing. 
+
 Item 1: We are waiting Bento's approval for PR #48 that will trigger a release to master. Brad or Bento will followup for issue #17
-Item 5
+
+Item 5:
+
+Item 2: Hieu pushed his code and has a fix1 branch for fixing and breaking out his code.
+
+Item 4: Started pushing the training code in the devel branch of their repo.
 
 # 01/25/2019
 
