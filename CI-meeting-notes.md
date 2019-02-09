@@ -13,7 +13,7 @@ Item 3: Mike talked to Dr. Christoffer Heckman. He suggested that the ASIFT impl
 
 Item 1: We are waiting Bento's approval for PR #48 that will trigger a release to master. Brad or Bento will followup for issue #17
 
-Item 5:
+Item 5: Giannis has developed a document on testing. We will add more code examples and distribute next week.
 
 Item 2: Hieu pushed his code and has a fix1 branch for fixing and breaking out his code.
 
