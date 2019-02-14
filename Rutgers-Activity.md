@@ -3,6 +3,18 @@
 * Giannis created a Testing Protocol document. Link: [[Testing Guidelines]]
 * Giannis introduces a new experimental implementation for the Seals use case.
 
+### Aymen-Mike-Matteo-Giannis Meeting.
+Based on our last meeting:
+1.	ASIFT workflow Diagram will be updated by adding another stage “Image preprocessing”.
+2.	Current Key points generation algorithm is default SIFT.
+3.	Measure the accuracy of each descriptor (currently only human verification can measure how accurate-Mike will update this). 
+4.	Characterizing the current ASIFT implementation (SIFT/Root SIFT/SURF) in terms of TTX, false positive and false negative matches.
+5.	Command Line Interface ticket #15 (closed).
+6.	Readme files ticket #21 (closed).
+7.	Forking the ASIFT GitHub repo.
+8.	Aymen is compiling and executing the new ASIFT code.
+9.	If the code passed the compiling and processing step Aymen will adapt the code in the EnTK pipeline and will start working on the weak and strong scaling.
+
 
 ## 2/1/2019
 * Aymen created new performance characterization between the current CPU(SIFT/ROOT-SIFT) implementation the plot is [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
