@@ -1,3 +1,9 @@
+## 2/15/2019
+* Seals release v1.1 is done!
+* Giannis created a Testing Protocol document. Link: [[Testing Guidelines]]
+* Giannis introduces a new experimental implementation for the Seals use case.
+
+
 ## 2/1/2019
 * Aymen created new performance characterization between the current CPU(SIFT/ROOT-SIFT) implementation the plot is [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 * We executed the whole dataset and found a bug in the code. This resulted to PR [#48](https://github.com/iceberg-project/Seals/pull/48) 
