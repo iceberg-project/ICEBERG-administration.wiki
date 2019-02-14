@@ -1,3 +1,7 @@
+Feb 15, 2019
+- Sent SealNet code to Peter Fretwell's student, Prem.
+- We are setting up Penguins code on Microsoft Azure. Hieu will attend hackathon in March
+
 Feb 01, 2019
 - Created paper/SealNet_code branch to freeze code for Bento's paper.
 
