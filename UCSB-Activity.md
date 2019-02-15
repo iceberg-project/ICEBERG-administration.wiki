@@ -1,3 +1,8 @@
+**02/15/2019**
+
+Samira:
+A Keras based deep CNN architecture is employed to perform pixel based segmentation of river and non-river in the WorldView satellite imagery. The model was trained on a small training set which was already digitized manually, each with 8 bands and 2 classification masks. Image augmentation is used for input images to increase training data. Training was done on a NVIDIA Tesla P100-16GB GPU. Accuracy will be updated soon.
+
 **01/02/2019**
 
 Enbo Zhou:
