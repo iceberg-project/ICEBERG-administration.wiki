@@ -35,7 +35,8 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- PI field reports (Heather/Helen/Mark)
 - ASIFT/SIFT CPU/GPU and RANSAC implementation (Mike M./Aymen)
 - Penguins Use Case (Hieu)
-- Seals testing template (Brad/Bento/Giannis)
+- Testing Guidelines https://github.com/iceberg-project/ICEBERG-administration/wiki/Testing-Guidelines (Giannis/Matteo)
+- PI field reports (Heather/Helen/Mark)
+- Confirm Sep 30 - Oct 2 for Fall Workshop
