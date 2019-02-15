@@ -1,22 +1,22 @@
 # Feb 15, 2019:
 * Large upload to the ASIFT/mmacferrin branch, updated code which will be merged with the ASIFT/devel branch with a pull request, so updates can be more hand-in-hand moving forward.
 * Included README.md files for the project, plus for each individual phase. Includes command-line-execution instructions as well as primary Python function interfaces. Some README.md files still need a bit of cleaning up (messy formatting, etc). Not-yet-implemented Python scripts are noted.
-* Ticket #11: RANSAC filter code updated, including RANSAC filter (closed)
-* Ticket #17: Directory structure reorganized into "src" and "doc" folders, per Aymen's suggestions (finished)
-* Ticket #19: Removed extraneous files in latest commit. (closed)
-* Ticket #21: Updated README.md files and got rid of .docx verions. (closed)
-* Ticket #20: Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to explain how to easily set up the "Scratch" directory on the target machine before running.
+* **Ticket #11:** RANSAC filter code updated, including RANSAC filter (closed)
+* **Ticket #17:** Directory structure reorganized into "src" and "doc" folders, per Aymen's suggestions (finished)
+* **Ticket #19:** Removed extraneous files in latest commit. (closed)
+* **Ticket #21:** Updated README.md files and got rid of .docx verions. (closed)
+* **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to explain how to easily set up the "Scratch" directory on the target machine before running.
 
 On Monday, had a telecon with Aymen, Ioannis, and Matteo. Got a good working plan together for moving forward. Parts are in motion now.
 
 Also on Monday, had a conversation with CS Professors Chris Heckman (CU Boulder) and David Crandall (Indiana U). They had good feedback and general ideas on the algorithms, and wish to continue collaboration in the near future on this type of projectd. Matteo and Aymen were on the call, and noted that it was helpful for them to see the total problem laid out that we were trying to solve.
 
 Immediate tickets (next in line to resolve before next telecon) from Boulder:
-* Ticket #10: Update SRS Document with requirements from our end. This is easier now that we have a better idea of how the final algorithm will be working. Although it may still take some iterations before we're done.
-* Ticket #14: Update Workflow diagram to reflect current project status.
-* Ticket #22: Create a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged.
-* Ticket #23: Iterage with Aymen on his testing of ASIFT-variant algorithms.
-* TIcket #24: Quantifying success/failure metrics for larger-scale testing and automating.
+* **Ticket #10:** Update SRS Document with requirements from our end. This is easier now that we have a better idea of how the final algorithm will be working. Although it may still take some iterations before we're done.
+* **Ticket #14:** Update Workflow diagram to reflect current project status.
+* **Ticket #22:** Create a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged.
+* **Ticket #23:** Iterage with Aymen on his testing of ASIFT-variant algorithms.
+* **TIcket #24:** Quantifying success/failure metrics for larger-scale testing and automating.
 
 
 # Dec 07, 2018:
