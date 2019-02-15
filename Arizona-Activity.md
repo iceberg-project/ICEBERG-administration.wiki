@@ -1,3 +1,6 @@
+# **15 FEB 2019**
+Caught up with Brian on the reflectance script. Posted to Git to get feedback from Brad because we’ve been having trouble running the script on our own devices. Investigating k-means classification. 
+
 # **1 FEB 2019**
 Helen is back in Arizona and Mark will return in a few weeks. Helen was able to collect spectra of snow algae (to compare to penguin guano) and multiple colored landcover surfaces at Aitcho Island for atmospheric correction calibration. Prior to leaving for Antarctica, Helen had a productive visit with Brad and Heather at Stony Brook. We were able to successfully implement a snow mask and begin working through issues with the Dark Object Subtraction and Regression automation algorithm. We are exploring the possibility of using K-Means classification to cluster similar spectra into classes for both atmospheric correction and later for unit classification. The biggest obstacle seems to be tying the spectra to zero at band 8 in order to remove the variation in brightness before clustering. We also hope to use Hieu's shadow algorithm to mosaic a fully non-shadowed Antarctica using images from different times of day for each location. We anticipate the completion of the atmospheric correction automation by the April release. Brian continues to work on the reflection conversion script. 
 
