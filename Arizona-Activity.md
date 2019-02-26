@@ -1,3 +1,6 @@
+# **1 MAR 2019**
+Had a conference call with Brian and Brad to work through current issues for automatic atmospheric correction development. Investigating issues with ENVI/Python disagreement and possibility of k-means classification for region of interest selection. Set up tasks for upcoming weeks to address file compression, unification of tiling algorithms, snow mask code, aforementioned issues, and starting the development of the spectral math step. There is a brief powerpoint in the Landcover section of the google drive outlining these issues and tasks. We are also starting to think about which users would be appropriate for the workshop on the landcover front and addressing the questions in the project update template. New imagery was requested from the PGC for Aitcho island where Helen was able to collect data and hopefully will begin the process of offloading this data and comparing it to the images and assessing the accuracy of the correction thus far. 
+
 # **15 FEB 2019**
 Caught up with Brian on the reflectance script. Posted to Git to get feedback from Brad because we’ve been having trouble running the script on our own devices. Investigating k-means classification. 
 
