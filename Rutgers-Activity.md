@@ -1,3 +1,15 @@
+## 2/28/2019
+* Giannis is working on the Seal use-case experimental design.
+* 4D geolocation descriptors (Phase1 keypoints generation) characterization. We did characterize the performance of the 
+  fast_imas_IPOL for (Surf-Sift-RootSift),and we characterized the CudaSift descriptor as well.
+* The performance characterization was done in terms of TTX (Total time to execute) .
+* We have used GeoTIFF LANDSAT Image mosaic of Antarctica (LIMA) for testing part.
+* We started with 2000 x 2000 pixels tiles up to 6000 x 6000 tiles.
+* We did not apply any image transformations on the image Paris.
+* we used XSEDE Bridges .
+
+![https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg](https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg)
+
 ## 2/15/2019
 * Seals release v1.1 is done!
 * Giannis created a Testing Protocol document. Link: [[Testing Guidelines]]
@@ -8,7 +20,7 @@
     3.	Measure the accuracy of each descriptor (currently only human verification can measure how accurate-Mike will update this). 
     4.	Characterizing the current ASIFT implementation (SIFT/Root SIFT/SURF) in terms of TTX, false positive and false negative matches.
     5.	Command Line Interface ticket #15 (closed).
-    6.	Readme files ticket #21 (closed).
+    6.	Read me files ticket #21 (closed).
     7.	Forking the ASIFT GitHub repo.
     8.	Aymen is compiling and executing the new ASIFT code.
     9.	If the code passed the compiling and processing step Aymen will adapt the code in the EnTK pipeline and will start working on the weak and strong scaling.
