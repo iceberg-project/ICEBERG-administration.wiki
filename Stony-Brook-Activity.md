@@ -1,3 +1,11 @@
+Mar 01, 2019
+- Restructured Penguins repo. Pull request submitted.
+- We are compiling a list of people to invite to the User Workshop.
+- Bento and Hieu are running Penguins code on Azure. 
+- Met with LandCover (Helen, Brian). We will complete to entire pipeline, except for Atm. correction for now.
+- Met with Rivers (Vena, Samira). They are pulling all of their code to github.
+- Continue to unify tiling needs.
+
 Feb 15, 2019
 - Sent SealNet code to Peter Fretwell's student, Prem.
 - We are setting up Penguins code on Microsoft Azure. Hieu will attend hackathon in March
