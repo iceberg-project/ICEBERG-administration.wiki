@@ -5,7 +5,8 @@
 * **Ticket #17:** Directory structure reorganized into "src" and "doc" folders, per Aymen's suggestions (finished)
 * **Ticket #19:** Removed extraneous files in latest commit. (closed)
 * **Ticket #21:** Updated README.md files and got rid of .docx verions. (closed)
-* **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to explain how to easily set * **Ticket #22:** Created a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged. "fast_imas_IPOL" executable code eliminated from the main branch, Iaonnis will create a seperate branch from the original repository to keep a snapshot of that executable separate.
+* **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to explain how to easily set 
+* **Ticket #22:** Created a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged. "fast_imas_IPOL" executable code eliminated from the main branch, Iaonnis will create a seperate branch from the original repository to keep a snapshot of that executable separate. Once Ionnis has made the "fast_imas_IPOL" clone, the ticket will close.
 
 up the "Scratch" directory on the target machine before running.
 
