@@ -14,10 +14,10 @@ On Monday 2/11, had a telecon with Aymen, Ioannis, and Matteo. Got a good workin
 Also on Monday 2/11, had a conversation with CS Professors Chris Heckman (CU Boulder) and David Crandall (Indiana U). They had good feedback and general ideas on the algorithms, and wish to continue collaboration in the near future on this type of project. Matteo and Aymen were on the call, and noted that it was helpful for them to see the total problem laid out that we were trying to solve.
 
 Workflow Diagram, ASIFT Use Case:
-![Workflow Diagram, ASIFT Use Case](         ASIFT/doc/USE_CASE_DESCRIPTION/ASIFT Workflow Diagram_v2_Slide1.JPG       )
+![Workflow Diagram, ASIFT Use Case](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/doc/USE_CASE_DESCRIPTION/ASIFT%20Workflow%20Diagram_v2_Slide1.JPG)
 
 Workflow Diagram, Phase 1:
-![Workflow Diagram, Phase 1](         ASIFT/doc/USE_CASE_DESCRIPTION/ASIFT_Workflew_Diagram_v2_Slide2.JPG       )
+![Workflow Diagram, Phase 1](https://github.com/iceberg-project/ASIFT/blob/mmacferrin/doc/USE_CASE_DESCRIPTION/ASIFT_Workflew_Diagram_v2_Slide2.JPG)
 
 Immediate tickets (next in line to resolve before next telecon) from Boulder:
 * **Ticket #10:** Update SRS Document with requirements from our end. This is easier now that we have a better idea of how the final algorithm will be working. Although it may still take some iterations before we're done.
