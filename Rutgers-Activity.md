@@ -1,4 +1,4 @@
-## 2/28/2019
+## 3/1/2019
 * Giannis is working on the Seal use-case experimental design.
 * 4D geolocation descriptors (Phase1 keypoints generation) characterization. We did characterize the performance of the 
   fast_imas_IPOL for (Surf-Sift-RootSift),and we characterized the CudaSift descriptor as well.
