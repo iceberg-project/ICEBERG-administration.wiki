@@ -1,5 +1,7 @@
 **03/01/2019**
 
+Samira: Different layers of data has been passed through the algorithm. The average test accuracy of 85% was achieved without fine-tuning. 
+
 Enbo ZHou: Preliminary river extraction results have been gotten. Next step fine-tune the network and generate the vector file of river network.
 
 
