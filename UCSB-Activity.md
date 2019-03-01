@@ -1,3 +1,10 @@
+**03/01/2019**
+
+Enbo ZHou: 
+
+Preliminary river extraction results have been gotten. Next step fine-tune the network and generate the vector file of river network.
+
+
 **02/15/2019**
 
 Samira:
