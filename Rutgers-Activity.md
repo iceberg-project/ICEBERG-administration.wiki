@@ -6,7 +6,7 @@
 * We have used GeoTIFF LANDSAT Image mosaic of Antarctica (LIMA) for testing part.
 * We started with 2000 x 2000 pixels tiles up to 6000 x 6000 tiles.
 * We did not apply any image transformations on the image Paris.
-* we used XSEDE Bridges .
+* Performance characterization was done on XSEDE Bridges.
 
 ![https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg](https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg)
 
