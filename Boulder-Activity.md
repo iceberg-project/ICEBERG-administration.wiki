@@ -3,20 +3,25 @@
 * Included README.md files for the project, plus for each individual phase. Includes command-line-execution instructions as well as primary Python function interfaces. Some README.md files still need a bit of cleaning up (messy formatting, etc). Not-yet-implemented Python scripts are noted.
 * **Ticket #11:** RANSAC filter code updated, including RANSAC filter (closed)
 * **Ticket #17:** Directory structure reorganized into "src" and "doc" folders, per Aymen's suggestions (finished)
+* **Ticket #14:** Updated Workflow Diagram.  See images below. Still need to update diagram with more detail for Phases 3 and 4 (will close when finished)
 * **Ticket #19:** Removed extraneous files in latest commit. (closed)
 * **Ticket #21:** Updated README.md files and got rid of .docx verions. (closed)
-* **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to explain how to easily set 
+* **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to describe setup of the Scratch directory on the target machine.
 * **Ticket #22:** Created a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged. "fast_imas_IPOL" executable code eliminated from the main branch, Iaonnis will create a seperate branch from the original repository to keep a snapshot of that executable separate. Once Ionnis has made the "fast_imas_IPOL" clone, the ticket will close.
 
-up the "Scratch" directory on the target machine before running.
+On Monday 2/11, had a telecon with Aymen, Ioannis, and Matteo. Got a good working plan together for moving forward. Parts are in motion now.
 
-On Monday, had a telecon with Aymen, Ioannis, and Matteo. Got a good working plan together for moving forward. Parts are in motion now.
+Also on Monday 2/11, had a conversation with CS Professors Chris Heckman (CU Boulder) and David Crandall (Indiana U). They had good feedback and general ideas on the algorithms, and wish to continue collaboration in the near future on this type of project. Matteo and Aymen were on the call, and noted that it was helpful for them to see the total problem laid out that we were trying to solve.
 
-Also on Monday, had a conversation with CS Professors Chris Heckman (CU Boulder) and David Crandall (Indiana U). They had good feedback and general ideas on the algorithms, and wish to continue collaboration in the near future on this type of projectd. Matteo and Aymen were on the call, and noted that it was helpful for them to see the total problem laid out that we were trying to solve.
+Workflow Diagram, ASIFT Use Case:
+![Workflow Diagram, ASIFT Use Case](         ASIFT/doc/USE_CASE_DESCRIPTION/ASIFT Workflow Diagram_v2_Slide1.JPG       )
+
+Workflow Diagram, Phase 1:
+![Workflow Diagram, Phase 1](         ASIFT/doc/USE_CASE_DESCRIPTION/ASIFT_Workflew_Diagram_v2_Slide2.JPG       )
 
 Immediate tickets (next in line to resolve before next telecon) from Boulder:
 * **Ticket #10:** Update SRS Document with requirements from our end. This is easier now that we have a better idea of how the final algorithm will be working. Although it may still take some iterations before we're done.
-* **Ticket #14:** Update Workflow diagram to reflect current project status.
+* **Ticket #14:** Finish fleshing out Phase 3 and 4 workflow diagrams.
 * **Ticket #23:** Iterate with Aymen on his testing of ASIFT-variant algorithms.
 * **Ticket #24:** Quantifying success/failure metrics for larger-scale testing and automating.
 
