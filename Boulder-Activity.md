@@ -8,6 +8,7 @@
 * **Ticket #21:** Updated README.md files and got rid of .docx verions. (closed)
 * **Ticket #20:** Got rid of "ASIFT_Scratch" directory and updated the main "README.md" file to describe setup of the Scratch directory on the target machine.
 * **Ticket #22:** Created a pull request to merge "mmacferrin" branch with "devel" branch, iterate on that until branches are compatable and merged. "fast_imas_IPOL" executable code eliminated from the main branch, Iaonnis will create a seperate branch from the original repository to keep a snapshot of that executable separate. Once Ionnis has made the "fast_imas_IPOL" clone, the ticket will close.
+* **Algorithm Implementation:** When testing code to auto-locate fiduciary points on airborne images, I found that if I used OpenCV algorithms exclusively, rather than the fast_imas_IPOL, I got far superior results. Still testing to see if this is robust, and if so, will update with two versions of the asift_executable.py code, one using "fast_imas_IPOL" and another using OpenCV exclusively, so that Aymen can test it himself.
 
 On Monday 2/11, had a telecon with Aymen, Ioannis, and Matteo. Got a good working plan together for moving forward. Parts are in motion now.
 
