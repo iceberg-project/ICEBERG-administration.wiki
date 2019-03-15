@@ -1,3 +1,17 @@
+# 3/15/2019
+## Agenda
+1. Pull requests from use cases
+2. Rivers code on Bridges
+3. ASIFT
+4. Any other business
+
+## Discussion
+1. Cosmetic comments to all use cases.
+2. Rivers is almost ready to run on Bridges.
+3. There are two PRs open for ASIFT, one from Mike and one from Aymen. These need to be merged after reviews. Aymen works in a image parser and generates a CSV file for the task arguments. A PR will be opened in a week from now.
+4. Giannis created a document to define input parameters and expecting response from sites.
+5. Possibly create a proposal for workshop users.
+
 # 2/8/2019
 ## Agenda
 1. Seals use case PRs #48 and #44. Discussion on Validation suite.
@@ -7,7 +21,7 @@
 5. Testing
 6. Other business
 
-Discussion
+## Discussion
 
 Item 3: Mike talked to Dr. Christoffer Heckman. He suggested that the ASIFT implementation results are fed to a neural network to classify when a result is good or not. There is meeting with David Crandall on Monday and Aymen will join the call. There is code for RANSAC filter and tilling preprocessing. 
 
