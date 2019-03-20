@@ -39,3 +39,4 @@ Discussion items:
 - Middleware parameters
 - Toward an end-to-end pipeline running on HPC for every use case by Apr 1.
 - Users Workshop invitations
+- Science milestones - Workshop presentation - final manuscript
