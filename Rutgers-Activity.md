@@ -23,7 +23,7 @@
 * We did not apply any image transformations on the image Paris.
 * Performance characterization was done on XSEDE Bridges.
 
-![https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg](https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg)
+![https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg](https://i.ibb.co/zhXLXMZ/sift-surf-rsift.png)
 
 ## 2/15/2019
 * Seals release v1.1 is done!
