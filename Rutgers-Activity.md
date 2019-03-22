@@ -19,7 +19,7 @@
   fast_imas_IPOL for (Surf-Sift-RootSift),and we characterized the CudaSift descriptor as well.
 * The performance characterization was done in terms of TTX (Total time to execute) .
 * We have used GeoTIFF LANDSAT Image mosaic of Antarctica (LIMA) for testing part.
-* We started with 2000 x 2000 pixels tiles up to 6000 x 6000 tiles.
+* We started with 2000 x 2000 pixels tiles up to 5000 x 5000 tiles.
 * We did not apply any image transformations on the image Paris.
 * Performance characterization was done on XSEDE Bridges.
 
