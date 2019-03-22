@@ -1,4 +1,11 @@
-# Feb 10-28, 2019:
+# March 22, 2019:
+* Using AGISoft Pro to generate high-density point-cloud images from overlapping Antarctic TMA image files.
+** Must convert to gridded elevation DEMs in pixel-space
+** Then image-match on DEMs, per previous escapades.
+* Also putting together an auto-fiduciuary-point-finder, to auto-crop the images. This is *not* part of the ICEBerg code repository but is necessary for our specific science goal.
+* ASIFT ticket #25 is being compiled (large list of TMA imagery, both pre- and post-cropped), and matching/overlapping WorldView images. Will dump into the Google Drive soon.
+
+(Combined with updates on previous tasks)
 * Large upload to the ASIFT/mmacferrin branch, updated code which will be merged with the ASIFT/devel branch with a pull request, so updates can be more hand-in-hand moving forward.
 * Included README.md files for the project, plus for each individual phase. Includes command-line-execution instructions as well as primary Python function interfaces. Some README.md files still need a bit of cleaning up (messy formatting, etc). Not-yet-implemented Python scripts are noted.
 * **Ticket #11:** RANSAC filter code updated, including RANSAC filter (closed)
