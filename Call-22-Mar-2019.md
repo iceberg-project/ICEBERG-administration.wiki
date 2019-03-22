@@ -35,8 +35,8 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- Project Status Reports
-- Middleware parameters
+- Project Status Reports https://drive.google.com/drive/folders/1pdgTJGTRtfPFR18v7810X8AF_VOiVurW
+- Middleware parameters https://docs.google.com/document/d/1PuGXC2ujd1BcDE3EmELwx15EObGdFtSDqYUA1Jo-p9o
 - Users Workshop invitations
 - Science milestones 
   - Workshop presentations 
