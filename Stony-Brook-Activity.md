@@ -1,5 +1,5 @@
 Mar 22, 2019
-- Met with Rivers (Samira). We walked through the entire pipeline.  The code needs to be pushed to github.
+- Met with Rivers (Samira). We walked through the entire pipeline.  The code has been pushed to github.
 - Working on XSEDE proposal to provide access and allocations for workshop attendees.
 - Seals Unit tests
 - Submitted poster abstract for EarthCube. "Scaling up analyses of high-resolution satellite imagery using ICEBERG: A demonstration involving pack-ice seal surveys"
