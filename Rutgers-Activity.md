@@ -6,10 +6,10 @@
 * fast_imas_IPOL is now cloned under iceberg project.
 
 ### Aymen
-* Fixing Ransac code based on the issue_27.
-* Pull request fix_issue27 was accepted.
-* Implementing the New entk pipeline with 2 stages (Keypoints generation and Ransac filter).
-* Working on a new experiment to characterize the performance of the entire entk pipeline.
+* Fixing Ransac code based on the [issue 27](https://github.com/iceberg-project/ASIFT/issues/27).
+* Pull request [fix_issue27](https://github.com/iceberg-project/ASIFT/pull/29) was merged.
+* Implementing the EnTK pipeline with 2 stages (Keypoints generation and Ransac filter).
+* Working on a new experiment to characterize the performance of the entire EnTK pipeline.
 * Working with Giannis to characterize different tiling methods.
 * issue 22 and 27 are closed now.
 
