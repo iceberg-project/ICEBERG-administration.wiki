@@ -1,7 +1,14 @@
 ## 3/21/2019
 * Giannis is working on the Seal use-case experimental design.
-* Giannis did a spot check memory profiling in the tilling and GPU tasks. Tiling task memory usage cannot be explained by image - maximum reached 20GBs. We hypothesize it may be affected by the image attributes. CNN remains at 2 GBs regardless of image size. Currently this reduces the maximum concurrency to 4 tiling tasks and 2 GPU tasks.
+* Giannis did a spot check memory profiling in the tilling and GPU tasks. Tiling task memory usage cannot be explained by image - maximum reached 20GBs. We hypothesize it may be affected by the image attributes. CNN remains at 2 GBs regardless of image size. Currently, this reduces the maximum concurrency to 4 tiling tasks and 2 GPU tasks.
 * fast_imas_IPOL is now cloned under iceberg project.
+
+* Fixing Ransac code based on the issue_27.
+* Pull request fix_issue27 was accepted.
+* Implementing the New entk pipeline with 2 stages (Keypoints generation and Ransac filter).
+* working new experiments to characterize the performance of the entire entk pipeline.
+* Working with Giannis to characterize different tiling methods.
+* issue 22 and 27 are closed now.
 
 ## 3/1/2019
 * Giannis is working on the Seal use-case experimental design.
