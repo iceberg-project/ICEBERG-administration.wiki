@@ -1,8 +1,8 @@
 ## 3/21/2019
 ### Giannis
 
-* Giannis is working on the Seal use-case experimental design.
-* Giannis did a spot check memory profiling in the tilling and GPU tasks. Tiling task memory usage cannot be explained by image - maximum reached 20GBs. We hypothesize it may be affected by the image attributes. CNN remains at 2 GBs regardless of image size. Currently, this reduces the maximum concurrency to 4 tiling tasks and 2 GPU tasks.
+* Working on the Seal use-case experimental design.
+* Did a spot check memory profiling in the tilling and GPU tasks. Tiling task memory usage cannot be explained by image - maximum reached 20GBs. We hypothesize it may be affected by the image attributes. CNN remains at 2 GBs regardless of image size. Currently, this reduces the maximum concurrency to 4 tiling tasks and 2 GPU tasks.
 * fast_imas_IPOL is now cloned under iceberg project.
 
 ### Aymen
