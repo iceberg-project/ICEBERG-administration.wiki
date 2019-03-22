@@ -9,7 +9,7 @@
 * Fixing Ransac code based on the issue_27.
 * Pull request fix_issue27 was accepted.
 * Implementing the New entk pipeline with 2 stages (Keypoints generation and Ransac filter).
-* working new experiments to characterize the performance of the entire entk pipeline.
+* Working on a new experiment to characterize the performance of the entire entk pipeline.
 * Working with Giannis to characterize different tiling methods.
 * issue 22 and 27 are closed now.
 
