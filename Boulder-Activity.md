@@ -1,7 +1,9 @@
 # March 22, 2019:
 * Using AGISoft Pro to generate high-density point-cloud images from overlapping Antarctic TMA image files.
      * Must convert to gridded elevation DEMs in pixel-space
-     * Then image-match on DEMs, per previous escapades.
+     * Then image-match on DEMs, per previous discussions.
+     * Finally, re-iterate surface generation with new point matches, to generate a geo-located higher-accuracy surface with minimum distortion.
+     * Quantify errors in elevations.
 * Also putting together an auto-fiduciuary-point-finder, to auto-crop the images. This is *not* part of the ICEBerg code repository but is necessary for our specific science goal.
 * ASIFT ticket #25 is being compiled (large list of TMA imagery, both pre- and post-cropped), and matching/overlapping WorldView images. Will dump into the Google Drive soon.
 
