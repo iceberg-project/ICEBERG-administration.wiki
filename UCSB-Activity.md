@@ -1,3 +1,7 @@
+**03/22/2019**
+
+Enbo Zhou: A RiverNet adding more ingredients to SegNet is designed and trained for river classification. Some postprocessing procedures still need.
+
 **03/01/2019**
 
 Samira: Different layers of data has been passed through the algorithm. The average test accuracy of 85% was achieved without fine-tuning. 
