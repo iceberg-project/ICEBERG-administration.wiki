@@ -1,3 +1,14 @@
+# 3/28/2019
+
+## Agenda
+1. Issues and PRs
+2. ICEBERG Command
+3. Workshop
+
+## Discussion
+
+Item 3: Giannis to do a back in the envelope calculation with the memory consumption of RP and EnTK for 20 users
+
 # 3/15/2019
 ## Agenda
 1. Pull requests from use cases
