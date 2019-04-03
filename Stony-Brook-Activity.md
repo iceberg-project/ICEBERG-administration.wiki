@@ -1,3 +1,8 @@
+Apr 05, 2019
+- Submitted first Rivers pull request
+- Worked with Helen on configuring Windows environment
+- Worked on debugging LandCover and CLI code
+
 Mar 22, 2019
 - Met with Rivers (Samira). We walked through the entire pipeline.  The code has been pushed to github.
 - Working on XSEDE proposal to provide access and allocations for workshop attendees.
