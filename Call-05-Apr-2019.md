@@ -35,6 +35,6 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- LandCover
-- Rivers
-- Middleware CLI
+- LandCover Status Report https://docs.google.com/presentation/d/1cm1jQNFJGx08S4KNaUw9_7tjxZ7rHUKcy0z0wA0poug
+- Rivers Pull Request https://github.com/iceberg-project/Rivers/pull/4
+- Middleware CLI https://github.com/iceberg-project/ICEBERG-middleware/blob/feature/cli/README.md
