@@ -37,4 +37,4 @@ Discussion items:
 - Use case Activity Reports/tickets
 - <a href="https://docs.google.com/presentation/d/1cm1jQNFJGx08S4KNaUw9_7tjxZ7rHUKcy0z0wA0poug" target="_blank">LandCover Status Report</a>
 - <a href="https://github.com/iceberg-project/Rivers/pull/4" target="_blank" >Rivers Pull Request</a>
-- <a href="https://github.com/iceberg-project/ICEBERG-middleware/blob/feature/cli/README.md" target="_blank">Middleware CLI (Command line interface)
+- <a href="https://github.com/iceberg-project/ICEBERG-middleware/blob/feature/cli/README.md" target="_blank">Middleware CLI (Command Line Interface)
