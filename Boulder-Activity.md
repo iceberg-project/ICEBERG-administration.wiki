@@ -1,3 +1,17 @@
+# April 4, 2019:
+* Handled ASIFT Scratch folder issue ("tile_planner.py Attribute Error"). The code was working if users read the README before executing.
+* Uploaded ~105 cropped TMA images (along with uncropped versions for reference) to the Google Drive for testing & use on ASIFT algorithm.
+* Let Aymen know that the "CudaSIFT" executable outlined in the last telecon (from the Git "CudaSIFT" repository) is not executing the same algorithm as the "fast_imas_IPOL" ASIFT executable, which performs a set of affine transformations on each image before running the hyper-descriptors. Although a CUDA-based GPU-implementation will invariably be faster than CPUs, the algorithm comparison shown last week was apples-to-oranges, since CudaSIFT is solving a simpler problem than the CPU-based ASIFT implementation. Any SIFT implementation such as CudaSIFT can, however, be transformed into an ASIFT implementation by affine-transforming images before searching, and running the algorithm across a spectrum of affine-transformed input images. That requires more code, a larger search, and greater execution time, however.
+
+Work toward TMA Science Objectives:
+* Generated 1,839 TMA Flightline composites for high-level image set selection over the entire TMA dataset, to efficiently sort and modify 98,000 image triplets into high-quality usable subsets.
+* Subsetting TMA dataset for structure-from-motion DEM generation and matching.
+* Currently processing TMA fiduciary-point-finder and auto-cropping tool.
+
+Due to inter-team issues on this workflow, this segment of the project is being rescoped, at least temporarily. The Boulder team is continuing to work on a meaningful science algorithm, and finally making great headway.
+
+
+
 # March 22, 2019:
 * Using AGISoft Pro to generate high-density point-cloud images from overlapping Antarctic TMA image files.
      * Must convert to gridded elevation DEMs in pixel-space
