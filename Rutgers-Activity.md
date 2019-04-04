@@ -1,3 +1,12 @@
+## 4/5/2019
+### Giannis
+
+### Aymen
+* Implementing fully working pipeline (Image parsing - Keypoint Generating - Ransac filter).
+* Creating a unit test for the Image parser.
+* Creating PR for feature/entk, under review.
+* Closing tickets #19, #20, #22, #23, #25, #27.
+
 ## 3/22/2019
 ### Giannis
 
