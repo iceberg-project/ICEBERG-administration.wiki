@@ -2,6 +2,7 @@ Apr 05, 2019
 - Submitted first Rivers pull request
 - Worked with Helen on configuring Windows environment
 - Worked on debugging LandCover and CLI code
+- Submitted a paper for CVPR workshop CV4GC: "Weakly Labeling the Antarctic: The Penguin Colony Case."
 
 Mar 22, 2019
 - Met with Rivers (Samira). We walked through the entire pipeline.  The code has been pushed to github.
