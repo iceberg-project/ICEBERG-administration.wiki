@@ -1,6 +1,6 @@
 **04/04/2019**
 
-Samira:U-Net river extraction algorithm was initially trained with 8-band WorldView satellite imagery. However, the results have been improved when the model was trained with 3-band imagery recently. 
+Samira: U-Net river extraction algorithm was initially trained with 8-band WorldView satellite imagery. However, the results have been improved when the model was trained with 3-band imagery recently. 
 Using the implemented U-Net algorithm, it only takes about **2 minutes** to process and extract rivers from a WorldView satellite imagery.
 
 **03/22/2019**
