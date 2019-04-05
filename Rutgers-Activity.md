@@ -1,13 +1,18 @@
 ## 4/5/2019
+
 ### Giannis
+* Created an ICEBERG command line. There is an open [Pull Request](https://github.com/iceberg-project/ICEBERG-middleware/pull/4) discussing bugs and usability of the command.
+* Writing a paper based on the Seals use case. Deadline April 29th.
+
 
 ### Aymen
 * Implementing fully working pipeline (Image parsing - Keypoint Generating - Ransac filter).
 * Creating a unit test for the Image parser.
 * Creating PR for feature/entk, under review.
-* Closing tickets #19, #20, #22, #23, #25, #27.
+* Closing tickets [#19](https://github.com/iceberg-project/ASIFT/issues/19), [#20](https://github.com/iceberg-project/ASIFT/issues/20), [#22](https://github.com/iceberg-project/ASIFT/issues/22), [#23](https://github.com/iceberg-project/ASIFT/issues/23), [#25](https://github.com/iceberg-project/ASIFT/issues/25), [#27](https://github.com/iceberg-project/ASIFT/issues/27).
 
 ## 3/22/2019
+
 ### Giannis
 
 * Working on the Seal use-case experimental design.
@@ -22,6 +27,7 @@
 * Working with Giannis to characterize different tiling methods.
 * issue 22 and 27 are closed now.
 
+
 ## 3/1/2019
 * Giannis is working on the Seal use-case experimental design.
 * 4D geolocation descriptors (Phase1 keypoints generation) characterization. We did characterize the performance of the 
@@ -33,6 +39,7 @@
 * Performance characterization was done on XSEDE Bridges.
 
 ![https://i.ibb.co/RDN5mB9/TTX-Aymen.jpg](https://i.ibb.co/zhXLXMZ/sift-surf-rsift.png)
+
 
 ## 2/15/2019
 * Seals release v1.1 is done!
@@ -49,21 +56,25 @@
     8.	Aymen is compiling and executing the new ASIFT code.
     9.	If the code passed the compiling and processing step Aymen will adapt the code in the EnTK pipeline and will start working on the weak and strong scaling.
 
+
 ## 2/1/2019
 * Aymen created new performance characterization between the current CPU(SIFT/ROOT-SIFT) implementation the plot is [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 * We executed the whole dataset and found a bug in the code. This resulted to PR [#48](https://github.com/iceberg-project/Seals/pull/48) 
 * The underlying infrastructure under utilize the resources. We are investigating to understand.
  
+
 ## 1/18/2019
 * Executed Seals Use Case with all images. Working on understanding performance and creating an execution model. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
 * Working on Validation Suite and README files for users.
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 * Aymen created plots for the GPU SIFT compared to the CPU SIFT.[Notebook](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 
+
 ## 1/4/2019
 * Executed Seals Use Case with 3096 actual images. [Profiling Notebook](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/testingSeals/src/entk_script/ActualExecution3096images.ipynb)
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 * Aymen created plots for the GPU SIFT compared to the CPU SIFT.[Notebook](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+
 
 ## 12/21/2018
 * Pull Request [#42](https://github.com/iceberg-project/Seals/pull/42) of the Seals repo provides a fully tested infrastructure for the Seals use case.
@@ -71,11 +82,13 @@
 * Aymen is running another stress test(CPU-ASIFT) [here](http://js-168-10.jetstream-cloud.org:10000/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb) with the current dataset and replicating Mike's results.
 * Aymen is investigating and profiling the (GPU-ASIFT) [here](https://www.researchgate.net/profile/Valeriu_Codreanu/publication/259640799_GPU-ASIFT_A_fast_fully_affine-invariant_feature_extraction_algorithm/links/0deec52d02f35658a5000000/GPU-ASIFT-A-fast-fully-affine-invariant-feature-extraction-algorithm.pdf?_sg%5B0%5D=Q3hDSZc9XLgtJ7CKoUZkW0MOrqUljk-H2qd59Ay3TG6uLjjUemuIHVO-R9CBj99bcm_zpI2J-1A5BGdseJoIWA.ml339bQUp1xGDdBVGd8q6U8DIlOLPygDG_iA_jtA0C2V3XpkPZ-8I7z5ZJefFqlGj7hfQKkIt1Q8DUP4umroVA&_sg%5B1%5D=CEZmoYuBkEGDuYnYFswtK-bXI6HHLiwXuZGCRUVxm2FSHJECDAF3P5D8jvsttPpaiwwCe_HObND3oQcPO4dDrbXM78GZ21hp4M0ianw0RcQS.ml339bQUp1xGDdBVGd8q6U8DIlOLPygDG_iA_jtA0C2V3XpkPZ-8I7z5ZJefFqlGj7hfQKkIt1Q8DUP4umroVA&_iepl=)
 
+
 ## 12/7/2018
 * Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
 * [Seals Milestone progress](https://github.com/iceberg-project/Seals/milestones)
 * Testing infrastructure with actual images.
 * Aymen updated the ASIFT Jyputer Notebook and added a brief explanation about the generated plots.The Preliminary Plots can be found [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
+
 
 ## 11/9/2018
 * Executing a scaling test on Bridges up to 4608 tasks using the actual implementation for the milestone. Preliminary data can be found [here](http://js-157-203.jetstream-cloud.org:8888/notebooks/ICEBERG/ScalingTest/EnTKScaling/EnTKScalingTests.ipynb)
@@ -89,6 +102,7 @@
 * Giannis worked on Seals SRS with Brad
 * Aymen Profiled the ASIFTv2.1 and crerated this notebook [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/ASIFTv2.1_Profiling_Bridges_Data/ASIFTv2.1_profiling%20.ipynb)
 
+
 ## 10/12/2018
 * Giannis resolved the EnTK issues that Brad faced in issue [#33 of the Seals Repo](https://github.com/iceberg-project/Seals/issues/33) and updated EnTK instructions.
 * Giannis restructured the Seals repo.
@@ -99,13 +113,15 @@
      ticket is [HERE](https://github.com/iceberg-project/ASIFT/issues/11).
   3. Aymen and Mike decided to redesign the workflow diagram for Phase3 and Phase4.
   4. Aymen is profiling the ASIFTv2.1 without the EnTK on Bridges.
-   
+
+
 ## 9/28/2018
 * Aymen Implemented the adaptive EnTK script based on the new ASIFTv2.1 supporting GEOTIF imagery using GDAL python library [ASIFTv2.1 EnTK Code](https://gist.github.com/AymenFJA/f275e315b2aa3790f4517b8acfceda6f)
 * Aymen partially updated the ASIFT srs document and will keep updating the document with the new requirements.
 * Aymen Started new experiments for the new Entk ASIFTv2.1 code.
 * Giannis implemented feature 4.1 of the SRS document, as well as, Command Line Interface.
 * A Pull Request is submitted. Link can be found [here](https://github.com/iceberg-project/Seals/pull/32)
+
 
 ## 8/31/2018
 * Identified that the filesystem used and the used method of execution are the main reasons behind the behavior of the strong and weak scaling results. [This notebook](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseReport.ipynb) shows the methodology used.
@@ -115,17 +131,20 @@
 * Aymen Implemented the adaptive EnTK script and finished the Full Pipeline stages and committed the code to GitHub the 
   code can be found [here](https://github.com/iceberg-project/ASIFT/blob/feature/adaptive/EnTKscript/ASIFTv2_EnTk.py).
 
+
 ## 8/16/2018
 * Aymen ran the Strong/weak scaling for the ASIFT(PHASE1) on COMET.
 * Aymen created Jupyter Notebook contains all of the plots, the hypothesis of the problem and what is the next step. [here](http://js-168-10.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTK_Experiments/AymenNoteBook.ipynb). password will be shared on slack.
 * Giannis further investigates the reasons behind the strong and weak scaling performance numbers (found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb)).
 * Giannis started experimentation with EnTK 0.7.
- 
+
+
 ## 8/3/2018 
 * Giannis opened PR for Seals EnTK v 0.7 script. PR is [here](https://github.com/iceberg-project/Seals/pull/8)
 * Giannis runs strong and weak scaling experiments with 8 pipelines using a single image. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/EnTKexperiments/SealUseCaseScalingPlotsSameTask.ipynb). Password will be sent on Slack.
 * Aymen developed the ASIFT EnTk script based on the new EntK 0.7. the code is [here](https://github.com/iceberg-project/ASIFT/blob/devel/EnTKscript/ASIFTv2_EnTk.py)
 * Aymen started strong and weak scaling experiments on Comet with ASIFT.
+
 
 ## 7/20/2018 
 * Giannis develops Seals EnTK script based EnTK 0.7. Code is [here](https://github.com/iceberg-project/Seals/blob/feature/EnTK_v0.7.2/EnTKdevel/entk_script.py)
@@ -134,6 +153,7 @@
 * Aymen developed the ASIFT EnTk script based on the new EntK 0.7. the code is [here](https://github.com/iceberg-project/ASIFT/blob/devel/EnTKscript/ASIFTv2_EnTk.py)
 * Aymen updated ASIFT EnTK script with the latest version of ASIFTv2 code and runs strong and weak scaling experiments on Comet.
 
+
 ## 6/22/2018 
 * Giannis finished the development of Seals EnTK script based on ticket [#1](https://github.com/iceberg-project/Seals/issues/1) and [#5](https://github.com/iceberg-project/Seals/issues/5) of the Seal Use Case. Code is [here](https://github.com/iceberg-project/Seals/blob/devel/EnTKdevel/entk_script.py)
 * Giannis tested and executed some initial experiments with data provided by Brad. Initial timing notebook can be found [here](http://js-157-203.jetstream-cloud.org:9999/notebooks/ICEBERG/Seals/EnTKdevel/SealUseCaseScalingPlots.ipynb). Password will be sent on Slack.
@@ -141,10 +161,13 @@
 * Aymen created the first stage from the PST model of the ASIFT use case using the RADICAL-EnTK. Waiting for rest of the [code](https://github.com/iceberg-project/ASIFT/issues/2). Initial script can be found [here](https://github.com/iceberg-project/ASIFT/blob/devel/EnTKscript/Asift_entk.py). Remote execution is delayed due to [RADICAL-Pilot Issue #1638](https://github.com/radical-cybertools/radical.pilot/issues/1638) and [SAGA Issue #676](https://github.com/radical-cybertools/saga-python/issues/676)
 * Aymen initiated test on local computer to complete the full pipeline and test it.
 
+
 ## 6/07/2018 
 * Aymen is working on building PST model for the  ASIFT Use Case, also working on Stage1 (Phase-1 in the Use_Case (Generate GCPs)) using Entk.
 * Giannis finished and tested a RADICAL-Pilot script supporting the Seals use case. Waiting for data to run in scale
 * Will executed strong and weak scaling experiments with the Blob detector algorithm. Data with [RADICAL-Pilot](https://github.com/radical-experiments/midas_exps/blob/master/blobDetector/Vanilla/blobdetector_rp_plots.ipynb), data with [Spark](https://github.com/radical-experiments/midas_exps/blob/master/blobDetector/Spark/blobDetector_spark_plotting.ipynb)
+
+
 ## 5/24/2018
 * Will executed strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP). The data from Strong and Weak scaling can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Vanilla/rpV0.47.10/watershed_rp_plots.ipynb). [Python Scripts](https://github.com/radical-cybertools/midas/tree/master/watershed/Vanilla)
 * Ioannis finished the watershed [Spark implementation](https://github.com/radical-cybertools/midas/blob/feature/watershed_spark/watershed/Spark/watershed.py). Data from Weak and Strong scaling experiments can be found [here](https://github.com/radical-experiments/midas_exps/blob/master/watershed/Spark/watershed_spark_plotting.ipynb)
@@ -153,6 +176,7 @@
 * Ioannis and Brad had a hand's on call on how to use EnTK and RADICAL-Pilot.
 * Blob detector implementation is left behind mainly due to Watershed Dask implementation.
 * Aymen walked through RADICAL-Pilot's and Ensemble Toolkit's documentation. In addition, he is reading for the ASIFT use case
+
 
 ## 5/10/2018
 * Will executes strong and weak scaling experiments with the Watershed algorithm using RADICAL-Pilot (RP).
