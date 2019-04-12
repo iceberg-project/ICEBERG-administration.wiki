@@ -10,9 +10,13 @@
 ## Discussion
 
 Item 1: Close all tickets from ASIFT use case and reopen then when the use case picks up again. ToDO Aymen.
+
 Item 2: RADICAL can have access to Seawulf, Shantenu should set a proposal. It is a SLURM cluster. We can arrange a meeting with Seawulf support if assistance is needed.
+
 Item 3: Penguins in Bridges by next week.
+
 Item 4: Giannis to give the code a try until next Friday.
+
 Item 5: Workshop around 15-20.
 
 # 3/28/2019
