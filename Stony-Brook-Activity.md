@@ -3,7 +3,7 @@ Apr 19, 2019
 - Assembled satellite and aerial imagery of penguin colonies for Rutgers ASIFT tests.
 - Approved Penguins pull request (awaiting Rutgers concurrence) and cloned to Bridges.
 - Worked on debugging LandCover and Rivers pull requests. 
-- Tyler Estro (SBU) will help with Microsoft API documentation <a target="_blank" href="https://github.com/Microsoft/AIforEarth-API-Development:>(requirements here)</a>.
+- Tyler Estro (SBU) will help with Microsoft API documentation <a target="_blank" href="https://github.com/Microsoft/AIforEarth-API-Development">(requirements here)</a>.
 
 Apr 05, 2019
 - Submitted first Rivers pull request
