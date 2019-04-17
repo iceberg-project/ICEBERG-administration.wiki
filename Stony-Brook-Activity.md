@@ -1,8 +1,9 @@
 Apr 19, 2019
-- Discussed potential ice-wedge polygon use case with PI Chandi Witharana (UCONN).  This will involve machine learning and the pipeline will be similar to seals.  There is 500 TB of imagery available.
+- Discussed potential ice-wedge polygon use case with PI Chandi Witharana (UCONN).  This will involve machine learning and the pipeline will be similar to seals.  There are 500 TB of imagery available.
 - Assembled satellite and aerial imagery of penguin colonies for Rutgers ASIFT tests.
 - Approved Penguins pull request (awaiting Rutgers concurrence) and cloned to Bridges.
 - Worked on debugging LandCover and Rivers pull requests. 
+- Tyler Estro (SBU) will help with Microsoft API documentation <a target="_blank" href="https://github.com/Microsoft/AIforEarth-API-Development:>(requirements here)</a>.
 
 Apr 05, 2019
 - Submitted first Rivers pull request
