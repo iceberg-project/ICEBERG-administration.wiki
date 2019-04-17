@@ -35,5 +35,5 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- <a target="_blank" href="https://drive.google.com/drive/folders/1pdgTJGTRtfPFR18v7810X8AF_VOiVurW" target="_blank">Rivers Status Report</a>
+- <a target="_blank" href="https://docs.google.com/presentation/d/1yTzCtkILU-3IN1XiMMpYp0bxn1znzBzdFdWOq__YZck" target="_blank">Rivers Status Report</a>
 - <a target="_blank" href="https://github.com/iceberg-project/ICEBERG-middleware/blob/feature/cli/README.md" target="_blank">Middleware CLI (Command Line Interface)</a> & <a target="_blank" href="https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/LICENSE.md">License</a>
