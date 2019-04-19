@@ -1,3 +1,9 @@
+## 4/19/2019
+
+### Aymen
+* Closing tickets [#31](https://github.com/iceberg-project/ASIFT/issues/31),[#30](https://github.com/iceberg-project/ASIFT/issues/30),[#24](https://github.com/iceberg-project/ASIFT/issues/24).
+* Working on testing and profiling the Penguins code on bridges .
+
 ## 4/5/2019
 
 ### Giannis
