@@ -1,3 +1,9 @@
+# April 19, 2019:
+* Substantial progress on TMA photo processing -- 1361 viable flightlines selected, image subsets being processed and automated in AgiSoft PhotoScan Pro on CUDA node at CU Boulder.
+* Using previous SIFT code, modified to use OpenCV libraries rather than CPU executable to enable greater flexibility, for terrain matching and fiduciary selection.
+
+* Feature Classification algorithm: working with CU EarthLab professionals to generate CNN image feature classification algorithm suitable for use on high-res color mosaics of Antarctica. Meetings from Weds 4/17 to follow up next week.
+
 # April 4, 2019:
 * Handled ASIFT Scratch folder issue ("tile_planner.py Attribute Error"). The code was working if users read the README before executing.
 * Uploaded ~105 cropped TMA images (along with uncropped versions for reference) to the Google Drive for testing & use on ASIFT algorithm.
