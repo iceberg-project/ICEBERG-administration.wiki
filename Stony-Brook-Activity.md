@@ -1,3 +1,7 @@
+May 03, 2019
+- Cloned and executed LandCover radiance and reflectance scripts on bridges.
+- Installed and tested Globus Connect Personal on SeaWulf.
+ 
 Apr 19, 2019
 - Discussed potential ice-wedge polygon use case with PI Chandi Witharana (UCONN).  This will involve machine learning and the pipeline will be similar to seals.  There are 500 TB of imagery available.
 - Assembled satellite and aerial imagery of penguin colonies for Rutgers ASIFT tests.
