@@ -1,3 +1,21 @@
+# 4/26/2019
+
+## Agenda
+1. Tickets
+2. LandCover pull request
+3. Virtual environments on bridges
+4. XSEDE accounts for Hieu, Helen, Brian
+5. New use case "application" process
+6. Seawulf access
+
+## Discussion
+2. Helen does a code walkthrough the LandCover pull request. Pull request accepted and merged!.
+4. Sent XSEDE portal address to general channel to open accounts.
+3. Create a script that installs everything that we need on Bridges and provide it as an executable.
+5. Discussed what is the process for new use cases. From the CI perspective we need a use case document and a SRS document.
+6. Document produced by Giannis is sufficient. Shantenu should request the access.
+ 
+
 # 4/12/2019
 
 ## Agenda
