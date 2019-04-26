@@ -36,3 +36,5 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - <a href="https://github.com/iceberg-project/ICEBERG-middleware/blob/feature/simplfy_command/README.md" target="_blank">Middleware CLI (Command Line Interface)</a> & <a target="_blank" href="https://github.com/iceberg-project/ICEBERG-middleware/blob/devel/LICENSE.md">License</a>
+- <a href="https://docs.google.com/document/d/1PuGXC2ujd1BcDE3EmELwx15EObGdFtSDqYUA1Jo-p9o" target="_blank">Default parameters</a>
+- <a href="https://portal.xsede.org/#/guest" target="_blank">XSEDE accounts</a>
