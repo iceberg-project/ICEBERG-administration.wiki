@@ -11,7 +11,7 @@
 ## Discussion
 1. Closed several outstanding Penguin issues. Aymen is reviewing pull request. Also, will publicize the tiling code via the ICEBERG website.
 2. Helen did a code walkthrough of the LandCover pull request. Pull request accepted and merged!
-3. Create a script that installs everything what we need on Bridges and provide it as an executable. Virtualenv ticket opened.
+3. Create a script that installs everything that we need on Bridges and provide it as an executable. Virtualenv ticket opened.
 4. Sent XSEDE portal address to general channel to open accounts.
 5. Discussed what is the process for new use cases. From the CI perspective we need a use case document and a SRS document.
 6. Document produced by Giannis is sufficient. Shantenu should request the access.
