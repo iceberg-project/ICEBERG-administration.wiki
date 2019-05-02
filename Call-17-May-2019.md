@@ -35,5 +35,6 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
+- Chandi Use Case
 - XSEDE and GitHub tutorials
 - New use case application process
