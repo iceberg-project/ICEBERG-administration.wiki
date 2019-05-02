@@ -1,5 +1,6 @@
 May 03, 2019
-- Cloned and executed LandCover radiance and reflectance scripts on bridges.
+- Cloned and executed LandCover radiance and reflectance scripts on Bridges.
+- Developed virtual environments for testing on SeaWulf and Bridges.
 - Installed and tested Globus Connect Personal on SeaWulf.
  
 Apr 19, 2019
