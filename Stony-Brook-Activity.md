@@ -2,6 +2,7 @@ May 03, 2019
 - Cloned and executed LandCover radiance and reflectance scripts on Bridges - pull request accepted at 4/26 CI meeting
 - Developed virtual environments for testing on SeaWulf and Bridges.
 - Installed and tested Globus Connect Personal on SeaWulf.
+- Added tiling docs and link on website.
  
 Apr 19, 2019
 - Discussed potential ice-wedge polygon use case with PI Chandi Witharana (UCONN).  This will involve machine learning and the pipeline will be similar to seals.  There are 500 TB of imagery available.
