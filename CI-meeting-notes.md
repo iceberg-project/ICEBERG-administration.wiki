@@ -1,3 +1,15 @@
+# 5/10/2019
+
+## Agenda
+1. Tickets
+2. Penguins
+3. Release readiness
+4. XSEDE workshop
+
+## Discussion
+3. Ready use case kernels for release are: Seals, and Penguins. Landcover probably will be there, Rivers probably not. 
+4. Ask for a Jetstream VM for two weeks.
+ 
 # 4/26/2019
 
 ## Agenda
@@ -16,7 +28,6 @@
 5. Discussed what is the process for new use cases. From the CI perspective we need a use case document and a SRS document.
 6. Document produced by Giannis is sufficient. Shantenu should request the access.
  
-
 # 4/12/2019
 
 ## Agenda
