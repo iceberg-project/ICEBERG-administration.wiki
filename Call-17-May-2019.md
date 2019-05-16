@@ -38,3 +38,4 @@ Discussion items:
 - Chandi Use Case
 - XSEDE and GitHub tutorials
 - New use case application process
+- User Workshop, participant confirmations, daily schedule.
