@@ -1,3 +1,9 @@
+May 17, 2019
+- Working with Rivers and LandCover to merge latest pull requests.
+- Penguins pull request merged.
+- Creating Seals poster for EarthCube Annual Meeting, June 11-14.
+- Users Workshop planning is in full swing.  Agenda and participant list is in development.
+
 May 03, 2019
 - Cloned and executed LandCover radiance and reflectance scripts on Bridges - pull request accepted at 4/26 CI meeting
 - Developed virtual environments for testing on SeaWulf and Bridges.
