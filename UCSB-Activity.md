@@ -1,3 +1,7 @@
+**05/17/2019**
+
+Enbo Zhou: Pull request for SegNet codes has been open. Doing experiments in bridges. Developing postprocessing codes for RiverNet.
+
 **05/03/2019**
 
 Enbo Zhou: SegNet Codes are refactored and ready for pull request. Develop postprocessing codes. Prepare to transfer codes to bridges.
