@@ -4,6 +4,16 @@
 * Writing a paper based on the Seals use case. Title: **Workflow Design Analysis for High Resolution Satellite Image Analysis**
 
 ### Aymen
+1. #### ASIFT
+* Tile_planner.py (verbose) bug fixed.
+* Ticket [#30](https://github.com/iceberg-project/ASIFT/issues/30) is officially closed now.
+* mmacferrin pull request was accepted and merged with devel branch.
+2. #### Penguins
+* Working on running Penguins code on Bridges, issue [#7](https://github.com/iceberg-project/Penguins/issues/7) still not solved.
+* New ticket was opened regarding the hardcoded file paths in the penguins repos, issue [#8](https://github.com/iceberg-project/Penguins/issues/8).  
+
+
+
 
 ## 5/3/2019
 
