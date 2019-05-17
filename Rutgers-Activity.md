@@ -10,7 +10,7 @@
 * mmacferrin pull request was accepted and merged with devel branch.
 2. #### Penguins
 * Working on running Penguins code on Bridges, issue [#7](https://github.com/iceberg-project/Penguins/issues/7) still not solved.
-* New ticket was opened regarding the hardcoded file paths in the penguins repos, issue [#8](https://github.com/iceberg-project/Penguins/issues/8).  
+* New ticket was opened regarding the hardcoded file paths in the penguins repo, issue [#8](https://github.com/iceberg-project/Penguins/issues/8).  
 
 
 
