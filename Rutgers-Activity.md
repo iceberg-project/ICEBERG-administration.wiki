@@ -1,10 +1,17 @@
+## 5/17/2019
+
+### Giannis
+* Writing a paper based on the Seals use case. Title: **Workflow Design Analysis for High Resolution Satellite Image Analysis**
+
+### Aymen
+
 ## 5/3/2019
 
 ### Aymen
 * Created Anaconda environment to run the penguins code on XSEDE Bridges.
 * Testing the Penguins code on Bridges is failing due to this ticket [#7](https://github.com/iceberg-project/Penguins/issues/7).
 * Working on closing the current pull request for the ASIFT use case.
-* Working on Matching the Aerial and Sattelite images (provided by Heather and Brad).
+* Working on Matching the Aerial and Satellite images (provided by Heather and Brad).
 
 ## 4/19/2019
 
