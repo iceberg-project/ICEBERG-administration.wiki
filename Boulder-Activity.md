@@ -1,3 +1,8 @@
+# May 17, 2019:
+* Antarctica Feature Classification: Getting Antarctic Multispectral WV data from PGC for land-surface classification (not yet publicly available, housed at PGC but not publicly distributed).
+* Using ENVI Deep Learning module (built upon PyTorch) to derive training set for classification of ROCK, SNOW, CREVASSES, WATER. Initially using an auto-derived rock mask (hand filtering false-positives in that dataset).
+
+
 # April 19, 2019:
 * Substantial progress on TMA photo processing -- 1361 viable flightlines selected, image subsets being processed and automated in AgiSoft PhotoScan Pro on CUDA node at CU Boulder.
 * Using previous SIFT code, modified to use OpenCV libraries rather than CPU executable to enable greater flexibility, for terrain matching and fiduciary selection.
