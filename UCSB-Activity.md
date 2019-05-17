@@ -1,4 +1,5 @@
 **05/17/2019**
+Samira Daneshgar: Trying to improve the training data and define the best threshold for the output watermask to preserve connected rivers and get rid of slush.
 
 Enbo Zhou: Pull request for SegNet codes has been open. Doing experiments in bridges. Developing postprocessing codes for RiverNet.
 
