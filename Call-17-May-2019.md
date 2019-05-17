@@ -37,4 +37,4 @@ Discussion items:
 - Use case Activity Reports/tickets
 - LandCover (atmospheric correction)
 - Rivers (comparison of models)
-- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant confirmations</a>, <a href="https://docs.google.com/document/d/1cEaSesFaOuRJl6-cBrlwP28slFQx1eFUOzNO6Utw1dI/edit" target="_blank">daily schedule</a>.
+- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant confirmations</a>, <a href="https://docs.google.com/document/d/1cEaSesFaOuRJl6-cBrlwP28slFQx1eFUOzNO6Utw1dI/edit" target="_blank">agenda</a>.
