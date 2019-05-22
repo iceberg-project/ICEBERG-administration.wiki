@@ -35,5 +35,5 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- <a href="https://drive.google.com/drive/folders/1KQo2rPvFfZKPh-_N5agyvCzFBSFKZrAb" target="_blank">MOUs</a>
+- <a href="https://docs.google.com/document/d/1REsOE_a8JgBtnXxEGiMi9En-6XP0S19zpwrFAPttAy8/edit" target="_blank">MOUs</a>
 - User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant confirmations</a>, <a href="https://docs.google.com/document/d/1cEaSesFaOuRJl6-cBrlwP28slFQx1eFUOzNO6Utw1dI/edit" target="_blank">agenda</a>.
