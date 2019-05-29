@@ -1,3 +1,8 @@
+May 31, 2019
+- Bento visited to work on paper revisions and NatGeo/Azure API.  We are creating a static interface first, then will add imagery upload capability this fall. 
+- Met with PGC to discuss data transfers.  They can push imagery directly to bridges via gridftp at 1 GB/s.
+- Continue tests and feedback to LandCover and Rivers pull requests.
+
 May 17, 2019
 - Working with Rivers and LandCover to merge latest pull requests.
 - Penguins pull request merged. Testing on bridges.
