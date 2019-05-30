@@ -1,6 +1,14 @@
 ## 5/17/2019
 
 ### Giannis
+* Submitted a paper to eScience 2019. Acceptance notification is July 8th. An arxiv version of the paper can be found [here](https://arxiv.org/abs/1905.09766)
+* Started working on Rivers use case. First priority is to run the code on PSC Bridges.
+
+### Aymen
+
+## 5/17/2019
+
+### Giannis
 * Writing a paper based on the Seals use case. Title: **Workflow Design Analysis for High Resolution Satellite Image Analysis**
 
 ### Aymen
@@ -11,9 +19,6 @@
 2. #### Penguins
 * Working on running Penguins code on Bridges, issue [#7](https://github.com/iceberg-project/Penguins/issues/7) still not solved.
 * New ticket was opened regarding the hardcoded file paths in the penguins repo, issue [#8](https://github.com/iceberg-project/Penguins/issues/8).  
-
-
-
 
 ## 5/3/2019
 
