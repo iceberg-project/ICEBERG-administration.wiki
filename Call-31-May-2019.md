@@ -35,7 +35,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- Ice-wedge polygons (<a href="https://docs.google.com/presentation/d/1buQpv7DEiMRLQFdcTwau0GnaHne5EmOh" target="_blank">slides</a>)
+- Ice-wedge polygons (<a href="https://docs.google.com/presentation/d/1buQpv7DEiMRLQFdcTwau0GnaHne5EmOh" target="_blank">slides</a>) - Chandi, Ehsan
 - EarthCube Lightning talks/posters
 - Penguins setup and debugging.
 - <a href="https://docs.google.com/document/d/1REsOE_a8JgBtnXxEGiMi9En-6XP0S19zpwrFAPttAy8/edit" target="_blank">MOUs (Memo of Understanding regarding the use of Digital Globe imagery)</a>
