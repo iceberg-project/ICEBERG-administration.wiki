@@ -5,6 +5,8 @@
 * Started working on Rivers use case. First priority is to run the code on PSC Bridges.
 
 ### Aymen
+* Working on Bridges RP code.
+* Debugging Penguins code. 
 
 ## 5/17/2019
 
