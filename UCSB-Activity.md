@@ -1,3 +1,8 @@
+**05/31/2019**
+
+Samira Daneshgar: More training data has been generated. 
+Dr. Chu and I figured out the no data issue with Near Infrared bands of WV during 2014 and 2015 while we were testing the trained U-Net algorithm. Therefore, we decided to use other bands instead for training. The results have been improved.
+
 **05/17/2019**
 
 Samira Daneshgar: Trying to improve the training data and define the best threshold for the output watermask to preserve connected rivers and get rid of slush.
