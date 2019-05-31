@@ -18,6 +18,8 @@ Participants:
 
 ## Agendas
 ### Year 2
+* [[Call 28-Jun-2019|Call-28-Jun-2019]]
+* No meeting Jun 14 - EarthCube
 * [[Call 31-May-2019|Call-31-May-2019]]
 * [[Call 17-May-2019|Call-17-May-2019]]
 * [[Call 03-May-2019|Call-03-May-2019]]
