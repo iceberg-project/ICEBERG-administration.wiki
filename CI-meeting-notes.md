@@ -1,3 +1,23 @@
+# 6/07/2019
+
+## Agenda
+1. Rivers on bridges
+2. Tickets: 
+       - CLI config file pull request
+       - Penguins pull request
+3. Distribution strategy
+
+## Discussion
+1. Samira joined the call to clarify the bridges setup. To do:
+
+       - translate tiling from Matlab to python
+
+       - Samira to provide 3 band mosaic code on github and 3 band images on google
+
+   Samira is planning a visit to SBU or Rutgers in July.
+2. Config file pull request approved and merged.  Aymen reinstalled Penguins code and it works on bridges.
+3. EnTK will be distributed separately from domain codes.  New issue opened to package Seals for pip install.
+
 # 5/24/2019
 
 ## Agenda
