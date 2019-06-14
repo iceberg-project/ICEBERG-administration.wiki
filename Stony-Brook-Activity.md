@@ -1,3 +1,7 @@
+Jun 14, 2019
+- Heather, Brad, Hieu, Tyler held a working meeting to advance Penguins NatGeo API.  Next session on Monday 6/17.
+- Presented ICEBERG poster at EarthCube Annual Meeting.  We got comments from the lightning talk to join metadata and repository community discussions.  There was much interest at the poster about the machine learning methods for seals and penguins.  Also ideas thrown out to use Radical Pilot for everything from Mars observations to literature searches.  We may be able to recruit one or two attendees for the Users Workshop.
+
 May 31, 2019
 - Bento visited to work on paper revisions and NatGeo/Azure API.  We are creating a static interface first, then will add imagery upload capability this fall. 
 - Met with PGC to discuss data transfers.  They can push imagery directly to bridges via gridftp at 1 GB/s.
