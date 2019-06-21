@@ -9,10 +9,10 @@
 6. Workshop agenda
 
 ## Discussion
-1. Hieu and Aymen met. Aymen is developing RP tools for this use case.
-2. Samira, Brad, and Giannis met this week.  Giannis is working on running rivers on bridges.  There is some conflict between keras and python.  Rivers use case also led to discussion of Travis requirements.  What is needed, what is overkill?  We will present at next All-Hands Meeting.
-3. Giannis will update requirements and Brad will submit next week.
-4-5. Release decision to be made Aug 1.  Will include at least Middleware and Seals and possibly Penguins.
+1. Hieu and Aymen met. Aymen is developing RP tools for this use case.<br />
+2. Samira, Brad, and Giannis met this week.  Giannis is working on running rivers on bridges.  There is some conflict between keras and python.  Rivers use case also led to discussion of Travis requirements.  What is needed, what is overkill?  We will present at next All-Hands Meeting.<br/>
+3. Giannis will update requirements and Brad will submit next week.<br/>
+4-5. Release decision to be made Aug 1.  Will include at least Middleware and Seals and possibly Penguins.<br/>
 6. Workshop agenda https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit
 
 # 6/07/2019
