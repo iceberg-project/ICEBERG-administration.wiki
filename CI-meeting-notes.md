@@ -15,7 +15,7 @@
 3. Giannis will update requirements and Brad will submit next week.
 4. Release decision to be made Aug 1.  Will include at least Middleware and Seals and possibly Penguins.
 5. [Workshop agenda](https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit)
-6.
+6. Giannis to verify the allocation request for ICEBERG and update the proposal. Request 20TB of space initially and expand to 100TB progressively.
 
 # 6/07/2019
 
