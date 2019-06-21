@@ -4,16 +4,15 @@
 1. Penguins Use Case
 2. Rivers Use Case
 3. Workshop resource requirements
-4. Use case packaging
-5. First project wide release.
+4. Use case packaging - First project wide release.
+5. Workshop agenda
 
 ## Discussion
 1. Hieu and Aymen met. Aymen is developing RP tools for this use case.
 2. Samira, Brad, and Giannis met this week.  Giannis is working on running rivers on bridges.  There is some disagreement between keras and python.  Rivers use case also led to discussion of Travis requirements.  What is needed, what is overkill?  We will present at next All-Hands.
 3. Giannis will update requirements and Brad will submit next week.
-
-4-5. Release decision to be made Aug 1.  Will include at least one end to end use case that uses the middleware.
-6. [Workshop agenda](https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit)
+4. Release decision to be made Aug 1.  Will include at least one end to end use case that uses the middleware.
+5. [Workshop agenda](https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit)
 
 # 6/07/2019
 
