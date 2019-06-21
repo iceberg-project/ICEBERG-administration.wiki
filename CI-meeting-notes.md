@@ -1,3 +1,16 @@
+# 6/21/2019 - FtF @ Rutgers
+
+## Agenda
+1. Penguins Use Case
+2. Rivers Use Case
+3. Workshop resource requirements
+4. Use case packaging
+5. First project wide release.
+
+## Discussion
+1. Hieu and Aymen met. Aymen is developing RP tools for this use case.
+2. Samira, Brad, and Giannis met this week.  Giannis is working on running rivers on bridges.  There is some disagreement between keras and 
+
 # 6/07/2019
 
 ## Agenda
