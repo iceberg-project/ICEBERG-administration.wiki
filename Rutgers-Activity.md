@@ -1,4 +1,13 @@
-## 5/17/2019
+## 6/26/2019
+
+### Giannis
+* Executed Rivers code on Bridges. Working on a pipeline to run at scale.
+* Started working on ICEBERG middleware to support Seals.
+
+### Aymen
+
+
+## 5/31/2019
 
 ### Giannis
 * Submitted a paper to eScience 2019. Acceptance notification is July 8th. An arxiv version of the paper can be found [here](https://arxiv.org/abs/1905.09766)
