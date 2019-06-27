@@ -1,4 +1,4 @@
-## 6/26/2019
+## 6/28/2019
 
 ### Giannis
 * Executed Rivers code on Bridges. Working on a pipeline to run at scale.
@@ -6,7 +6,12 @@
 
 ### Aymen
 
-
+* Executed Penguins code on Bridges successfully.
+* Designed and implemented Radical Pilot code for the Penguins use case.
+* PR from minor_fix to devel is merged now.
+* Ticket [#7](https://github.com/iceberg-project/Penguins/issues/7) is solved and closed.
+* Testing the rp_penguins.py code on bridges.
+* scale experiments are coming soon (The entire penguin's dataset).
 ## 5/31/2019
 
 ### Giannis
