@@ -1,4 +1,8 @@
 Jul 12, 2019
+- Visited SBU "Reality Deck" and are arranging a field trip during the Workshop.
+- Booked hotel rooms and are working on flights and meals for the Workshop.
+- Submitted proposal and obtained an XSEDE allocation on bridges/jetstream for the Workshop. PIs and attendees should obtain accounts on their own by Sep 1 at https://portal.xsede.org/
+- We started a dialogue with PGC on how to best serve up the sub-meter classification map to be produced by LandCover.
 
 Jun 28, 2019
 - Heather was named one of three Laureates of the Blavatnik National Awards for Young Scientists (out of 343 nominees and 31 finalists)
