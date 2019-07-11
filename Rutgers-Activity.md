@@ -4,6 +4,7 @@
 * Create a pipeline to execute the Rivers use case on Bridges. It currently succeeds with 3 images. [Pull Request #14](https://github.com/iceberg-project/Rivers/pull/14)
 * ICEBERG Middleware development is progressing. Included a dataset discovery class. Next step is to include teh Seals use case.
 * Preparing ICEBERG middleware to be installable through PyPi.
+* eSciense paper, titled "Workflow design analysis for High resolution satellite Image analysis" was accepted. Starting working on addressing reviewers comments.
 
 ### Aymen
 
