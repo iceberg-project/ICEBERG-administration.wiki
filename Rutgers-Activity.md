@@ -1,3 +1,12 @@
+## 7/12/2019
+
+### Giannis
+* Create a pipeline to execute the Rivers use case on Bridges. It currently succeeds with 3 images. [Pull Request #14](https://github.com/iceberg-project/Rivers/pull/14)
+* ICEBERG Middleware development is progressing. Included a dataset discovery class. Next step is to include teh Seals use case.
+* Preparing ICEBERG middleware to be installable through PyPi.
+
+### Aymen
+
 ## 6/28/2019
 
 ### Giannis
