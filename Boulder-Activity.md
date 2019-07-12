@@ -1,3 +1,11 @@
+# July 12, 2019:
+Brief overview presentation today: [Antarctic Feature Classification](https://drive.google.com/open?id=1hwWQuy87lys0jYYirTo-d8ZtGGnciNvU)
+* Due to licensing issues that weren't initially clear, and a lack of ability to deploy large-scale (without significant $$), we gave up using the ENVI Deep Learning Module with Pytorch for Antarctic image feature classification. It is a great starter interface to learn the ins & outs of model building & training, but difficult to deploy for the purposes of the IceBerg project.
+* We are currently moving forward using the "Mask R-CNN" libraries, and have cloned a copy of the open-access [Mask R-CNN library](https://github.com/matterport/Mask_RCNN), built in Python 3 on the Keras and Tensorflow libraries. Code development is based upon that for now.
+* Acquired 3,153 multispectral ortho images from the PGC, plus the 13 images on the Google Drive from the LandCover group which we began with (thanks Helen!).  Most are 4-band WV-2, with 132 4-band QB-2, and 640 8-band WV-3 images, 2-m resolution ortho-rectified, 16-bit integer format.  (We could post these on the Google Drive if it could handle it (~3 TB total), otherwise could distribute to ICEBERG another way perhaps (an ftp tunnel from a folder on our local server, maybe?).
+* Main focus right now is in building adequate training datasets. Currently looking at an iterative approach, starting with very-weakly-classified (relatively poor performing) model based on hand-annotated images, filtering hand-selected good results, and retraining with the expanded dataset.
+
+
 # May 31, 2019:
 * Continuing with the development of Antarctic feature classification model using ENVI Deep Learning Module & Pytorch. Have a subset of polar-stereo images but waiting on a PGC request for more images (100, enough for a good training set). Model is not well-trained yet and still being tuned. Also being installed on a local GPU server (in progress) to enhance performance on model. Plan to have some initial results to display next All-hands-meeting, if we get enough imagery.
 
