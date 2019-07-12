@@ -1,3 +1,7 @@
+**07/12/2019**
+
+We decided to move forward with the current code and try it on WV images of different years. We are currently focusing on the science goals and the structure of the paper.  
+
 **05/31/2019**
 
 Samira Daneshgar: More training data has been generated. 
