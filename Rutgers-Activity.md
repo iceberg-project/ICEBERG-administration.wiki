@@ -7,7 +7,9 @@
 * eSciense paper, titled "Workflow design analysis for High resolution satellite Image analysis" was accepted. Starting working on addressing reviewers comments.
 
 ### Aymen
-
+* Create a Radical Pilot Penguins code.
+* A new branch under Penguins repository was created [here](https://github.com/iceberg-project/Penguins/tree/feature/rp_script/src).
+* Pull request will be created soon to merge both branches.
 ## 6/28/2019
 
 ### Giannis
@@ -17,7 +19,7 @@
 ### Aymen
 
 * Executed Penguins code on Bridges successfully.
-* Designed and implemented Radical Pilot code for the Penguins use case, code is in testing mode here [RP_penguins](https://gist.github.com/AymenFJA/fafe672199f68c3b743f921f153e4e25) .
+* Designed and implemented Radical Pilot code for the Penguins use case, code is in testing mode here [RP_penguins](https://gist.github.com/AymenFJA/fafe672199f68c3b743f921f153e4e25).
 * PR from minor_fix to devel is merged now.
 * Ticket [#7](https://github.com/iceberg-project/Penguins/issues/7) is solved and closed.
 * Testing the rp_penguins.py code on bridges.
