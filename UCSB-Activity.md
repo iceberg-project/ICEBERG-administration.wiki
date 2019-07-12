@@ -1,6 +1,6 @@
 **07/12/2019**
 
-We decided to move forward with the current code and try it on WV images of different years. We are currently focusing on the science goals and the structure of the paper.  
+We decided to move forward with the current weights, and try the code on WV images of different years in order to generate river map series and assess the performance of the model in delineation of the rivers from different images. We are currently focusing on the science goals and the structure of the paper.  
 
 **05/31/2019**
 
