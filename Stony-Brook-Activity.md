@@ -1,5 +1,8 @@
+Jul 26, 2019
+- Completing NSF Year 2 Report 
+
 Jul 12, 2019
-- Visited SBU "Reality Deck" and are arranging a field trip during the Workshop.
+- Visited "Reality Deck" and are arranging a field trip during the Workshop.
 - Booked hotel rooms and are working on flights and meals for the Workshop.
 - Submitted proposal and obtained an XSEDE allocation on bridges/jetstream for the Workshop. PIs and attendees should obtain accounts on their own by Sep 1 at https://portal.xsede.org/
 - We started a dialogue with PGC on how to best serve up the sub-meter classification map to be produced by LandCover.
