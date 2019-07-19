@@ -1,3 +1,18 @@
+# 7/19/2019
+
+## 
+1. Codecov
+2. Samira visit 
+3. Workshop - XSEDE accounts; who is presenting what
+4. Release status
+
+## Discussion
+Item 2: Three point meeting: 1) CNN, 2) Git, Linux, Bridges, 3) RADICAL-EnTK pipeline on Bridges. There are 300 images on UCSB, these are not on Bridges.
+Item 1: Codecov what is purpose of codecov and how to interpret it.
+Item 3: The CI team will be probably the supporting while Brad will be presenting the demos and such. PNGO and PGC are coming to the workshop. ICEBERG requirements and moving forward will be based 
+Item 4: We are on time. Aymen should open PR next days.
+
+
 # 6/21/2019 - FtF @ Rutgers
 
 ## Agenda
