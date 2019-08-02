@@ -35,6 +35,8 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
+- iceberg_seals.search release!
+- IWP repo
 - NSF Annual Report
 - AGU
-- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant confirmations</a>, <a href="https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit" target="_blank">agenda</a>
+- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant confirmations</a>, <a href="https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit" target="_blank">agenda</a> - science sessions (Helen's Slack message)
