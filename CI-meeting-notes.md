@@ -1,3 +1,13 @@
+# 8/02/2019
+
+##
+1. IWP - Chandi, Ehsan, Anna
+2. Summary of Samira's visit to Rutgers
+
+## Discussion
+Item 1: Bluewaters is the largest machine supporting right now image processing. RADICAL has used Bluewaters but not for image processing. Bluewaters GPUs are pretty old. `gapminder.org` will be replaced by permafrost discovery repository. XSEDE software and hardware environments are different from commercial clouds. ICEBERG appreciates the software and hardware NSF supported supercomputers building blocks to build end to end data analysis pipelines. The analysis pipelines from ICEBERG are somewhat similar. Make sure that the ICEBERG middleware can support the end to end use case and separate the support of the use case from resource allocation. Need to understand the performance of the individual components. High level plan: 1) Get the components integrated and running on Bridges, 2) performance analysis, and 3) find the suitable platform to execute. There is no scaling experiment that allows us to know what are the allocation requirements. Bluewaters wants to move forward for high-res imagery. We can fork IWP repo in ICEBERG and does not change ownership and code control, since we are integrating with ICEBERG. We are concentrated on prediction and not training necessarily. 
+Item 2: 
+
 # 7/19/2019
 
 ## 
