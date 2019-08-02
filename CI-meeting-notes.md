@@ -1,6 +1,6 @@
 # 8/02/2019
 
-##
+## Agenda
 1. IWP - Chandi, Ehsan, Anna
 2. Summary of Samira's visit to Rutgers
 
