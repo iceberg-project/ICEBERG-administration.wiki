@@ -1,6 +1,13 @@
 ## 7/12/2019
 
 ### Giannis
+* ICEBERG Seals v1.2.1 uploaded in PyPi
+* ICEBERG Middleware development is progressing. It gets installed from PyPi with the named as ICEBERG. Currenctly testing Seal use case support.
+
+### Aymen
+## 7/12/2019
+
+### Giannis
 * Create a pipeline to execute the Rivers use case on Bridges. It currently succeeds with 3 images. [Pull Request #14](https://github.com/iceberg-project/Rivers/pull/14)
 * ICEBERG Middleware development is progressing. Included a dataset discovery class. Next step is to include teh Seals use case.
 * Preparing ICEBERG middleware to be installable through PyPi.
@@ -10,6 +17,7 @@
 * Create a Radical Pilot Penguins code.
 * A new branch under Penguins repository was created [here](https://github.com/iceberg-project/Penguins/tree/feature/rp_script/src).
 * Pull request will be created soon to merge both branches.
+
 ## 6/28/2019
 
 ### Giannis
