@@ -6,6 +6,7 @@ Participants:
 * RU - Rutgers University
 * SB - Stony Brook University
 * UC - University of California, Santa Barbara
+* UConn - University of Connecticut/University of Alaska, Fairbanks
 
 ## Time and Location
 * Friday 3pm--4pm E
