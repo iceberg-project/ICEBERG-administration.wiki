@@ -5,6 +5,6 @@
 * [[Rutgers|Rutgers Activity]]
 * [[Stony Brook|Stony Brook Activity]]
 * [[UCSB|UCSB Activity]]
-* [[UConnFairbanks|UConnFairbanks Activity]]
+* [[UConn/Fairbanks|UConn/Fairbanks Activity]]
 * [[CI meeting notes]]
 * [[Development Guide Documentation]]
