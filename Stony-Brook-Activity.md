@@ -1,6 +1,7 @@
 Aug 09, 2019
 - Brad and Bento visited Rutgers for 3 day workshop with Samira, Giannis, and Aymen.
 - Upgraded GitHub to an organization plan with unlimited free private repositories and unlimited seats through GitHub Education membership.
+- Updated IWP repo and issued first pull request.
 
 Jul 26, 2019
 - Completing NSF Year 2 Report 
