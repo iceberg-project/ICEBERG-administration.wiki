@@ -5,11 +5,14 @@
 * ICEBERG Middleware development is progressing. It gets installed from PyPi with the named as ICEBERG. Currenctly testing Seal use case support.
 
 ### Aymen
+* Penguins RP Code was implemented and under the testing [here](https://github.com/icebergproject/Penguins/tree/feature/rp_script/src/rp_script).
+* Pull request from /feature/rp_script to /devel was created.
+* Running and profiling the IWP code on Bridges.
 ## 7/12/2019
 
 ### Giannis
 * Create a pipeline to execute the Rivers use case on Bridges. It currently succeeds with 3 images. [Pull Request #14](https://github.com/iceberg-project/Rivers/pull/14)
-* ICEBERG Middleware development is progressing. Included a dataset discovery class. Next step is to include teh Seals use case.
+* ICEBERG Middleware development is progressing. Included a dataset discovery class. Next step is to include the Seals use case.
 * Preparing ICEBERG middleware to be installable through PyPi.
 * eSciense paper, titled "Workflow design analysis for High resolution satellite Image analysis" was accepted. Starting working on addressing reviewers comments.
 
