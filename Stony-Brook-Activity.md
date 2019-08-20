@@ -1,3 +1,5 @@
+Aug 23, 2019
+
 Aug 09, 2019
 - Brad and Bento visited Rutgers for 3 day workshop with Samira, Giannis, and Aymen.
 - Upgraded GitHub to an organization plan with unlimited free private repositories and unlimited seats through GitHub Education membership.
