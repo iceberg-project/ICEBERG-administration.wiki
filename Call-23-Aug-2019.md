@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/499136917 
 
-Attendees: Shantenu, Matteo, Aymen, Brad, Mark, Helen, Samira, Bento, Ehsan
+Attendees: 
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -38,4 +38,5 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant list</a>, <a href="https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit" target="_blank">agenda</a> - science sessions - CI sessions 
+- Year 3 project planning - Science milestones and goals for next year
+- User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant list</a>, <a href="https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit" target="_blank">agenda</a> - science sessions - CI sessions - Daily questionnaire 
