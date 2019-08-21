@@ -1,4 +1,7 @@
 Aug 23, 2019
+- NSF Year 2 Report was submitted.  AI for Earth progress report was also submitted.
+- Brad participated in Blue Waters Petascale Computing Institute.
+- Finished travel, hotel, and catering planning for Users Workshop.
 
 Aug 09, 2019
 - Brad and Bento visited Rutgers for 3 day workshop with Samira, Giannis, and Aymen.
