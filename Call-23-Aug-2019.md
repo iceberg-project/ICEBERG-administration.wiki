@@ -38,5 +38,6 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
+- IWP AI node access on bridges
 - Year 3 project planning - Science milestones and goals for next year
 - User Workshop - <a href="https://docs.google.com/spreadsheets/d/1fAzjBj0LXSWSVMKt-utgEPlR_0nK115JORavJMQkVEg/edit#gid=0" target="_blank">participant list</a>, <a href="https://docs.google.com/document/d/1SoBGucr1L2qplHAXfCVOAcpKyutYodbXgJIEA9SR3lE/edit" target="_blank">agenda</a> - science sessions - CI sessions - Daily questionnaire 
