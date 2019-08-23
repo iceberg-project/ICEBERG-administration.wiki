@@ -1,3 +1,9 @@
+**08/23/2019**
+
+Pan-sharpened WV images of the southwestern Greenland will be requested from PGC today. Once I receive them, they will be transferred to bridges to be processed by the prediction program. 
+I have updated the Matlab programs and train_unet.py and predict.py scripts so they accept input arguments. I am able to run all of the programs on Bridges. I ran train_unet.py considering some of the suggestions from Bento regarding the initial weights and batch size. I still need to add more augmentations. I have uploaded about 30 images to the Bridges to test the algorithm on them.
+I am also working on the area threshold which should be applied to the outputs to remove the slush and disconnected pieces of the rivers. I will continue working on the draft of the paper next week.
+
 **07/12/2019**
 
 We decided to move forward with the current weights, and try the code on WV images of different years in order to generate river map series and assess the performance of the model in delineation of the rivers from different images. We are currently focusing on the science goals and the structure of the paper.  
