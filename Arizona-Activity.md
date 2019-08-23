@@ -1,3 +1,7 @@
+# **23 AUGUST 2019**
+Initial comparisons of DigitalGlobe Atmospheric Compensation Images appear to perform worse than our manual Dark Object Subtraction & Regression method (cool!). This is a nice justification for why we are developing the atmospheric method we are working on. Access to imagery is back! Helen is working on getting the scripts to run again to work through look up table imagery. Mark and Helen discussed funding, timelines, and deliverables for the next one-two years. Helen continues to work on investigating spectral parameter candidates to be used with WV2/WV3 data.
+
+
 # **9 AUGUST 2019**
 Helen has requested three images from DigitalGlobe to be corrected with AComp for atmospheric correction comparison. Access to imagery is temporarily delayed until early next week due to malfunctions with our current equipment. Once restored, Helen and Mark can continue to process the atmospheric correction look-up table. Helen has coded the update into the rad.py script and is just waiting to test the change on some images before committing it to the repo. Helen continues to work on investigating spectral parameter candidates to be used with WV2/WV3 data. Helen and Mark have also begun preparations for the upcoming user workshop. Finally, Helen won gold with Team USA last month in Germany!
 
