@@ -1,3 +1,12 @@
+## 8/23/2019
+
+### Giannis
+
+### Aymen
+
+* Penguins RP code is ready to run and merged with ICEBERG release.
+* Strong/Weak Scaling experiments are coming soon.
+* IWP code requires GPU-AI nodes require a proposal to get access to them.
 ## 8/09/2019
 
 ### Giannis
