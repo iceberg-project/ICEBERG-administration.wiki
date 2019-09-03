@@ -1,3 +1,6 @@
+Sep 06, 2019
+- Presented ICEBERG status to EarthCube TAC
+
 Aug 23, 2019
 - NSF Year 2 Report was submitted.  AI for Earth progress report was also submitted.
 - Brad participated in Blue Waters Petascale Computing Institute.
