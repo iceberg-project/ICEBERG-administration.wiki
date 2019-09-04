@@ -1,5 +1,7 @@
 Sep 06, 2019
-- Presented ICEBERG status to EarthCube TAC
+- Heather presented ICEBERG status to EarthCube TAC.
+- Hieu is back on campus through December.
+- Brad is preparing Users Workshop presentation.
 
 Aug 23, 2019
 - NSF Year 2 Report was submitted.  AI for Earth progress report was also submitted.
