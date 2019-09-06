@@ -1,12 +1,23 @@
 ## 8/23/2019
 
 ### Giannis
+* Fixed ICEBERG Seals python dependencies for Bridges and uploaded a new release on PyPI.
+* Working towards ICEBERG-middleware release.
+* Created a Jetstream image for ICEBERG middleware. Working with TACC to resolve deployment issues.
+* Creating presentation for eScience conference
+
+### Aymen
+
+## 8/23/2019
+
+### Giannis
 
 ### Aymen
 
 * Penguins RP code is ready to run and merged with ICEBERG release.
 * Strong/Weak Scaling experiments are coming soon.
 * IWP code requires GPU-AI nodes require a proposal to get access to them.
+
 ## 8/09/2019
 
 ### Giannis
