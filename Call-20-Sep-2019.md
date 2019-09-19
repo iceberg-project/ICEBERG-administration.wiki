@@ -1,6 +1,6 @@
-Zoom Link: https://zoom.us/j/499136917 
+Zoom Link: https://zoom.us/j/903747538
 
-Attendees: Samira, Brad, Giannis, Aymen, Shantenu, Matteo, Mark, Helen
+Attendees: 
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
