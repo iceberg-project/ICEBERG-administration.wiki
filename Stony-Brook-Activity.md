@@ -1,3 +1,6 @@
+Sep 20, 2019
+- Users Workshop
+
 Sep 06, 2019
 - Heather presented ICEBERG status to EarthCube TAC.
 - Hieu is back on campus through December.
