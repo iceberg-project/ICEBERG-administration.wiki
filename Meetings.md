@@ -19,7 +19,7 @@ Participants:
 
 ## Agendas
 ### Year 2
-* No meeting Sep 20
+* [[Call 20-Sep-2019|Call-20-Sep-2019]] - note abnormal time - 9 am ET
 * [[Call 06-Sep-2019|Call-06-Sep-2019]]
 * [[Call 23-Aug-2019|Call-23-Aug-2019]]
 * [[Call 09-Aug-2019|Call-09-Aug-2019]]
