@@ -11,8 +11,9 @@
 2. Start generating auto documentation from code development. Brad created a branch with notebooks that contain examples on how to use ICEBERG.
 3. River is to be released in a month from now.
 4. XSEDE proposal to go in October 15th. ICW to be included.
-5. Presentation from Matt about the workflow.
-
+5. Presentation from Matt about the workflow.Next steps:
+    - Matt and Tylar send us the github link to their code.
+    - Test on XSEDE
 
 # 8/02/2019
 
