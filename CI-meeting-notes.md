@@ -1,6 +1,22 @@
 # 8/02/2019
 
 ## Agenda
+1. Tickets
+2. Documentation (Readthedocs,wiki, notebooks)
+3. Timeline for Rivers release
+4. Matt McCarthy - Gulf coast landcover
+
+## Discussion
+1. Going through issues
+2. Start generating auto documentation from code development. Brad created a branch with notebooks that contain examples on how to use ICEBERG.
+3. River is to be released in a month from now.
+4. XSEDE proposal to go in October 15th. ICW to be included.
+5. Presentation from Matt about the workflow.
+
+
+# 8/02/2019
+
+## Agenda
 1. IWP - Chandi, Ehsan, Anna
 2. Summary of Samira's visit to Rutgers
 
