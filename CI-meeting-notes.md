@@ -13,6 +13,7 @@
 4. XSEDE proposal to go in October 15th. ICW to be included.
 5. Presentation from Matt about the workflow.Next steps:
     - Matt and Tylar send us the github link to their code.
+    - Rutgers and Brad create EnTK Ensemble script around code.
     - Test on XSEDE
 
 # 8/02/2019
