@@ -42,5 +42,6 @@ Discussion items:
 - Gulf Coast Mapping
 - Rivers release
 - IWP on Blue Waters
+- Glacier crevasse project
 - Documentation
 
