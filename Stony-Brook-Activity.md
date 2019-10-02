@@ -1,3 +1,9 @@
+Oct 04, 2019
+- created new wiki and FAQ pages.
+- met with Matt M (SFU) and have recieved code and data for the Gulf Coast Mapping project
+- met with Ellyn Enderlin (Boise State) to discuss possible support for Glacier Crevasse project
+- preparing Penguin API and poster for AI for Earth summit
+
 Sep 20, 2019
 - Users Workshop
 
