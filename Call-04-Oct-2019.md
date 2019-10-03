@@ -40,8 +40,7 @@ Discussion items:
 - Use case Activity Reports/tickets
 - Workshop recap
 - Gulf Coast Mapping
-- Rivers release
 - IWP on Blue Waters
 - Glacier crevasse project
-- Documentationi <a href="https://github.com/iceberg-project/ICEBERG-middleware/wiki">wiki</a>
+- Documentation <a href="https://github.com/iceberg-project/ICEBERG-middleware/wiki">wiki</a>
 
