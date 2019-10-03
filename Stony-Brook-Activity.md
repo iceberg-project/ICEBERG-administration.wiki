@@ -3,6 +3,7 @@ Oct 04, 2019
 - met with Matt M (SFU) and have recieved code and data for the Gulf Coast Mapping project
 - met with Ellyn Enderlin (Boise State) to discuss possible support for Glacier Crevasse project
 - preparing Penguin API and poster for AI for Earth summit
+- met with Samira to clarify Rivers release/paper/workshop
 
 Sep 20, 2019
 - Users Workshop
