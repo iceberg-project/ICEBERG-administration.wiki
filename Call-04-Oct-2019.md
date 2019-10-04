@@ -42,5 +42,5 @@ Discussion items:
 - Gulf Coast Mapping
 - IWP on Blue Waters
 - Glacier crevasse project
-- Documentation <a href="https://github.com/iceberg-project/ICEBERG-middleware/wiki">wiki</a>
+- Documentation <a href="https://github.com/iceberg-project/ICEBERG-middleware/wiki" target="_blank">wiki</a> <a href="https://github.com/iceberg-project/ICEBERG-middleware/tree/feature/notebooks/Notebooks" target="_blank">notebooks</a>
 
