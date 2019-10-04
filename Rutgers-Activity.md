@@ -1,4 +1,12 @@
-## 8/23/2019
+## 10/4/2019
+
+### Giannis
+
+### Aymen
+ * Working on porting IWP code to P100 nodes.
+ * Requested imagery from Ehsan in this ticket https://github.com/iceberg-project/Ice_wedge_polygons/issues/2
+
+##9/20/2019
 
 ### Giannis
 * Fixed ICEBERG Seals python dependencies for Bridges and uploaded a new release on PyPI.
