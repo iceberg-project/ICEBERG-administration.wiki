@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/499136917 
 
-Attendees: Heather, Brad, Shantenu, Matteo, Giannis, Mark, Helen, Samira, Tylar
+Attendees: Heather, Brad, Bento, Shantenu, Matteo, Giannis, Mark, Helen, Samira, Tylar
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
