@@ -1,6 +1,6 @@
 Project's partners meet every other week on teleconference call. 
 
-Participants:
+Participants: Heather, Brad, Shantenu, Matteo, Giannis, Mark, Helen, Samira, Tylar
 * AR - University of Arizona
 * CB - University of Colorado Boulder
 * RU - Rutgers University
