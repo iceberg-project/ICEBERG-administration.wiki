@@ -11,11 +11,11 @@ Participants:
 ## Time and Location
 * Friday 3pm--4pm E
 * Conference system: 
-  - https://zoom.us/j/718107453 (PC, Mac, Linux, iOS or Android)
-  - iPhone one-tap : US: +16465588656,,718107453# or +16699006833,,718107453# 
+  - https://zoom.us/j/306789346 (PC, Mac, Linux, iOS or Android)
+  - iPhone one-tap : US: +16465588656,,306789346# or +16699006833,,306789346# 
   - Telephone US: +1 646 558 8656 or +1 669 900 6833
-  - Telephone [International numbers](https://zoom.us/zoomconference?m=k4ajp1dq7ycPaCsNa5_9cnLoQsy9Ut2P)
-* Meeting ID: 718 107 453 
+  - Telephone [International numbers](https://zoom.us/u/ab0IceT60C)
+* Meeting ID: 306 789 346
 
 ## Agendas
 ### Year 2
