@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/306789346
 
-Attendees: Heather, Brad, Bento, Shantenu, Matteo, Giannis, Mark, Helen, Samira, Tylar
+Attendees: 
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -38,4 +38,4 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- Glacier crevasse project - Ellyn 
+- Glacier crevasse project - Ellyn Enderlin
