@@ -1,3 +1,6 @@
+Oct 18, 2019
+- identified duplicate imagery in our archive...
+
 Oct 04, 2019
 - created new wiki and FAQ pages.
 - met with Matt M (SFU) and have recieved code and data for the Gulf Coast Mapping project
