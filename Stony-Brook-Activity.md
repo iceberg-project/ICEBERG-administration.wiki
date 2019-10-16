@@ -1,5 +1,7 @@
 Oct 18, 2019
-- identified duplicate imagery in our archive...
+- identified duplicate imagery in our archive. Only 57 "duplicates" were found. They vary by processing DEM and/or stretch (radiometric correction.) We may eliminate all 16 bit imagery to prepare for next delivery of 8 bit for Seals and Penguins.
+- worked with Samira to run training code on bridges.
+- created AI for Earth poster, which Tyler is presenting this week along with attending hackathon. 
 
 Oct 04, 2019
 - created new wiki and FAQ pages.
