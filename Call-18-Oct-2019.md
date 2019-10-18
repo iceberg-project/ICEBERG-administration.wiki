@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/306789346
 
-Attendees: 
+Attendees: Heather, Shantenu, Brad, Samira, Ellyn E., Ehsan, Giannis, Matteo, Aymen, Helen
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
