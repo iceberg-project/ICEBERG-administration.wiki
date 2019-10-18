@@ -3,6 +3,7 @@ Oct 18, 2019
 - worked with Samira and Giannis to run training code on bridges and merge pull request.
 - setting up Gulf coast code on bridges.
 - created AI for Earth poster, which Tyler is presenting this week along with attending hackathon. 
+- Bento is assisting Cambridge, UK group with python code for reading WV2/3 imagery and shapefiles.
 
 Oct 04, 2019
 - created new wiki and FAQ pages.
