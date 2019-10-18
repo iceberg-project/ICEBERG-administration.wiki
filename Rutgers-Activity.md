@@ -1,3 +1,11 @@
+## 10/18/2019
+
+###Giannis 
+
+###Aymen 
+* Still trying to run the IWP code on Bridges with P100 GPUs.
+* Working with Ehsan on the ticket (DL model).
+ 
 ## 10/4/2019
 
 ### Giannis
