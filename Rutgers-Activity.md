@@ -1,8 +1,8 @@
 ## 10/18/2019
 
-###Giannis 
+### Giannis 
 
-###Aymen 
+### Aymen 
 * Still trying to run the IWP code on Bridges with P100 GPUs.
 * Working with Ehsan on the ticket (DL model).
  
@@ -14,7 +14,7 @@
  * Working on porting IWP code to P100 nodes.
  * Requested imagery from Ehsan in this ticket https://github.com/iceberg-project/Ice_wedge_polygons/issues/2
 
-##9/20/2019
+## 9/20/2019
 
 ### Giannis
 * Fixed ICEBERG Seals python dependencies for Bridges and uploaded a new release on PyPI.
