@@ -19,6 +19,7 @@ Participants:
 
 ## Agendas
 ### Year 2
+* No meeting Nov 1
 * [[Call 18-Oct-2019|Call-18-Oct-2019]]
 * [[Call 04-Oct-2019|Call-04-Oct-2019]]
 * [[Call 20-Sep-2019|Call-20-Sep-2019]] - note alternate time and zoom link - 9 am ET
