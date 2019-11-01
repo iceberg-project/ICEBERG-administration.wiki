@@ -1,3 +1,15 @@
+## 11/1/2019
+
+### Giannis
+* Tested Gulf coast use case on Bridges.
+    * Environment used: Conda Python 3.7 with `scikit-image` and `goal` installed by `conda-forge` channel
+    * Found a series of syntax errors. [Ticket](https://github.com/USF-IMARS/wv2-processing/issues/23)
+* Reviewed [Seals issue 62](https://github.com/iceberg-project/Seals/issue/62) [pull request](https://github.com/iceberg-project/Seals/pull/63) from Brad
+
+### Aymen
+* Working on fixing `gdal` polygon readings on Bridges.
+
+
 ## 10/18/2019
 
 ### Giannis 
