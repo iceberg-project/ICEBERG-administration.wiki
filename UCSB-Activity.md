@@ -1,3 +1,12 @@
+**11/08/2019**
+
+The quality of the training data was improved using the second u-net model. 
+A ticket was opened on XSEDE regarding the issue of the second u-net model on Bridges. 
+The second u-net model provides results with more than at least 70% probability compare to the first u-net model.
+AGU poster must be prepared.
+I need to work on the information needed for CoPI status on Dr. Chu's grant. 
+
+
 **08/23/2019**
 
 Pan-sharpened WV images of the southwestern Greenland will be requested from PGC today. Once I receive them, they will be transferred to bridges to be processed by the prediction program.
