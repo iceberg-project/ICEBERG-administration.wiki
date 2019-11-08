@@ -15,6 +15,7 @@
 4. USF-IMARS should remedy syntax error on their end.
 5. Will check with Bento on syntax error and what version dependencies can be removed.
 6. We should merge atmcorr updates. Meeting with Helen next week.
+Other: confirmed Dec6 f2f at Rutgers.
 
 # 9/27/2019
 
