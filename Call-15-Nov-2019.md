@@ -35,6 +35,7 @@ Activity Reports:
 </div>
 
 Discussion items:
+- Use case Activity Reports/tickets
 - Penguins packaging
 - IWP update
 - LandCover classification
