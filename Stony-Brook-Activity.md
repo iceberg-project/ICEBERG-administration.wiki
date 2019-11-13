@@ -1,6 +1,13 @@
+Nov 15, 2019
+- working on installing skimage on bridges for Rivers training
+- working on LandCover classification code and atmcorr pull request with Helen and Brian
+- received updated code from Gulf Coast
+- reviewing Penguin imagery for next PGC order. Heather visited PGC Nov 8.
+- working on Penguins release package
+
 Nov 1, 2019
 - Bento and Brad are working with Dexuan Sha on image orthorectification.
-- Met with Mark and Helen is discuss progress and timeline for LandCover.  
+- Met with Mark and Helen to discuss progress and timeline for LandCover.  
 
 Oct 18, 2019
 - identified duplicate imagery in our archive. Only 57 "duplicates" were found. They vary by processing DEM and/or stretch (radiometric correction.) We may eliminate all 16 bit imagery to prepare for next delivery of 8 bit for Seals and Penguins.
