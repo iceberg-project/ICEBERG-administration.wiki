@@ -4,7 +4,7 @@ Nov 15, 2019
 - received updated code from Gulf Coast
 - reviewing Penguin imagery for next PGC order. Heather visited PGC Nov 8.
 - working on Penguins release package
-- SealNet paper final revisions are ready for submition.
+- SealNet paper final revisions are ready for submission.
 
 Nov 1, 2019
 - Bento and Brad are working with Dexuan Sha on image orthorectification.
