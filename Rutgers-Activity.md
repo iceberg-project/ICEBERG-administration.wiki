@@ -1,3 +1,9 @@
+## 15/1/2019
+
+### Aymen 
+
+* IWP : We had a meeting with Ehsan, and we are working on fixing the code to run on Bridges. 
+
 ## 11/1/2019
 
 ### Giannis
