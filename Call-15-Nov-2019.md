@@ -40,3 +40,5 @@ Discussion items:
 - IWP update
 - LandCover classification
 - Rivers @ AGU
+- Gulf coast updates?
+- Glacial crevasse updates?
