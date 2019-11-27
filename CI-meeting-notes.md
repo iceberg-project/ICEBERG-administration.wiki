@@ -1,3 +1,22 @@
+# 11/22/2019
+
+## Agenda
+1) XRAC proposal
+2) Penguins packaging/middleware
+3) Seals pull request
+4) IWP - test data and allocation
+5) Rivers - xsede ticket and AGU
+
+## Discussion
+1) Due Dec 15, draft is <a href="https://docs.google.com/document/d/10EJpggTwYsgTUZghKzz2Rfnre5KeCrfWuhnTp8K5GQc/edit" target="_blank">here</a>. Brad to send to PI teams for input.
+2) Check dependencies and inputs. 
+3) Check file paths.
+4) IWP provided test data. They will submit their own XSEDE proposal.
+5) Ticket closed, keras module now includes skimage. Samira will present poster and EarthCube town hall at AGU and meet with possible collaborators.
+
+Other:
+LandCover pull request - Giannis to update travis and pylint
+
 # 11/08/2019
 
 ## Agenda
