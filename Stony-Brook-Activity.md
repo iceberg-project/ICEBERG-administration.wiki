@@ -1,3 +1,8 @@
+Nov 29, 2019
+- skimage on bridges resolved
+- Bento provided shapefile generation code for LandCover
+- Tyler and Hieu have a penguin guano demo page: <a href="https://penguinguano-demo.azurewebsites.net/" target="_blank">https://penguinguano-demo.azurewebsites.net/</a>
+
 Nov 15, 2019
 - working on installing skimage on bridges for Rivers training
 - working on LandCover classification code and atmcorr pull request with Helen and Brian
