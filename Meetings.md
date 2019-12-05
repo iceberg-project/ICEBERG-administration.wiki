@@ -19,6 +19,7 @@ Participants:
 
 ## Agendas
 ### Year 2
+* [[Call 13-Dec-2019|Call-13-Dec-2019]]
 * No meeting Nov 29 - Thanksgiving
 * [[Call 15-Nov-2019|Call-15-Nov-2019]]
 * No meeting Nov 1
