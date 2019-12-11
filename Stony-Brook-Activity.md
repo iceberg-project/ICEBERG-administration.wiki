@@ -1,3 +1,6 @@
+Dec 13, 2019
+- held F2F CI meeting at Rutgers
+
 Nov 29, 2019
 - skimage on bridges resolved
 - Bento provided shapefile generation code for LandCover
