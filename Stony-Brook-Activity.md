@@ -1,5 +1,5 @@
 Dec 13, 2019
-- held F2F CI meeting at Rutgers
+- held F2F CI meeting at Rutgers - <a href="https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes" target="_blank">https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes</a>
 
 Nov 29, 2019
 - skimage on bridges resolved
