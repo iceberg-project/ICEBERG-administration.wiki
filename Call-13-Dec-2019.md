@@ -38,7 +38,7 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets
 - Ice Wedge Polygons
-- LandCover
 - Seals/Penguins processing status
 - AGU recap
+- 2020 planning - deadlines, conferences, moves, field dates, etc.
 - Next meeting: Jan 10, 2020
