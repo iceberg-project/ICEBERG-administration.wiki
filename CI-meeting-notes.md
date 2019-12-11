@@ -1,3 +1,23 @@
+# 12/06/2019 F2F at Rutgers
+
+## Agenda
+1) XSEDE proposal https://docs.google.com/document/d/10EJpggTwYsgTUZghKzz2Rfnre5KeCrfWuhnTp8K5GQc/edit
+2) Penguins/Middleware packaging - final cleanups and posting
+3) IWP - dependencies
+4) Gulf Coast - possible NSF supplement
+5) Rivers - can EnTK/RP script be developed from what we have?
+6) 2020 - deadlines, conferences, moves, etc.
+
+## Discussion
+1) Calculated core hours and storage needed for each use case
+2) Giannis and Brad will finish next week
+3) Created new ticket so Aymen can have access to AI-GPU
+4) Working errors with Tylar and PGC
+5) Need model from Samira asap
+6) Invited to submit FGCS paper arising from escience paper. 2-3 other papers planned. PEARC deadline is Jan22.
+    Brad is moving to CO, but will be working remotely.
+
+
 # 11/22/2019
 
 ## Agenda
