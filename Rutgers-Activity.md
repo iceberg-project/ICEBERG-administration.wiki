@@ -1,3 +1,10 @@
+## 12/13/2019
+
+### Aymen 
+* Got access to Ehsan GPU-AI allocations based on this ticket [here](https://github.com/iceberg-project/Ice_wedge_polygons/issues/4).
+* Opened another ticket regarding the IWP (iwp_inference.py) code not running on Bridges based on this ticket here [here](https://github.com/iceberg-project/Ice_wedge_polygons/issues/5). 
+* Working on running the entire provided Penguins dataset using (RADICAL-Pilot) script and based on this ticket [here](https://github.com/iceberg-project/Penguins/issues/12)
+
 ## 11/15/2019
 
 ### Aymen 
