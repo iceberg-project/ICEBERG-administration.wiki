@@ -1,5 +1,10 @@
 ## 12/13/2019
 
+### Giannis
+* Testing Gulf coast use case on Bridges.
+* Finalizing XRAC proposal for 2020.
+* Working on [issue #16](https://github.com/iceberg-project/ICEBERG-middleware/issues/16) of ICEBERG-middleware
+
 ### Aymen 
 * Got access to Ehsan GPU-AI allocation and based on this ticket [here](https://github.com/iceberg-project/Ice_wedge_polygons/issues/4).
 * Opened another ticket regarding the IWP `iwp_inference.py` code not running on Bridges and based on this ticket here [here](https://github.com/iceberg-project/Ice_wedge_polygons/issues/5). 
