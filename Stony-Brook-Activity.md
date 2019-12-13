@@ -1,7 +1,7 @@
 Dec 13, 2019
 - held F2F CI meeting at Rutgers - <a href="https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes" target="_blank">https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes</a>
 - uploaded test Penguin package at <a href="https://test.pypi.org/manage/projects/">https://test.pypi.org/manage/projects/</a> Resolving dependencies from conda-forge vs. pip
-- built LandCover environment and installed code on bridges for debugging
+- built LandCover environment and installed code on bridges for debugging. Next will be to make a batch script.
 - Bento is working with Dexuan Sha (George Mason) on sea ice.
 
 Nov 29, 2019
