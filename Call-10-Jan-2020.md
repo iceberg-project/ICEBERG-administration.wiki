@@ -37,7 +37,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets
-- Moving forward on Gulf Coast use case
+- Moving forward on Gulf Coast use case - Tylar and Matt
 - IWP issues
 - Python 2.7 -> Python 3.x support
 - Users group newsletter
