@@ -2,6 +2,7 @@ Jan 10, 2020
 - Bento's SealNet paper is published in Remote Sensing of Environment - https://authors.elsevier.com/c/1aK917qzSnJY8 (open access until Feb 19)
 - Finishing penguins packaging
 - Running LandCover on bridges
+- Working to convert Penguins code to Python 3.7
 - Writing 2019 highlights newletter for Workshop Users/EarthCube
 
 Dec 13, 2019
