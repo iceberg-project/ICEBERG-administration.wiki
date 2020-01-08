@@ -18,7 +18,10 @@ Participants:
 * Meeting ID: 306 789 346
 
 ## Agendas
+### Year 3
+* [[Call 10-Jan-2020|Call-10-Jan-2020]]
 ### Year 2
+* No meeting Dec 27 - Happy Holidays
 * [[Call 13-Dec-2019|Call-13-Dec-2019]]
 * No meeting Nov 29 - Thanksgiving
 * [[Call 15-Nov-2019|Call-15-Nov-2019]]
