@@ -1,3 +1,9 @@
+Jan 10, 2020
+- Bento's SealNet paper is published in Remote Sensing of Environment - https://authors.elsevier.com/c/1aK917qzSnJY8 (open access until Feb 19)
+- Finishing penguins packaging
+- Running LandCover on bridges
+- Writing 2019 highlights newletter for Workshop Users/EarthCube
+
 Dec 13, 2019
 - held F2F CI meeting at Rutgers - <a href="https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes" target="_blank">https://github.com/iceberg-project/ICEBERG-administration/wiki/CI-meeting-notes</a>
 - uploaded test Penguin package at <a href="https://test.pypi.org/manage/projects/">https://test.pypi.org/manage/projects/</a> Resolving dependencies from conda-forge vs. pip
