@@ -1,3 +1,6 @@
+# **10 JANUARY 2020**
+Updated images in directory in order to continue testing and debugging classification pipeline. 
+
 # **13 DECEMBER 2019**
 Brian finished a downsampling script that takes ground data and converts it to something comparable to satellite data. This is described in a bit more detail in previous updates. Helen continued working on the classification script and met with the CI team last week to work through some bugs. The current snags are on converting an 8 band image into a 2D array. It is still TBD whether the remaining code will run the easy classification and shapefile conversion. The goal is to separate these into two different scripts eventually (classification and shapefile conversion). 
 
