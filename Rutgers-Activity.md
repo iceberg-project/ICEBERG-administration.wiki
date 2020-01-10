@@ -1,3 +1,13 @@
+## 1/10/2020
+
+### Giannis
+* Finalizing XRAC proposal for 2020.
+* Working on [issue #16](https://github.com/iceberg-project/ICEBERG-middleware/issues/16) of ICEBERG-middleware
+
+### Aymen 
+* Working on IWP. 
+* Working on an extended version of eScience paper
+
 ## 12/13/2019
 
 ### Giannis
