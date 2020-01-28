@@ -1,3 +1,8 @@
+Jan 24, 2020
+- Closed LandCover issues #51 and #52. Continuing work with Helen and Brian to finish shapefiles.
+- Brad is in transition from Stony Brook residence to Colorado.
+- Brad will attend CyberAmbassador Program at Michigan State, Jan 28-29.
+ 
 Jan 10, 2020
 - Bento's SealNet paper is published in Remote Sensing of Environment - https://authors.elsevier.com/c/1aK917qzSnJY8 (open access until Feb 19)
 - Finishing penguins packaging
