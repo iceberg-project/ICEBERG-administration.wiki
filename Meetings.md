@@ -19,6 +19,7 @@ Participants:
 
 ## Agendas
 ### Year 3
+* No meeting Jan 24
 * [[Call 10-Jan-2020|Call-10-Jan-2020]]
 ### Year 2
 * No meeting Dec 27 - Happy Holidays
