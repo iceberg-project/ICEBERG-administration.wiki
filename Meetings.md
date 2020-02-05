@@ -9,7 +9,7 @@ Participants:
 * UConn - University of Connecticut/University of Alaska, Fairbanks
 
 ## Time and Location
-* Friday 3pm--4pm E
+* Friday 1pm--2pm E
 * Conference system: 
   - https://zoom.us/j/306789346 (PC, Mac, Linux, iOS or Android)
   - iPhone one-tap : US: +16465588656,,306789346# or +16699006833,,306789346# 
