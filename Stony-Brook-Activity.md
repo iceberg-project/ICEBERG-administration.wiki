@@ -1,3 +1,8 @@
+Feb 07, 2020
+- Pushed LandCover code ahead, closing issue #55.
+- Working on PEARC paper submission.
+- Transferring ~1.5 TB of Gulf coast imagery data from USF to PSC bridges.
+
 Jan 24, 2020
 - Closed LandCover issues #51 and #52. Continuing work with Helen and Brian to finish shapefiles.
 - Brad is in transition from Stony Brook residence to Colorado.
