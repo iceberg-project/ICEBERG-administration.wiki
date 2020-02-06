@@ -37,5 +37,6 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
+- Rivers pull request - Samira, Giannis (10 min)
 - LandCover - Mark, Helen (30 min)
 - Penguins package demo
