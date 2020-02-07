@@ -1,5 +1,5 @@
 # **7 FEBRUARY 2020**
-Caught up with Brian to start parameter work with the Polar Rock Repository. Started compiling ground and TOA data pairs to send to Ehsan for machine learning test (never actually got to this at the end of 2019 due to pipeline bugs). Processed more imagery to return to LUT work. Class.py script nearly done, meeting with Helen's way-more-code-savvy-than-her boyfriend tomorrow to try to fix final bugs. Thanks to Brad for chugging away in the meantime.
+Caught up with Brian to start parameter work with the Polar Rock Repository. Started compiling ground and TOA data pairs to send to Ehsan for machine learning test (never actually got to this at the end of 2019 due to pipeline bugs). Processed more imagery to return to LUT work. Class.py script is now separate from the polygon creating script (now called shp.py). The class script runs parameters to create 1 band files of just 1s and 0s to highlight outputs which will then be input into the shp.py script which will create polygon files for mapping purposes.
 
 # **10 JANUARY 2020**
 Updated images in directory in order to continue testing and debugging classification pipeline. 
