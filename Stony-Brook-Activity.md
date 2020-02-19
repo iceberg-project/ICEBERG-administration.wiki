@@ -2,6 +2,7 @@ Feb 14, 2020
 - Brad submitted PEARC paper.
 - Finished Gulf coast data transfer.
 - 2/7 CI meeting focused on Rivers.
+- Newsletter was sent out Feb 9.  We got very positive feedback from EarthCube.
 
 Feb 07, 2020
 - Pushed LandCover code ahead, closing issue #55.
