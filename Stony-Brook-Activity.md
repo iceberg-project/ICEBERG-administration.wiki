@@ -1,4 +1,4 @@
-Feb 14, 2020
+Feb 21, 2020
 - Brad submitted the PEARC paper and updated items on the website in the process.
 - Finished Gulf coast data transfer.
 - 2/7 CI meeting focused on Rivers.
