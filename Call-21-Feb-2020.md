@@ -38,4 +38,4 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
 - Seals/Penguins packaging (Brad - 20 min) 
-- Gulf Coast (30 min)
+- Gulf Coast (Matt, Tylar, Giannis, Brad - 30 min)
