@@ -1,5 +1,5 @@
 Feb 14, 2020
-- Brad submitted PEARC paper.
+- Brad submitted the PEARC paper and updated items on the website in the process.
 - Finished Gulf coast data transfer.
 - 2/7 CI meeting focused on Rivers.
 - Newsletter was sent out Feb 9.  We got very positive feedback from EarthCube.
