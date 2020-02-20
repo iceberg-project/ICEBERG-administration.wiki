@@ -1,5 +1,16 @@
 ## 02/07/2020
 
+## 02/21/2020
+### Giannis
+* Working on Gulf coast use case. I am able to run based on the latest instructions from Tyler.
+
+### Aymen
+
+* Aymen is working on the Geolocation use case for the extended paper (eScience 2019). 
+ if you are interested in the work please check my commits :).  [https://github.com/iceberg-project/Geolocation](https://github.com/iceberg-project/Geolocation)
+
+## 02/07/2020
+
 ### Giannis
 
 
