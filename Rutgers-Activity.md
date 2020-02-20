@@ -1,5 +1,3 @@
-## 02/07/2020
-
 ## 02/21/2020
 ### Giannis
 * Working on Gulf coast use case. I am able to run based on the latest instructions from Tyler.
