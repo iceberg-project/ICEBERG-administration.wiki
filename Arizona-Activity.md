@@ -1,3 +1,6 @@
+# **21 FEBRUARY 2020**
+Brian and Helen have been working on parameters using the Polar Rock Repository. A subset of the library has been down sampled to the resolution of WV data using Brian’s new script. Various graphs were compiled of different lithologies. We are looking for any obvious parameters and then will run both a principal component analysis on the data as well as all band math options. The goal is to see how we can bin the data and find trends that match the lithologies. Helen is also processing more data from the PGC for atmospheric data to create the look up table.
+
 # **7 FEBRUARY 2020**
 Caught up with Brian to start parameter work with the Polar Rock Repository. Started compiling ground and TOA data pairs to send to Ehsan for machine learning test (never actually got to this at the end of 2019 due to pipeline bugs). Processed more imagery to return to LUT work. Class.py script is now separate from the polygon creating script (now called shp.py). The class script runs parameters to create 1 band files of just 1s and 0s to highlight outputs which will then be input into the shp.py script which will create polygon files for mapping purposes.
 
