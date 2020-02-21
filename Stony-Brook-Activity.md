@@ -1,6 +1,7 @@
 Feb 21, 2020
-- Brad submitted the PEARC paper and updated items on the website in the process.
+- Brad submitted the PEARC paper for review (acceptance to be announced Apr 17) and updated items on the website in the process.
 - Finished Gulf coast data transfer.
+- Penguins packaging is nearly complete.
 - 2/7 CI meeting focused on Rivers.
 - Newsletter was sent out Feb 9.  We got very positive feedback from EarthCube.
 
