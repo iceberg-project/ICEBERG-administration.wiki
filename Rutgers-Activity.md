@@ -4,7 +4,7 @@
 
 ### Aymen
 
-* Aymen is working on the Geolocation use case for the extended paper (eScience 2019). 
+* Aymen is still working on the Geolocation use case for the extended paper (eScience 2019). 
  if you are interested in the work please check my commits :).  [https://github.com/iceberg-project/Geolocation](https://github.com/iceberg-project/Geolocation)
 
 ## 02/07/2020
