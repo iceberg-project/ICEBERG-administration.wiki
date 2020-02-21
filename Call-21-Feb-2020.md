@@ -38,9 +38,11 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
 Heather points out a new law limiting the export of geospatial software, https://www.federalregister.gov/documents/2020/01/06/2019-27649/addition-of-software-specially-designed-to-automate-the-analysis-of-geospatial-imagery-to-the-export  
-Aymen sent along IWP test output, will continue profiling after paper deadline Mar. 1.  
+Aymen sent along IWP test output, will continue profiling after paper deadline Mar 1.  
+Giannis will test Rivers PR.  
 - Seals/Penguins packaging (Brad - 20 min)  
 We can eliminate boost dependency with pip install of numpy, etc.  
-We only need to specify base packages like torch, rasterio, etc and other dependencies will be installed  
+We only need to specify base packages like torch, rasterio, etc and other dependencies will be installed.  
+Shantenu suggested containers be considered at the next CI meeting. 
 - Gulf Coast (Matt, Tylar, Giannis, Brad - 30 min)  
 FSU will send matlab code for wv_classify (python code is outdated)
