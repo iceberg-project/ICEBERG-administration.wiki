@@ -1,3 +1,10 @@
+# 02/28/2020
+1) Tickets - Rivers PR, LandCover issue #56
+2) Penguins integration with the middleware
+3) EarthCube abstract/notebooks
+4) Containers
+5) Rutgers paper update
+
 # 12/06/2019 F2F at Rutgers
 
 ## Agenda
