@@ -1,9 +1,19 @@
 # 02/28/2020
-1) Tickets - Rivers PR, LandCover issue #56
-2) Penguins integration with the middleware
-3) EarthCube abstract/notebooks
-4) Containers
-5) Rutgers paper update
+Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
+- decided to shift CI meeting back to 3 pm ET.  AHM remains at 1 pm for this semester.
+1) Tickets - Rivers PR, LandCover issue #56  
+- Waiting on EnTK "tags" issue fix, or can use older version (which works for seals) and test.  
+- Brad will use LandCover and Penguins python code to replace matlab.
+- Brad will meet with Helen next week. 
+2) Penguins integration with the middleware  
+- 4D geolocation will also be integrated.  ASIFT and RANSAC are complete. Will check with PGC to see if they code for geolocation and orthorectification.  
+3) EarthCube abstract/notebooks  
+- Perhaps Landcover or Rivers can attend AHM.
+- Will create "tutorial" notebooks based on http://radical-cybertools.github.io/radical-pilot/basic_example.html
+4) Containers  
+- Users familiar with containers will use them (maybe expect them), but they are not required for functionality or by NSF.
+5) Rutgers paper update  
+- deadline extended to Mar 13.
 
 # 12/06/2019 F2F at Rutgers
 
