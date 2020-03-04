@@ -1,3 +1,8 @@
+Mar 06, 2020
+- Met with Helen to go over polygonize code.  Helen is making some edits.
+- Setting up Seals pipeline to use spacewhale model.
+- Using penguins mosaicing code to replace Rivers matlab.
+
 Feb 21, 2020
 - Brad submitted the PEARC paper for review (acceptance to be announced Apr 17) and updated items on the website in the process.
 - Finished Gulf coast data transfer.
