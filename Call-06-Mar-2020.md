@@ -38,4 +38,7 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
 - EarthCube abstracts/notebooks
-- Whales?
+- Code reuse   
+     (Seals -> Whales)  
+     (Seals -> LandCover)  
+     (Penguins -> Rivers)
