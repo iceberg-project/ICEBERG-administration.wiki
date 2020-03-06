@@ -1,3 +1,12 @@
+## 03/06/2020
+### Giannis
+* Finalized code for executing rivers use case at scale
+
+### Aymen
+
+* Working on the Geolocation use case for an extended version of the eScience paper.
+* Working on integrating Penguins with the middleware
+
 ## 02/21/2020
 ### Giannis
 * Working on Gulf coast use case. I am able to run based on the latest instructions from Tyler.
