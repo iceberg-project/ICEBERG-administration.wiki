@@ -42,3 +42,4 @@ Discussion items:
      (Seals -> Whales)  
      (Seals -> LandCover)  
      (Penguins -> Rivers)
+- Imagery orders
