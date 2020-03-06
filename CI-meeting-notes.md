@@ -1,4 +1,8 @@
 # 02/28/2020
+Attendees: 
+- IWP
+ 
+# 02/28/2020
 Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
 - decided to shift CI meeting back to 3 pm ET.  AHM remains at 1 pm for this semester.
 1) Tickets - Rivers PR, LandCover issue #56  
