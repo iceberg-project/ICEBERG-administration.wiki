@@ -37,7 +37,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
-- EarthCube abstracts/notebooks (All - 10 min)
+- EarthCube abstracts/notebooks https://www.earthcube.org/EC2020 (All - 10 min)
 - Code reuse (15 min)  
      (Seals -> Whales)  
      (Seals -> LandCover)  
