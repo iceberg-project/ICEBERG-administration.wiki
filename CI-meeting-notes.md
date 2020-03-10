@@ -1,6 +1,7 @@
 # 03/13/2020
 Attendees: 
 - IWP
+- LandCover - ready for testing, minus shapefiles?
 - XSEDE allocation
 - Jetstream down 3/15 9-12 CDT
  
