@@ -1,7 +1,8 @@
-# 02/28/2020
+# 03/13/2020
 Attendees: 
 - IWP
 - XSEDE allocation
+- Jetstream down 3/15 9-12 CDT
  
 # 02/28/2020
 Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
