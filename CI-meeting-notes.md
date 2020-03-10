@@ -1,7 +1,7 @@
 # 02/28/2020
 Attendees: 
 - IWP
-- XRAC allocation
+- XSEDE allocation
  
 # 02/28/2020
 Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
