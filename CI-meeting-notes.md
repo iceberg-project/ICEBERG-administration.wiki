@@ -1,9 +1,21 @@
 # 03/13/2020
-Attendees: 
+Attendees: Brad, Giannis, Aymen
+- XSEDE allocation  
+    - 125K GPU hours on bridges (110 dedicated to ICEBERG)
+    - 100K GPU hours on comet  
+    - only 4 TB on /pylon5, we will clean up what is not needed there now and can submit a supplement request if needed.  
+- Reminder that Jetstream will be down this Sunday 3/15 9-12 CDT  
+- Rivers PR  
+    - Feature/entk_pipeline merged to devel_samira and branch deleted  
+    - devel_samira not merged yet (will be when we have replaced matlab code)  
+- LandCover PR  
+    - experiment/classification merged to devel  
+    - branch not deleted (need to add shapefile step)  
 - IWP
-- LandCover - ready for testing, minus shapefiles?
-- XSEDE allocation
-- Jetstream down 3/15 9-12 CDT
+    - Aymen will start profiling now that Chandi/Ehsan reviewed output and provided test data
+    - there may be read/write bottlenecks to watch out for  
+    - results expected mid-April (4/17)  
+- Rutgers paper update - due today! Aymen will present at next AHM.
  
 # 02/28/2020
 Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
