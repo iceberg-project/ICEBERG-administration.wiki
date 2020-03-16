@@ -15,7 +15,8 @@ Attendees: Brad, Giannis, Aymen
 - Aymen will start profiling now that Chandi/Ehsan reviewed output and provided test data
 - there may be read/write bottlenecks to watch out for  
 - results expected mid-April (4/17)  
-6) Rutgers paper update - due today! Aymen will present at next AHM.
+6) Penguins release with middleware due Mar 31.
+7) Rutgers paper update - due today! Aymen will present at next AHM.
  
 # 02/28/2020
 Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo
