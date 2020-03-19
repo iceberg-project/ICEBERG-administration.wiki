@@ -1,4 +1,10 @@
 Mar 06, 2020
+- SBU is in full remote working mode.
+- Drafted EarthCube poster abstract.
+- Working on LandCover Jupyter notebook.
+- Working on LandCover shapefiles and Rivers mosaicing.
+
+Mar 06, 2020
 - Met with Helen to go over polygonize code.  Helen is making some edits.
 - Setting up Seals pipeline to use spacewhale model.
 - Using penguins mosaicing code to replace Rivers matlab.
