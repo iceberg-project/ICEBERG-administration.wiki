@@ -1,3 +1,14 @@
+### 03/20/2020
+## Aymen
+* Integrated the Penguins use case with the middleware.
+* Working on profiling the IWP code.
+* The next steps are:
+```
+  1. Implement the IWP use case as stages and tasks using the PST model with EnTK.
+  2. Execute the IWP use case at scale.
+```
+## Giannis
+
 ## 03/06/2020
 ### Giannis
 * Finalized code for executing rivers use case at scale
