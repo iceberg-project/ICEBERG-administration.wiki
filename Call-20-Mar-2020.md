@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/306789346
 
-Attendees: 
+Attendees: Brad, Heather, Shantenu, Mark, Helen, Bento, Samira, Giannis, Aymen, Matteo
  
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -36,7 +36,8 @@ Activity Reports:
 </div>
 
 Discussion items:
-- Use case Activity Reports/tickets (10 min)
+- Use case Activity Reports/tickets (10 min)  
+
 - Covid-19 concerns, tips, altered procedures? (incl bridges priorities)
 - XSEDE allocation (cleanup /pylon5)
 - EarthCube abstract submission (Brad, Mark, Samira) (10 min)
