@@ -1,3 +1,9 @@
+# **20 MARCH 2020**
+Mark is working on an abstract to submit to ECAM 2020, Brad will also be submitting a notebook for landcover for ECAM 2020 as well. TBD on how things change with coronavirus with the conference, perhaps all can attend virtually. Brian has submitted an abstract to NAU's undergraduate symposium, which will be held online at the end of April on ICEBERG parameters using the Polar Rock Repository. Helen is continuing to test the workflow through the USGS and helping Brian through parsing the PRR library. Helen has also begun drafting a paper on atmospheric correction.
+
+# **6 MARCH 2020**
+Helen has been working to test the landcover workflow with the USGS through an NSF internship. Here, they are hoping to use remote sensing to improve efficiency of field mapping by extending known units through satellite imagery or by carrying out remote reconnaissance before entering the field to identify key areas for investigation. This will include a new step of sample processing that will include spectral measurements using the ASD spectrometer. These data with Brian's downsampling scripts can supplement our spectral library and help find additional parameters for the ICEBERG workflow. Additionally we are testing how user friendly the landcover workflow is. Helen continues work on atmospheric correction. Brian continues work on the PRR parameters.
+
 # **21 FEBRUARY 2020**
 Brian and Helen have been working on parameters using the Polar Rock Repository. A subset of the library has been down sampled to the resolution of WV data using Brian’s new script. Various graphs were compiled of different lithologies. We are looking for any obvious parameters and then will run both a principal component analysis on the data as well as all band math options. The goal is to see how we can bin the data and find trends that match the lithologies. Helen is also processing more data from the PGC for atmospheric data to create the look up table.
 
