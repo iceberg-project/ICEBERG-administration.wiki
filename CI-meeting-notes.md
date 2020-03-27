@@ -1,3 +1,15 @@
+# 03/27/2020
+Attendees: Aymen, Brad, Giannis, Samira, Shantenu, Matteo, Heather
+1) /pylon5 space
+- currently 400GB over our 4TB allocation
+- Samira has no imagery to work with
+- Brad will hassle users to clean up
+- Giannis will submit ticket for tips on how to monitor and maintain
+2) penguins packaging
+- still in work. Brad and Aymen will meet next week.
+3) IWP
+- There seems to be an intel configuration change on bridges that broke the code. Aymen will submit a ticket.
+
 # 03/13/2020
 Attendees: Brad, Giannis, Aymen
 1) XSEDE allocation  
