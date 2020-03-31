@@ -1,4 +1,6 @@
-Mar 06, 2020
+Apr 03, 2020
+
+Mar 20, 2020
 - SBU is in full remote working mode.
 - Drafted EarthCube poster abstract.
 - Working on LandCover Jupyter notebook.
