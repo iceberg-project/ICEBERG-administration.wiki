@@ -41,5 +41,4 @@ Discussion items:
 - IWP XSEDE tickets
 - EarthCube abstract submissions - Apr 15
 - Rutgers eScience expanded paper (Aymen - 20-30 min)
-- Creative pandemic survival tips
 - Wash your hands and don't touch your face. 
