@@ -1,4 +1,8 @@
 Apr 03, 2020
+- cleaning up /pylon5, helped Samira use home directory for temporary storage
+- landcover shapefiles almost complete
+- submitted EarthCube poster abstract, working on notebook abstract
+- penguins packaging
 
 Mar 20, 2020
 - SBU is in full remote working mode.
