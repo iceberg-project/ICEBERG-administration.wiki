@@ -38,8 +38,8 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
 - XSEDE /pylon5 cleanup/supplement request
+- IWP XSEDE tickets
 - EarthCube abstract submissions - Apr 15
-- IWP next steps
 - Rutgers eScience expanded paper (Aymen - 20-30 min)
 - Creative pandemic survival tips
 - Wash your hands and don't touch your face. 
