@@ -41,7 +41,7 @@ Discussion items:
    - supplement request for 15 TB submitted
    - Brad to tar Gulf Coast data
 - IWP XSEDE tickets
-   - Aymen ran tests requests by PSC, submitted results, and is awaiting reply
+   - Aymen ran tests requested by PSC, submitted results, and is awaiting reply
    - We can reach out again to the ECSS (Kenton McHenry and Aiman Soliman) if the problem is not resolved from the XSEDE ticket.
 - EarthCube abstract submissions - Apr 15
    - Brad to include all ICEBERG members as authors
