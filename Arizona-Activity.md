@@ -1,3 +1,6 @@
+# **3 APRIL 2020**
+The new deadline for both abstracts & notebooks in April 15, so landcover is taking some more time to sit with Mark's abstract and to work on the notebook. Given the new virtual dates the week of June 15, even if Helen's mission is still on, she will be available for the virtual meeting and happy to help present the notebook with Brad. Brian, Brad, and Helen met last week to work through more of the shp.py bugs. With Bento's help Brad was able to fix the input error and we just need to get the output in 2D to be able to write it to a shapefile. Helen put together a first draft outline for a paper on atmospheric correction. 
+
 # **20 MARCH 2020**
 Mark is working on an abstract to submit to ECAM 2020, Brad will also be submitting a notebook for landcover for ECAM 2020 as well. TBD on how things change with coronavirus with the conference, perhaps all can attend virtually. Brian has submitted an abstract to NAU's undergraduate symposium, which will be held online at the end of April on ICEBERG parameters using the Polar Rock Repository. Helen is continuing to test the workflow through the USGS and helping Brian through parsing the PRR library. Helen has also begun drafting a paper on atmospheric correction.
 
