@@ -1,3 +1,11 @@
+# 04/10/2020
+Attendees: 
+1) Tickets
+2) Disc quota per user
+3) Python conversion of Rivers
+4) IWP
+5) Penguins packaging interactive session
+
 # 03/27/2020
 Attendees: Aymen, Brad, Giannis, Samira, Shantenu, Matteo, Heather
 1) /pylon5 space
