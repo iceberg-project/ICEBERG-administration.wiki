@@ -12,7 +12,7 @@ Attendees: Brad, Giannis, Aymen, Matteo, Samira
 - removed conda from Brad's .bashrc
 - removed unneeded dependancies
 - reordered dependencies in setup.py
-- there is still some issue with numpy (see commit <a href="https://github.com/iceberg-project/Penguins/commit/cb56a4c9c2bd36acb979c4c01c5850b11e13bc8a" target="_blank">cb56a4c</a>)
+- there is still some issue with numpy (see commit <a target="_blank" href="https://github.com/iceberg-project/Penguins/commit/cb56a4c9c2bd36acb979c4c01c5850b11e13bc8a">cb56a4c</a>)
 
 # 03/27/2020
 Attendees: Aymen, Brad, Giannis, Samira, Shantenu, Matteo, Heather
