@@ -1,10 +1,18 @@
 # 04/10/2020
-Attendees: 
+Attendees: Brad, Giannis, Aymen, Matteo, Samira
 1) Tickets
 2) Disc quota per user
+- got supplement to 15 TB (~12 for ICEBERG)
+- will set a soft limit of 1 TB per user to be notified of any large changes
 3) Python conversion of Rivers
+- CI will move forward with matlab version from devel_samira, while Samira modifies training output to work with python
 4) IWP
+- Aymen will test with new Bridges solution
 5) Penguins packaging interactive session
+- removed conda from Brad's .bashrc
+- removed unneeded dependancies
+- reordered dependencies in setup.py
+- there is still some issue with numpy (see commit <a href="https://github.com/iceberg-project/Penguins/commit/cb56a4c9c2bd36acb979c4c01c5850b11e13bc8a" target="_blank">cb56a4c</a>)
 
 # 03/27/2020
 Attendees: Aymen, Brad, Giannis, Samira, Shantenu, Matteo, Heather
