@@ -37,5 +37,4 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
 - End products, documentation, where do we need to be in September?
-
 - Wash your hands and don't touch your face. Maybe adopt a dog or imaginary cat.
