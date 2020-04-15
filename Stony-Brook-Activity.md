@@ -1,3 +1,8 @@
+Apr 17, 2020
+- CI working meeting on penguins package
+- Meeting with Samira on bridges virtual environments and git
+- XSEDE Big Data Workshop
+
 Apr 03, 2020
 - cleaning up /pylon5, helped Samira use home directory for temporary storage
 - landcover shapefiles almost complete
