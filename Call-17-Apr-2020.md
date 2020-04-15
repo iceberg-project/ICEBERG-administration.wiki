@@ -35,6 +35,7 @@ Activity Reports:
 </div>
 
 Discussion items:
-- Use case Activity Reports/tickets (10 min)  
+- Use case Activity Reports/tickets (10 min)
+- Gulf Coast status  
 - End products, documentation, where do we need to be in September?
-- Wash your hands and don't touch your face. Maybe adopt a dog or imaginary cat.
+ 
