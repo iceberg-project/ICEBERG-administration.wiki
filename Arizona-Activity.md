@@ -1,3 +1,6 @@
+# **17 APRIL 2020**
+Both Mark and Brian submitted abstracts to the EarthCube annual meeting in addition to Brad submitting the landcover notebook. Bento to help fix the latest error in the shp.py code having to do with packages. Helen working with Brian on his poster and PRR parameters. Helen continuing to work on atmospheric correction paper. 
+
 # **3 APRIL 2020**
 The new deadline for both abstracts & notebooks in April 15, so landcover is taking some more time to sit with Mark's abstract and to work on the notebook. Given the new virtual dates the week of June 15, even if Helen's mission is still on, she will be available for the virtual meeting and happy to help present the notebook with Brad. Brian, Brad, and Helen met last week to work through more of the shp.py bugs. With Bento's help Brad was able to fix the input error and we just need to get the output in 2D to be able to write it to a shapefile. Helen put together a first draft outline for a paper on atmospheric correction. 
 
