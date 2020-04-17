@@ -36,6 +36,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
-- Gulf Coast status  
-- End products, documentation, where do we need to be in September?
+- IWP status (10 min)
+- Gulf Coast status (5 min) 
+- End products, documentation, where do we need to be in September? (30 min)
  
