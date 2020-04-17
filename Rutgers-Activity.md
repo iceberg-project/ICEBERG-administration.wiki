@@ -1,4 +1,8 @@
 ### 04/17/2020
+## Giannis
+
+* Working on ICEBERG-middleware issues #16 and #27
+
 ## Aymen
 
 * The IWP issue is solved(Today) and thanks to XSEDE help desk.
