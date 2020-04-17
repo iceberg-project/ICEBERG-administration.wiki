@@ -1,3 +1,11 @@
+### 04/17/2020
+## Aymen
+
+* The IWP issue is solved(Today) and thanks to XSEDE help desk.
+* Working on Profiling the IWP code.
+* Working on integrating the Penguins to the Middleware.
+* Working on Ticket [#14](https://github.com/iceberg-project/Penguins/issues/14)
+
 ### 03/20/2020
 ## Aymen
 * Integrated the Penguins use case with the middleware.
