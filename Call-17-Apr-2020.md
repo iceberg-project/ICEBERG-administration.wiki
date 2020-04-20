@@ -1,6 +1,7 @@
 Zoom Link: https://zoom.us/j/306789346
 
-Attendees: Matteo, Shantenu, Heather, Helen (+dog), Mark (+Anna), Bento (+Antonio), Ehsan, Chandi, Samira, Giannis, Aymen, Brad
+Attendees: Matteo, Shantenu, Heather, Helen (+dog), Mark (+Anna), Bento (+Antonio), Ehsan, Chandi, Samira, Giannis, Aymen, Brad  
+
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
