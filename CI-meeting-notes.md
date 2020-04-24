@@ -1,3 +1,19 @@
+# 04/24/2020
+1) Review of all issues/tickets.
+- many issues closed, comments added, and pull requests merged
+- project page updated
+2) Upcoming Rivers and LandCover PRs
+- Samira pushed complete pipeline in python, will separate tiling, predicting, mosaicing tasks (3-4 weeks)
+- Giannis can move ahead with one-script pipeline
+- LandCover pipeline complete, awaiting Helen's approval to issue pull request
+- Brad is looking into memory issue for class.py (landcover) on bridges RM-small 
+3) Finish Penguins packaging  
+- Giannis fixed setup.py so rasterio works with numpy
+- Aymen will push final commits eliminating visualization today
+- Then, Brad will test install, merge with devel, merge with master, and post to pypi
+4) Gulf coast - Brad sent Giannis more data for testing
+5) IWP - up and running
+
 # 04/10/2020
 Attendees: Brad, Giannis, Aymen, Matteo, Samira
 1) Tickets
