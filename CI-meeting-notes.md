@@ -1,4 +1,5 @@
 # 04/24/2020
+Attendees: Brad, Giannis, Aymen, Samira
 1) Review of all issues/tickets.
 - many issues closed, comments added, and pull requests merged
 - project page updated
