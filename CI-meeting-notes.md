@@ -7,7 +7,7 @@ Attendees: Brad, Giannis, Aymen, Samira
 - Samira pushed complete pipeline in python, will separate tiling, predicting, mosaicing tasks (3-4 weeks)
 - Giannis can move ahead with one-script pipeline
 - LandCover pipeline complete, awaiting Helen's approval to issue pull request
-- Brad is looking into memory issue for class.py (landcover) on bridges RM-small 
+- Brad is looking into memory issue for class.py (landcover) on bridges RM-small. Aymen suggests looking at nvprof.
 3) Finish Penguins packaging  
 - Giannis fixed setup.py so rasterio works with numpy
 - Aymen will push final commits eliminating visualization today
