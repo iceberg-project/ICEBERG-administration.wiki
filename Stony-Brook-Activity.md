@@ -1,3 +1,8 @@
+May 01, 2020
+- finishing Penguins packaging
+- LandCover notebooks
+- LandCover RM-small memory issue on bridges
+
 Apr 17, 2020
 - CI working meeting on penguins package
 - Meeting with Samira on bridges virtual environments and git
