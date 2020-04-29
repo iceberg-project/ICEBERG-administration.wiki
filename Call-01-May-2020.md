@@ -39,4 +39,4 @@ Discussion items:
 - Use case Activity Reports/tickets (10 min)
 - IWP status (Aymen, 10 min)
 - Gulf Coast status (Giannis, 5 min) 
-- LandCover pull request and notebooks (Brad/Helen)
+- LandCover pull request, imagery order, and notebooks (Brad/Helen)
