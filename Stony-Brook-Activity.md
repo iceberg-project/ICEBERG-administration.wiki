@@ -1,5 +1,5 @@
 May 01, 2020
-- finishing Penguins packaging
+- finishing Penguins packaging. The installation works but the models sub-modules are not linked correctly at run-time.
 - LandCover notebooks
 - LandCover RM-small memory issue on bridges
 
