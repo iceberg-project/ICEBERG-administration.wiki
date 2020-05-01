@@ -1,6 +1,5 @@
 ## 05/01/2020
-## Aymen
-
+### Aymen
 * Decomposed the IWP main code into (Divide-Inference-Stitch).
 * Restructured the code from MPI fashion to serial fashion (no internal parallelization) [here](https://gist.github.com/AymenFJA/3ef7caf69b261ee16afa2b7c7f5e9db8).
 * We have profiled the code in a slightly different way to define the bottlenecks of the code using `vprof heatmap`:
@@ -39,23 +38,23 @@
     ```
 * Implementing the IWP PST model (the first stage is done [here](https://gist.github.com/AymenFJA/d5627a061d47584575a0bf06b9b0983b))
 
-## Giannis
+### Giannis
 * Started developing the workflow script for Gulf Coast
 
-### 04/17/2020
-## Giannis
+## 04/17/2020
+### Giannis
 
 * Working on ICEBERG-middleware issues #16 and #27
 
-## Aymen
+### Aymen
 
 * The IWP issue is solved(Today) and thanks to XSEDE help desk.
 * Working on Profiling the IWP code.
 * Working on integrating the Penguins to the Middleware.
 * Working on Ticket [#14](https://github.com/iceberg-project/Penguins/issues/14)
 
-### 03/20/2020
-## Aymen
+## 03/20/2020
+### Aymen
 * Integrated the Penguins use case with the middleware.
 * Working on profiling the IWP code.
 * The next steps are:
@@ -63,7 +62,7 @@
   1. Implement the IWP use case as stages and tasks using the PST model with EnTK.
   2. Execute the IWP use case at scale.
 ```
-## Giannis
+### Giannis
 
 ## 03/06/2020
 ### Giannis
