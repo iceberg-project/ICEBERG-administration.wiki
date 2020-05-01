@@ -1,5 +1,5 @@
 ## 05/01/2020
-##Aymen
+## Aymen
 
 * Working decomposing the IWP main code into (Divide-Inference-Stitch).
 * Restructuring the code from MPI fashion to serial fashion (no internal parallelization) [here](https://gist.github.com/AymenFJA/3ef7caf69b261ee16afa2b7c7f5e9db8).
