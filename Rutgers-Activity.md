@@ -12,7 +12,7 @@
      run.runner(divide,input_image)
      ```
 
-* We target three important metrics here: (1)Execution time (TX) and (2)Physical memory consumption (MEM).
+* We target three important metrics here: (1)Execution time (TX) and (2)Physical memory consumption (MEM) and GPU usage.
 * We have profiled 1 GeoTIFF image with a size of 1.6 GB (20,000 x 18,500 pix) on `XSEDE Bridges` using `2 P100 GPUs`:
      ```
      Divide image profiling (CPU only): 
