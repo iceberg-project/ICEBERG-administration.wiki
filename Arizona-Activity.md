@@ -1,3 +1,6 @@
+# **1 MAY 2020**
+Brian submitted his poster for the undergraduate symposium. Brad finished debugging the shp.py code which now successfully runs, completing the pipeline. Helen reached out to the PGC for the size of a full continent image order, still waiting to hear back. Helen also started working on new workflows (particularly enhancement details of the atmospheric correction and parameters) discussed during the last meeting to get the CI team ready for code updates. It's the end of the semester so things have been a little busy, but Helen will be checking the outputs of the test run and test running it herself soon.
+
 # **17 APRIL 2020**
 Both Mark and Brian submitted abstracts to the EarthCube annual meeting in addition to Brad submitting the landcover notebook. Bento to help fix the latest error in the shp.py code having to do with packages. Helen working with Brian on his poster and PRR parameters. Helen continuing to work on atmospheric correction paper. 
 
