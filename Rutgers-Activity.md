@@ -1,8 +1,8 @@
 ## 05/01/2020
 ## Aymen
 
-* Working on decomposing the IWP main code into (Divide-Inference-Stitch).
-* Restructuring the code from MPI fashion to serial fashion (no internal parallelization) [here](https://gist.github.com/AymenFJA/3ef7caf69b261ee16afa2b7c7f5e9db8).
+* Decomposed the IWP main code into (Divide-Inference-Stitch).
+* Restructured the code from MPI fashion to serial fashion (no internal parallelization) [here](https://gist.github.com/AymenFJA/3ef7caf69b261ee16afa2b7c7f5e9db8).
 * We have profiled the code in a slightly different way to define the bottlenecks of the code using `vprof heatmap`:
 
      ```
