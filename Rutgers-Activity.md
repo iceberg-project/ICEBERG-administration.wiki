@@ -39,6 +39,9 @@
     ```
 * Implementing the IWP PST model (the first stage is done [here](https://gist.github.com/AymenFJA/d5627a061d47584575a0bf06b9b0983b))
 
+## Giannis
+* Started developing the workflow script for Gulf Coast
+
 ### 04/17/2020
 ## Giannis
 
