@@ -1,3 +1,44 @@
+## 05/01/2020
+##Aymen
+
+* Working decomposing the IWP main code into (Divide-Inference-Stitch).
+* Restructuring the code from MPI fashion to serial fashion (no internal parallelization) [here](https://gist.github.com/AymenFJA/3ef7caf69b261ee16afa2b7c7f5e9db8).
+* We have profiled the code in a slightly different way to define the bottlenecks of the code using `vprof heatmap`:
+
+     ```
+     from vprof import run
+     def divide(input_image)
+         some work
+     run.runner(divide,input_image)
+     ```
+
+* We target three important metrics here: (1)Execution time (TX) and (2)Physical memory consumption (MEM).
+* We have profiled 1 GeoTIFF image with a size of 1.6 GB (20,000 x 18,500 pix) on `XSEDE Bridges` using `2 P100 GPUs`:
+     ```
+     Divide image profiling (CPU only): 
+     TX  : 47.52 seconds.
+     MEM : 2097 MB.
+     ```
+     ```
+     Inference image profiling (GPU/CPU): 
+     TX  : 55 minutes.
+     MEM : 12.06 MB.
+     GPU : +-----------------------------------------------------------------------------+
+           | Processes:                                                       GPU Memory |
+           |  GPU       PID   Type   Process name                             Usage      |
+           |=============================================================================|
+           |    0      3208      C   ...n/anaconda3/envs/polygons/bin/python3.6 15649MiB |
+           |    1      3209      C   ...n/anaconda3/envs/polygons/bin/python3.6 15649MiB |
+           +-----------------------------------------------------------------------------+
+    ```
+
+    ```
+    Stitch Image profiling (CPU only): 
+    TX  : 52.12 seconds.
+    MEM : 895 MB.
+    ```
+* Implementing the IWP PST model (the first stage is done [here](https://gist.github.com/AymenFJA/d5627a061d47584575a0bf06b9b0983b))
+
 ### 04/17/2020
 ## Giannis
 
