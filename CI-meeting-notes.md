@@ -1,3 +1,9 @@
+# 05/08/2020
+1) packaging/installation testing/debugging hackathon
+2) imports in python
+3) LandCover PR and notebooks
+4) PEARC paper
+
 # 04/24/2020
 Attendees: Brad, Giannis, Aymen, Samira
 1) Review of all issues/tickets.
