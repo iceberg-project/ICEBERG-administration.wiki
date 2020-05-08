@@ -1,4 +1,5 @@
 # 05/08/2020
+Attendees: Brad, Giannis, Aymen, Matteo, Shantenu
 1) packaging/installation testing/debugging hackathon
 - Idea is to have use case teams swap packaging to evaluate usability of documentation and ease of installation.
 - Brad to propose possible dates for LandCover and Rivers to work on Penguins/Seals in late June, then LandCover and Rivers swap when their respective packaging is ready.
