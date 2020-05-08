@@ -3,7 +3,7 @@
 - Idea is to have use case teams swap packaging to evaluate usability of documentation and ease of installation.
 - Brad to propose possible dates for LandCover and Rivers to work on Penguins/Seals in late June, then LandCover and Rivers swap when their respective packaging is ready.
 2) imports in python
-- Brad fixed some the paths and will look at other subdirs to see if there are others to fix before trying to install and run on bridges again.
+- Brad fixed some of the paths and will look at other subdirs to see if there are others to fix before trying to install and run on bridges again.
 3) LandCover PR and notebooks
 - PR approved
 - Helen, Brad, Brian working on Notebooks
