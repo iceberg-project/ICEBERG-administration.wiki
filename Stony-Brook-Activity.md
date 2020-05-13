@@ -1,3 +1,7 @@
+May 15, 2020
+- LandCover notebooks
+- PEARC paper
+
 May 01, 2020
 - finishing Penguins packaging. The installation works but the models sub-modules are not linked correctly at run-time.
 - LandCover notebooks
