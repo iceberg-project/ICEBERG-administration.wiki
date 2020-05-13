@@ -37,4 +37,5 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
+- EarthCube notebooks
 - Hackathon planning
