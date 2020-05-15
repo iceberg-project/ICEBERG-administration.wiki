@@ -3,6 +3,8 @@
 ### Giannis
 * Debugging Gulf coast use case pipeline.
 
+### Aymen
+* Developing IWP EnTK pipeline (work is on hold now due to this ticket [#9](https://github.com/iceberg-project/Ice_wedge_polygons/issues/9))
 
 ## 05/01/2020
 ### Aymen
