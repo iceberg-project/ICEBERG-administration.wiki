@@ -1,3 +1,9 @@
+## 05/15/2020
+
+### Giannis
+* Debugging Gulf coast use case pipeline.
+
+
 ## 05/01/2020
 ### Aymen
 * Decomposed the IWP main code into (Divide-Inference-Stitch).
