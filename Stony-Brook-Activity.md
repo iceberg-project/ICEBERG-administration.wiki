@@ -1,5 +1,5 @@
 May 15, 2020
-- LandCover notebooks
+- LandCover notebooks - submitted
 - PEARC paper
 
 May 01, 2020
