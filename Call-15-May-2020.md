@@ -41,7 +41,7 @@ Discussion items:
    - Rivers to present at next AHM 
    - Mark ran spectral unmixing tests for LandCover, looks promising.  Helen/Brian/Brad to look into existing python code.
 - EarthCube notebooks
-   - Need PGC to example imagery
+   - Need PGC to approve example imagery
    - Brad and Helen to put output example and pipeline flowchart in README
    - Add some elements from Pangeo notebook
    - link to ICEBERG blog
