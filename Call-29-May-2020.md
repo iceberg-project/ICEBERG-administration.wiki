@@ -42,3 +42,4 @@ Discussion items:
    - Gulf coast
    
 - Rivers presentation (Samira)
+- EarthCube posters - template selection
