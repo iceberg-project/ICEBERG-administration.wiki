@@ -43,3 +43,4 @@ Discussion items:
    
 - Rivers presentation (Samira)
 - EarthCube posters - template selection
+- AHM and CI summer meeting times
