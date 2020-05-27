@@ -40,7 +40,7 @@ Discussion items:
    - IWP
    - LandCover resources required
    - Gulf coast
+   - AHM and CI summer meeting times
    
 - Rivers presentation (Samira)
 - EarthCube posters - template selection
-- AHM and CI summer meeting times
