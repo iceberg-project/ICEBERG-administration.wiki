@@ -36,11 +36,9 @@ Activity Reports:
 </div>
 
 Discussion items:
-- Use case Activity Reports/tickets (10 min)
-   - IWP
-   - LandCover resources required
-   - Gulf coast
-   - AHM and CI summer meeting times
-   
-- Rivers presentation (Samira)
+- Use case Activity Reports/tickets (10 min)  
+- AHM and CI summer meeting times 
+- IWP
+- Gulf coast
+- LandCover resources required
 - EarthCube posters - template selection
