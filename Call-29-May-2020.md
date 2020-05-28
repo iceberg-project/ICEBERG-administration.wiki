@@ -40,5 +40,6 @@ Discussion items:
 - AHM and CI summer meeting times 
 - IWP
 - Gulf coast
+- Rivers pipeline
 - LandCover resources required
 - EarthCube posters - template selection
