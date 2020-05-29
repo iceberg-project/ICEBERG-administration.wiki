@@ -1,4 +1,8 @@
 Zoom Link: https://us02web.zoom.us/j/6714657577?pwd=OWRFRGZBVSt0TWJPU2ZZM3NFUkZFZz09 (temporary link for this week only)
+The dial-in number is:  
+1-646-558-8656  
+Meeting ID: 6714657577  
+Password: 664189
 
 Attendees: 
 
