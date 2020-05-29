@@ -1,3 +1,9 @@
+# **29 MAY 2020**
+Helen coordinated with the PGC on the size of imagery needed for a full scale run. Additionally, she submitted an NGA form for imagery use during the EarthCube annual meeting. Brian is working with Helen to update his poster from the undergraduate symposium for the EarthCube meeting. Helen is now beginning to look into and test unmixing code.
+
+# **15 MAY 2020**
+Brad, Helen, and Brian finished and submitted the notebook. Helen ran the code herself and confirmed everything ran properly.
+
 # **1 MAY 2020**
 Brian submitted his poster for the undergraduate symposium. Brad finished debugging the shp.py code which now successfully runs, completing the pipeline. Helen reached out to the PGC for the size of a full continent image order, still waiting to hear back. Helen also started working on new workflows (particularly enhancement details of the atmospheric correction and parameters) discussed during the last meeting to get the CI team ready for code updates. It's the end of the semester so things have been a little busy, but Helen will be checking the outputs of the test run and test running it herself soon.
 
