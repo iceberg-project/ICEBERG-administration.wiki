@@ -1,4 +1,4 @@
-Zoom Link: https://zoom.us/j/306789346
+Zoom Link: https://us02web.zoom.us/j/6714657577?pwd=OWRFRGZBVSt0TWJPU2ZZM3NFUkZFZz09 (temporary link for this week only)
 
 Attendees: 
 
