@@ -4,7 +4,7 @@ The dial-in number is:
 Meeting ID: 6714657577  
 Password: 664189
 
-Attendees: 
+Attendees: Heather, Mark, Brad, Helen, Giannis, Aymen, Samira, Bento, Shantenu, Matteo
 
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
@@ -41,9 +41,9 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)  
-- AHM and CI summer meeting times 
-- IWP
-- Gulf coast
-- Rivers pipeline
-- LandCover resources required
-- EarthCube posters - template selection
+- AHM and CI summer meeting times - all meetings will be at 1 pm ET
+- IWP - Ehsan is working environment issues with upgrading tensorflow
+- Gulf coast - Giannis is running tests - no issues
+- Rivers pipeline - Samira will push complete pipeline to GitHub
+- LandCover - Helen submitted request to use imagery for EarthCube notebook
+- EarthCube posters - Mark and Brad will circulate posters by June 3 - due June 10
