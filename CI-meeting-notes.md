@@ -1,6 +1,6 @@
 # 06/05/2020
 1) Rivers PR
-2) Penguins practice hackathon
+2) Penguins practice hackathon - https://pypi.org/project/iceberg-penguins.search/
 
 # 05/22/2020
 No meeting
