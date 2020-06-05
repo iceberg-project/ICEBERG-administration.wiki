@@ -1,3 +1,10 @@
+# 06/05/2020
+1) Rivers PR
+2) Penguins practice hackathon
+
+# 05/22/2020
+No meeting
+
 # 05/08/2020
 Attendees: Brad, Giannis, Aymen, Matteo, Shantenu
 1) packaging/installation testing/debugging hackathon
