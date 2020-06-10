@@ -1,3 +1,7 @@
+Jun 12, 2020
+- EarthCube poster
+- Hackathon planning
+
 May 29, 2020
 - EarthCube notebook reviews
 
