@@ -1,3 +1,8 @@
+## 06/11/2020
+
+## Aymen
+* Aymen Integrated the Penguins use case with the ICEBERG-MIDDLEWARE under this pull request [here](https://github.com/iceberg-project/ICEBERG-middleware/pull/30)
+* Aymen downgraded the IWP-env packages and disabled the `Tenforflow` warnings in an attempt to make the IWP code exist execution normally (Failed). 
 ## 05/15/2020
 
 ### Giannis
