@@ -37,6 +37,8 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
+  - check emails/agendas for Zoom links
+  - Heather might create new invite
 - IWP
   - Chandi's new postdoc,  Rajitha Udawalpola, invited to GitHub
   - Aymen asked Ehsan for their environment settings
