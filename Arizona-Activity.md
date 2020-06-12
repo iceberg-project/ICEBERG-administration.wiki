@@ -1,3 +1,6 @@
+# **12 JUNE 2020**
+Helen, Mark, and Brian polished up Brian's poster for EarthCube submission. Mark also prepared and submitted his poster. Helen has been working on applying the ICEBERG pipeline to trainings and use in ArcGIS for a user test on the USGS, where she is interning. The unmixing code test was put on the back burner temporarily, but she will resume this research in the upcoming week while also investigating unmixing programs for ArcGIS as well. Helen also looked over the feedback for the notebook.
+
 # **29 MAY 2020**
 Helen coordinated with the PGC on the size of imagery needed for a full scale run. Additionally, she submitted an NGA form for imagery use during the EarthCube annual meeting. Brian is working with Helen to update his poster from the undergraduate symposium for the EarthCube meeting. Helen is now beginning to look into and test unmixing code.
 
