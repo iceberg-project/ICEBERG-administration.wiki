@@ -1,3 +1,6 @@
+Jun 26, 2020
+- Attended EarthCube conference
+
 Jun 12, 2020
 - EarthCube poster
 - Hackathon planning
