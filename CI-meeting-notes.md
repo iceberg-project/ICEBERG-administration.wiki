@@ -1,4 +1,13 @@
+# 06/19/2020
+Attendees: Brad, Giannis, Aymen, Samira
+1) Rivers PR
+- Giannis will test Seals tiling for Rivers to eliminate gdal calls
+2) Other
+- Aymen will update middleware to python3
+- Brad will work on entk_script for LandCover
+
 # 06/05/2020
+Attendees: Brad, Giannis, Aymen, Heather, Shantenu, Matteo, Bento, George, Abdullah
 1) Rivers PR
 2) Penguins practice hackathon - https://pypi.org/project/iceberg-penguins.search/
 
