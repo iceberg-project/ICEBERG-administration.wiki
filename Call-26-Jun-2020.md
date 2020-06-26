@@ -36,4 +36,5 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
   - No cost extension
+  - Rivers tiling
 - Hackathon - penguins installation https://pypi.org/project/iceberg-penguins.search/
