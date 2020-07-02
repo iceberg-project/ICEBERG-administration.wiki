@@ -1,3 +1,7 @@
+# 07/03/2020
+Attendees:
+Heather and Bento meet on simplifying Seals and Penguins parameters.
+
 # 06/19/2020
 Attendees: Brad, Giannis, Aymen, Samira
 1) Rivers PR
