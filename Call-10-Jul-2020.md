@@ -37,4 +37,4 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
 - Middleware demo
-- Next Hackathon (7/15, 16, or 17) - who needs XSEDE accounts
+- Next Hackathon (7/15, 16, or 17 - Seals/middleware, Aug 3-7 - Rivers/LandCover) - who needs XSEDE accounts?
