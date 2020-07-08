@@ -36,7 +36,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
-- LandCover README
-- Middleware demo
+- LandCover README (10 min)
+- Middleware demo (30 min)
 - Next Hackathon (7/15, 16, or 17 - Seals/middleware, Aug 3-7 - Rivers/LandCover) - who needs XSEDE accounts?
 - [[QGreenland|https://qgreenland.org/]]
