@@ -1,3 +1,9 @@
+Jul 10, 2020
+- Updated Penguins and Seals README
+- New Penguins and Seals releases on PyPI
+- Working on LandCover middleware
+- Bento updated and generalized tiling for use with Seals, Penguins, and Rivers
+
 Jun 26, 2020
 - Attended EarthCube conference
 
