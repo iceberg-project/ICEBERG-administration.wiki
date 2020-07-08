@@ -39,3 +39,4 @@ Discussion items:
 - LandCover README
 - Middleware demo
 - Next Hackathon (7/15, 16, or 17 - Seals/middleware, Aug 3-7 - Rivers/LandCover) - who needs XSEDE accounts?
+- [[QGreenland|https://qgreenland.org/]]
