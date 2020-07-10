@@ -1,3 +1,7 @@
+## 07/10/2020
+
+* Giannis and Aymen transitioned ICEBERG-middleware to python 3 and updated the penguins and middleware packages.
+
 ## 06/11/2020
 
 ## Aymen
