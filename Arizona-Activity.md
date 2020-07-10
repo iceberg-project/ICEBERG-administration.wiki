@@ -1,3 +1,7 @@
+# **10 JULY 2020**
+Helen has been working on a new ICEBERG paper that will test the pipeline on a smaller region of Antarctica for a smaller specific investigation of snow cover. She has been running multiple different classification techniques to help identify the best and easiest classification (and its accuracy) to work into the pipeline (e.g. unmixing, parameters, mixture of the two). This work will also experiment with a few proposed atmospheric correction methods and will be the imagery we use to test the code. Mark put together a ReadMe for Landcover overall. 
+
+
 # **12 JUNE 2020**
 Helen, Mark, and Brian polished up Brian's poster for EarthCube submission. Mark also prepared and submitted his poster. Helen has been working on applying the ICEBERG pipeline to trainings and use in ArcGIS for a user test on the USGS, where she is interning. The unmixing code test was put on the back burner temporarily, but she will resume this research in the upcoming week while also investigating unmixing programs for ArcGIS as well. Helen also looked over the feedback for the notebook.
 
