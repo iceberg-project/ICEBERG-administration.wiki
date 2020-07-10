@@ -36,6 +36,7 @@ Activity Reports:
 
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
+  - Tiling
 - LandCover [[README|https://docs.google.com/document/d/1GHl06GqNvCp6CGBSyeEEiHjoEkJnkhvw3NdNl2wHA38/edit]] (10 min)
 - Middleware [[demo|https://github.com/iceberg-project/ICEBERG-middleware]] (30 min)
 - Next Hackathon (7/15, 16, or 17 - Seals/middleware, Aug 3-7 - Rivers/LandCover) - who needs XSEDE accounts?
