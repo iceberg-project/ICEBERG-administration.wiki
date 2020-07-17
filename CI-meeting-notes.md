@@ -1,3 +1,9 @@
+# 07/17/2020
+Attendees:
+1) New tiling
+2) Rivers middleware
+3) Hackathon review
+
 # 07/03/2020
 Attendees:  
 Heather and Bento meet on simplifying Seals and Penguins parameters.
