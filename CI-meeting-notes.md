@@ -1,8 +1,9 @@
 # 07/17/2020
 Attendees:
 1) New tiling
-2) Rivers middleware
-3) Hackathon review
+2) LandCover middleware
+3) Rivers middleware
+4) Hackathon review
 
 # 07/03/2020
 Attendees:  
