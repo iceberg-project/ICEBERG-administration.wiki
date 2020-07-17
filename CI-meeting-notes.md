@@ -2,8 +2,12 @@
 Attendees:
 1) New tiling
 2) LandCover middleware
+- Brad is working on middleware script with 5 stages
 3) Rivers middleware
+- In work
 4) Hackathon review
+- Matteo is developing document for Jupyter notebooks
+- Brad is developing document for mock-up of end user instructions
 
 # 07/03/2020
 Attendees:  
