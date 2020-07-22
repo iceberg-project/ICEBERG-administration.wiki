@@ -39,4 +39,5 @@ Discussion items:
   - Tiling
 - End User documentation
 - LandCover middleware
+- NCE proposal
 - [[QGreenland|https://qgreenland.org/]]
