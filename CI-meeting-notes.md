@@ -1,5 +1,5 @@
 # 07/17/2020
-Attendees:
+Attendees: Brad, Giannis, Aymen, Heather, Matteo, Shantenu
 1) New tiling
 2) LandCover middleware
 - Brad is working on middleware script with 5 stages
