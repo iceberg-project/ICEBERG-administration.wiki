@@ -1,3 +1,7 @@
+Jul 24, 2020
+- End User guide
+- LandCover documentation
+
 Jul 10, 2020
 - Updated Penguins and Seals README
 - New Penguins and Seals releases on PyPI
