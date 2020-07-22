@@ -1,6 +1,6 @@
 Zoom Link: https://zoom.us/j/306789346
 
-Attendees: 
+Attendees: Mark, Helen, Giannis, Aymen, Shantenu, Matteo, Heather, Brad, Samira, Bento
 Activity Reports:
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
 
