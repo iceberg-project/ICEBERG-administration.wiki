@@ -1,3 +1,7 @@
+# **24 JULY 2020**
+Helen has mostly been writing and working through different classification methods to test snow detection (including some machine learning methods that would also easily be found in python and slotted in). This also includes testing where atmospheric correction fits best (before classification or with unmixing). She has also continued researching the unmixing code and how to integrate that into our pipeline. She hasn't finished putting together the imagery/image order from the PGC yet, but knows what areas to request and just needs to comb through the image database & select the batches. I can't figure out how to attach images here (not sure what the image URL would be), otherwise I would include some of the classification outputs.
+
+
 # **10 JULY 2020**
 Helen has been working on a new ICEBERG paper that will test the pipeline on a smaller region of Antarctica for a smaller specific investigation of snow cover. She has been running multiple different classification techniques to help identify the best and easiest classification (and its accuracy) to work into the pipeline (e.g. unmixing, parameters, mixture of the two). This work will also experiment with a few proposed atmospheric correction methods and will be the imagery we use to test the code. Mark put together a ReadMe for Landcover overall. 
 
