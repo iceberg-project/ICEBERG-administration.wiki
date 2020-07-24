@@ -37,8 +37,12 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
   - Tiling
-- ICEBERG Development Roadmap https://docs.google.com/document/d/1FFRqBtZbXhh0uSpv1dicZGET2_tw9Eh5dmqFSdjnQas/edit#heading=h.xonfa0dpwl81
+- ICEBERG Development Roadmap https://docs.google.com/document/d/1FFRqBtZbXhh0uSpv1dicZGET2_tw9Eh5dmqFSdjnQas/edit?usp=sharing
 - End User documentation
+  - science objectives
+  - installation with requirements
+  - inputs/outputs
+  - user development
 - LandCover middleware
 - NCE proposal
 - [[QGreenland|https://qgreenland.org/]]
