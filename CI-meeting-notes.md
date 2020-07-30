@@ -1,3 +1,8 @@
+# 07/31/2020
+Attendees: 
+1) LandCover middleware
+2) End User docs
+
 # 07/17/2020
 Attendees: Brad, Giannis, Aymen, Heather, Matteo, Shantenu
 1) New tiling
