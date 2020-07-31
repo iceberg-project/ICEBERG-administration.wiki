@@ -1,7 +1,7 @@
 # 07/31/2020
 Attendees: 
-1) LandCover middleware
-2) End User docs
+1) End User docs
+2) LandCover middleware
 
 # 07/17/2020
 Attendees: Brad, Giannis, Aymen, Heather, Matteo, Shantenu
