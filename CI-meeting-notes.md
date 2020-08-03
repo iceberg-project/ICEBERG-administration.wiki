@@ -1,5 +1,5 @@
 # 07/31/2020
-Attendees: 
+Attendees: Heather, Brad, Aymen, Giannis, Matteo, Shantenu
 1) End User docs
 - Create new tab for 'Getting Started' on header 
 - Brad Heather will work on page next week
