@@ -1,7 +1,11 @@
 # 07/31/2020
 Attendees: 
 1) End User docs
+- Create new tab for 'Getting Started' on header 
+- Brad Heather will work on page next week
+- Next hackathon is Aug 14 at 1 pm ET
 2) LandCover middleware
+- keep image discovery for concurrency
 
 # 07/17/2020
 Attendees: Brad, Giannis, Aymen, Heather, Matteo, Shantenu
