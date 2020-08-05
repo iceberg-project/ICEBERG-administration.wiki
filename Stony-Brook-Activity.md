@@ -1,4 +1,8 @@
 Jul 24, 2020
+- End User guide/website. Also added contact page to website.
+- LandCover middleware
+
+Jul 24, 2020
 - End User guide
 - LandCover documentation
 
