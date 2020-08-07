@@ -1,8 +1,11 @@
 ## 08/7/2020
 
-## Aymen
+### Aymen
 * Aymen is working on implementing IWP wrapper to terminate the code whenever the result (.shp files) are written on the local file system of the remote resource.
 * Aymen as a part of the CI task to transition the Middleware to notebooks, is reading about the Juputerhub.
+
+### Giannis
+* Updating Rivers entk script to run at scale
 
 ## 07/10/2020
 
