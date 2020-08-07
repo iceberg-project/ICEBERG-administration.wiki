@@ -37,4 +37,5 @@ Activity Reports:
 Discussion items:
 - Use case Activity Reports/tickets (10 min)
 - End User documentation https://iceberg-project.github.io/index.html
+- Hackathon - Aug 14
 - LandCover/Rivers middleware
