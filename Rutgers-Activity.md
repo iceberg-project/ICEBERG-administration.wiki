@@ -1,7 +1,7 @@
 ## 08/7/2020
 
 ## Aymen
-* Aymen is working on implementing the IWP code in RCT, and start the scaling experiments.
+* Aymen is working on implementing the IWP code in RCT, and start the scaling experiments(~70% completed).
 * Aymen as a part of the CI task to transition the Middleware to notebooks, is reading about the Juputerhub.
 
 ## 07/10/2020
