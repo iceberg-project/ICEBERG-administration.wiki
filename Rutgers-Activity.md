@@ -1,3 +1,9 @@
+## 08/7/2020
+
+## Aymen
+* Aymen is working on implementing the IWP code in RCT, and start the scaling experiments.
+* Aymen as a part of the CI task to transition the Middleware to notebooks, is reading about the Juputerhub.
+
 ## 07/10/2020
 
 * Giannis and Aymen transitioned ICEBERG-middleware to python 3 and updated the penguins and middleware packages.
