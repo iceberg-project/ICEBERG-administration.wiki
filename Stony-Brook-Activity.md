@@ -1,4 +1,8 @@
-Jul 24, 2020
+Aug 28, 2020
+- Rivers hackathon took place Aug 14.
+- Updated LandCover documentation
+
+Aug 07, 2020
 - End User guide/website. Also added contact page to website.
 - LandCover middleware
 
